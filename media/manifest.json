@@ -596,8 +596,8 @@
   "poster": "media/chars/margot.jpg",
   "w": 990,
   "h": 1280,
-  "dur": 3.3,
-  "mb": 0.48
+  "dur": 5.3,
+  "mb": 0.68
  },
  "grandma_idle": {
   "group": "chars",
