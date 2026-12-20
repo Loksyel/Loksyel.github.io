@@ -23,7 +23,6 @@ GAMES = [
     ("vs", "Video Solitaire", "img/cover_vs.jpg", [
         ("Core loop", [("vs_gameplay", "Level gameplay"), ("vs_chapter_piece", "Chapter piece"),
                        ("vs_chapter_complete", "Chapter complete")]),
-        ("Events", [("vs_story_sprint", "Story Sprint")]),
     ]),
     ("ch", "Colorwood Hexa", "img/cover_ch.jpg", [
         ("", [("ch_gameplay", "Gameplay"), ("ch_wheel", "Bonus wheel"), ("ch_hand", "Tutorial hand"),

@@ -189,16 +189,6 @@
   "dur": 51.8,
   "mb": 5.78
  },
- "vs_story_sprint": {
-  "group": "vs",
-  "src": "media/vs/vs_story_sprint.mp4",
-  "src_m": "media/vs/vs_story_sprint_m.mp4",
-  "poster": "media/vs/vs_story_sprint.jpg",
-  "w": 590,
-  "h": 1280,
-  "dur": 48.2,
-  "mb": 4.46
- },
  "vs_chapter_piece": {
   "group": "vs",
   "src": "media/vs/vs_chapter_piece.mp4",

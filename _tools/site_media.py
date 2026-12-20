@@ -39,7 +39,6 @@ ITEMS = [
     ("jl", "jl_no_ads", G + "/JL/NoAds/JL_no_ads.mp4", 2),
     # Video Solitaire
     ("vs", "vs_gameplay", G + "/VS/Gameplay/VS_gameplay.mp4", 8),
-    ("vs", "vs_story_sprint", G + "/VS/StorySprint/VS_story_sprint.mp4", 9),
     ("vs", "vs_chapter_piece", G + "/VS/Chapter/VS_chapter_piece.mp4", 2),
     ("vs", "vs_chapter_complete", G + "/VS/Chapter/VS_chapter_complete.mp4", 5.5),
     # Colorwood Hexa
