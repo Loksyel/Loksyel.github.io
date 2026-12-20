@@ -27,7 +27,7 @@ GAMES = [
     ]),
     ("ch", "Colorwood Hexa", "img/cover_ch.jpg", [
         ("", [("ch_gameplay", "Gameplay"), ("ch_wheel", "Bonus wheel"), ("ch_hand", "Tutorial hand"),
-              ("ch_portal", "Portal"), ("ch_map", "Map"), ("ch_lives_popup", "Lives popup"), ("ch_shop", "Shop")]),
+              ("ch_portal", "Portal"), ("ch_win", "Win popup → map"), ("ch_lives_popup", "Lives popup"), ("ch_shop", "Shop")]),
     ]),
     ("rw", "Word Rings", "img/cover_rw.jpg", [
         ("", [("rw_gameplay", "Gameplay"), ("rw_complete", "Level complete")]),

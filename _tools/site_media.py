@@ -47,6 +47,7 @@ ITEMS = [
     ("ch", "ch_wheel", G + "/ColorwoodHexa/CH_wheel.mp4", None),
     ("ch", "ch_hand", G + "/ColorwoodHexa/CH_hand.mp4", None),
     ("ch", "ch_portal", G + "/ColorwoodHexa/CH_portal.mp4", None),
+    ("ch", "ch_win", G + "/ColorwoodHexa/CH_win.mp4", None),
     ("ch", "ch_map", G + "/ColorwoodHexa/CH_map.mp4", None),
     ("ch", "ch_lives_popup", G + "/ColorwoodHexa/CH_lives_popup.mp4", None),
     ("ch", "ch_shop", G + "/ColorwoodHexa/CH_shop.mp4", None),

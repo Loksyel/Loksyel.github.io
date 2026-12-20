@@ -259,6 +259,16 @@
   "dur": 3.9,
   "mb": 0.25
  },
+ "ch_win": {
+  "group": "ch",
+  "src": "media/ch/ch_win.mp4",
+  "src_m": "media/ch/ch_win_m.mp4",
+  "poster": "media/ch/ch_win.jpg",
+  "w": 760,
+  "h": 1280,
+  "dur": 10.4,
+  "mb": 1.11
+ },
  "ch_map": {
   "group": "ch",
   "src": "media/ch/ch_map.mp4",
