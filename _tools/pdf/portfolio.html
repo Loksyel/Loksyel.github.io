@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Anastasiia Hromova · Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700&family=Silkscreen&display=swap" rel="stylesheet">
+<style>
+@page{size:1280px 720px;margin:0}
+:root{--bg:#110722;--panel:#221245;--line:#3a2470;--mag:#ff4fe0;--vio:#a855ff;--org:#ff8a3d;--text:#f4ecff;--mut:#b7a3db;
+  --glow:0 0 18px rgba(255,79,224,.55),0 0 42px rgba(168,85,255,.35)}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--text);font:18px/1.5 Nunito,sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+a{color:inherit;text-decoration:none}
+.page{width:1280px;height:720px;position:relative;overflow:hidden;page-break-after:always;padding:56px 72px;
+  background:radial-gradient(900px 500px at 85% -10%,rgba(168,85,255,.22),transparent 60%),radial-gradient(700px 400px at -10% 110%,rgba(255,79,224,.14),transparent 60%),var(--bg)}
+.page:last-child{page-break-after:auto}
+.num{position:absolute;right:72px;bottom:34px;font:12px Silkscreen;color:var(--mut);letter-spacing:1px}
+.foot{position:absolute;left:72px;bottom:34px;font:12px Silkscreen;color:var(--mut);letter-spacing:1px}
+
+/* cover */
+.cover{padding:0;display:flex;flex-direction:column;align-items:center}
+.cover .banner{width:100%;height:330px;background:url(../site/img/hero.jpg) center/cover;position:relative}
+.cover .banner::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--bg) 0,transparent 8%,transparent 92%,var(--bg) 100%),linear-gradient(180deg,transparent 70%,var(--bg) 100%)}
+.cover h1{font:700 68px/1.05 Fredoka;margin:22px 0 6px;text-shadow:var(--glow)}
+.role{font:15px Silkscreen;color:var(--org);letter-spacing:3px;margin:0 0 14px;text-transform:uppercase}
+.lead{color:#e6dbff;font-size:20px;margin:0 0 26px}
+.links{display:flex;gap:14px}
+.links a{font:700 16px Nunito;padding:10px 20px;border-radius:999px;box-shadow:inset 0 0 0 2px var(--mag);color:#fff}
+.links a.main{background:linear-gradient(90deg,var(--org),#ff6a3d);box-shadow:0 0 22px rgba(255,138,61,.45);color:#1a0c34}
+
+/* work pages */
+.head{display:flex;align-items:baseline;gap:18px;margin:0 0 8px}
+.head h2{font:700 46px/1.1 Fredoka;margin:0;background:linear-gradient(90deg,#fff,var(--mag));-webkit-background-clip:text;background-clip:text;color:transparent}
+.head span{font:13px Silkscreen;color:var(--org);letter-spacing:2px;text-transform:uppercase}
+.desc{color:#e6dbff;font-size:19px;margin:0 0 26px;max-width:900px}
+.shots{display:flex;gap:22px;justify-content:center;align-items:flex-start}
+.shots figure{margin:0;text-align:center}
+.shots img{display:block;border-radius:16px;box-shadow:0 0 0 1px #ffffff1c,0 14px 40px rgba(0,0,0,.45)}
+.shots figcaption{font:600 14px Nunito;color:var(--mut);margin-top:8px}
+.tall img{height:440px}
+.sq img{height:420px}
+.ch img{height:440px;background:#2a2a2a}
+.watch{position:absolute;right:72px;top:62px;font:700 15px Nunito;color:#fff;padding:8px 16px;border-radius:999px;box-shadow:inset 0 0 0 2px var(--mag)}
+.gamehead{display:flex;align-items:center;gap:18px;margin:0 0 8px}
+.gamehead img{width:78px;height:62px;object-fit:cover;border-radius:12px;box-shadow:0 0 0 2px #ffffff18,0 0 20px rgba(255,79,224,.35)}
+.gamehead h2{margin:0}
+
+/* about */
+.about{display:grid;grid-template-columns:1.15fr 1fr;gap:40px;margin-top:10px}
+.panel{background:rgba(34,18,69,.6);border:1px solid var(--line);border-radius:22px;padding:28px 32px}
+.panel p{margin:0 0 14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.chips span{font:600 14px Nunito;padding:6px 12px;border-radius:999px;background:#ffffff0d;box-shadow:inset 0 0 0 1px #ffffff22}
+.contact{font-size:20px;line-height:2}
+.contact b{font:13px Silkscreen;color:var(--org);letter-spacing:2px;display:inline-block;width:110px}
+</style>
+</head>
+<body>
+
+<section class="page cover">
+  <div class="banner"></div>
+  <h1>Anastasiia Hromova</h1>
+  <p class="role">Senior Technical Animator</p>
+  <p class="lead">Spine animation, UI and VFX for games, integrated into any engine.</p>
+  <div class="links">
+    <a class="main" href="https://loksyel.github.io/">Watch all work · loksyel.github.io</a>
+    <a href="https://www.linkedin.com/in/anastasiia-gromova-851631183/">LinkedIn</a>
+    <a href="mailto:gromova.nastya2010@gmail.com">Email me</a>
+  </div>
+</section>
+
+<section class="page">
+  <div class="head"><h2>Video stories</h2><span>spine · after effects</span></div>
+  <p class="desc">Short animated stories: characters, scenes and effects, from storyboard to final cut.</p>
+  <a class="watch" href="https://loksyel.github.io/#animation">▶ Watch</a>
+  <div class="shots tall">
+    <figure><img src="img/story_boat.jpg"><figcaption>Boat</figcaption></figure>
+    <figure><img src="img/story_magic.jpg"><figcaption>Magic</figcaption></figure>
+    <figure><img src="img/story_football.jpg"><figcaption>Football</figcaption></figure>
+  </div>
+  <div class="num">01</div>
+</section>
+
+<section class="page">
+  <div class="head"><h2>Girl</h2><span>spine · character animation</span></div>
+  <p class="desc">A cozy character scene: acting, small gestures and living details.</p>
+  <a class="watch" href="https://loksyel.github.io/#animation">▶ Watch</a>
+  <div class="shots sq">
+    <figure><img src="img/girl_phone.jpg"><figcaption>Phone</figcaption></figure>
+    <figure><img src="img/girl_book.jpg"><figcaption>Book</figcaption></figure>
+  </div>
+  <div class="num">02</div>
+</section>
+
+<section class="page">
+  <div class="head"><h2>Characters</h2><span>spine · idle &amp; emotions</span></div>
+  <p class="desc">Character rigs and idle animations with personality.</p>
+  <a class="watch" href="https://loksyel.github.io/#animation">▶ Watch</a>
+  <div class="shots ch">
+    <figure><img src="img/witch.jpg"><figcaption>PenPen</figcaption></figure>
+    <figure><img src="img/irva.jpg"><figcaption>Irva</figcaption></figure>
+    <figure><img src="img/margot.jpg"><figcaption>Margot</figcaption></figure>
+  </div>
+  <div class="num">03</div>
+</section>
+
+<section class="page">
+  <div class="gamehead"><img src="../../img/cover_jl.jpg"><div class="head"><h2>JigLive</h2><span>ui animation · vfx · integration</span></div></div>
+  <p class="desc">UI animation and effects for a puzzle game, made and integrated into the game by me.</p>
+  <a class="watch" href="https://loksyel.github.io/#games">▶ Watch</a>
+  <div class="shots tall">
+    <figure><img src="img/jl_big_match.jpg"><figcaption>Big match</figcaption></figure>
+    <figure><img src="img/jl_race_finish.jpg"><figcaption>Race finish</figcaption></figure>
+    <figure><img src="img/jl_star_trail_stage.jpg"><figcaption>Star trail</figcaption></figure>
+  </div>
+  <div class="num">04</div>
+</section>
+
+<section class="page">
+  <div class="gamehead"><img src="../../img/cover_vs.jpg"><div class="head"><h2>Video Solitaire</h2><span>ui animation · vfx · integration</span></div></div>
+  <p class="desc">Popups, rewards and story progress, animated and integrated into the game by me.</p>
+  <a class="watch" href="https://loksyel.github.io/#games">▶ Watch</a>
+  <div class="shots tall">
+    <figure><img src="img/vs_chapter_piece.jpg"><figcaption>New piece</figcaption></figure>
+    <figure><img src="img/vs_story_sprint.jpg"><figcaption>Story sprint</figcaption></figure>
+    <figure><img src="img/vs_chapter_complete.jpg"><figcaption>Chapter complete</figcaption></figure>
+  </div>
+  <div class="num">05</div>
+</section>
+
+<section class="page">
+  <div class="head"><h2>About</h2><span>good games, better vibes</span></div>
+  <div class="about">
+    <div class="panel">
+      <p>Senior Technical Animator. I animate characters, UI, effects and environments in Spine and After Effects, and bring them into the game engine: integration, optimization, shaders and technical solutions for gameplay features.</p>
+      <p>I also use AI in my work: agents, MCP workflows and AI video.</p>
+      <div class="chips"><span>Spine 2D</span><span>Engine integration</span><span>UI animation</span><span>VFX</span><span>After Effects</span><span>Photoshop</span><span>Asset optimization</span><span>Shaders</span><span>AI workflows</span></div>
+    </div>
+    <div class="panel contact">
+      <div><b>Portfolio</b><a href="https://loksyel.github.io/">loksyel.github.io</a></div>
+      <div><b>LinkedIn</b><a href="https://www.linkedin.com/in/anastasiia-gromova-851631183/">anastasiia-gromova</a></div>
+      <div><b>Email</b><a href="mailto:gromova.nastya2010@gmail.com">gromova.nastya2010@gmail.com</a></div>
+      <div><b>Languages</b>English · Ukrainian · Russian</div>
+    </div>
+  </div>
+  <div class="foot">more animation, games and fx at loksyel.github.io</div>
+</section>
+
+</body>
+</html>

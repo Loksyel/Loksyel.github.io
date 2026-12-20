@@ -17,6 +17,7 @@ Static site, published with GitHub Pages from this repo (`main`, root). The owne
 | `_tools/site_reel.py` | Showreel previews; list `REEL`. |
 | `_tools/range_server.py` | Local preview server with HTTP Range (video seeking needs it). |
 | `_tools/fal_upscale_q.py` | AI ×2 upscale of a clip via fal.ai SeedVR (queue endpoint): `python fal_upscale_q.py <src.mp4> <out.mp4>`. |
+| `_tools/build_pdf.py`, `_tools/pdf/` | About-me PDF: source HTML + headless Chrome print into `cv/`. |
 | `_tools/fal_key.py` | Reads the fal key from the private key file in the home folder (`KEY_NAME`). Never print the key. |
 | `_tools/banner/` | Scripts that generated the pixel-art banner (text → image → pixel lettering → wide zoom-out → simplified variants). Chosen: `out/pixel4/wide_1.png`, cropped to 3168×620 for `hero.jpg`. |
 | `_tools/upscale/`, `_tools/banner/out/` | Heavy working files, kept on disk only (gitignored). |
@@ -38,7 +39,7 @@ Source videos/GIFs live outside the repo: `D:\My Work\portfolio\PortfolioArtifac
 
 ## Content rules (decided with the owner)
 - Visual-first, few texts. English on the site. No address or phone.
-- The 2-page PDF (`cv/Anastasiia_Hromova_Portfolio.pdf`, built in `D:\My Work\portfolio\pdf_build`) is offered only by the "About me · PDF" button in About; it opens in a new tab. After the PDF is rebuilt, copy it into `cv/` again. Any `.pdf` in `cv/` is picked up by `build_site.py`.
+- The 2-page "About me" PDF is built from `_tools/pdf/cv.html` (thumbnails in `_tools/pdf/thumbs/`) by `python _tools/build_pdf.py` straight into `cv/Anastasiia_Hromova_Portfolio.pdf`, which the "About me · PDF" button in About opens in a new tab. To change the PDF: edit `cv.html`, run `build_pdf.py`, commit and push. Keep its texts in sync with About on the site. `_tools/pdf/portfolio.html` is an older 7-page layout (not used).
 - Header: "Senior Technical Animator", one lead line. Do not stress one engine ("integrated into any engine"); no "tech lead" in the header.
 - About: one short AI line in the same voice as the bio (no deep detail, no specific AI vendor names).
 - Animation section on top: Video stories, Girl, then one full-width **Characters** block (main heroes PenPen, Irva, Margot in the first row; Grandma, Businesswoman and Gnome as titled sub-groups under them). "More animation" (below Games) is only non-character work: cats, slot, interiors, room repair, FX. Do not move groups up or down unless asked.
