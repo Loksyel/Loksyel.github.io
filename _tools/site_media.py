@@ -85,6 +85,7 @@ ITEMS = [
     ("chars", "witch", V + "/Other/penpen_new.avi", None),
     ("chars", "irva", V + "/Other/Irva.avi", None),
     ("chars", "margot", V + "/Other/Margot.avi", None),
+    ("chars", "mandrake", V + "/Other/Sleepy Mandrake.mp4", 8),
     ("chars", "grandma_idle", TOOLS + "/upscale/grandma_idle_seedvr.mp4", None),
     ("chars", "grandma_smile", TOOLS + "/upscale/grandma_smile_seedvr.mp4", None),
     ("chars", "grandma_lie", TOOLS + "/upscale/grandma_lie_seedvr.mp4", None),

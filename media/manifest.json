@@ -609,6 +609,16 @@
   "dur": 5.3,
   "mb": 0.68
  },
+ "mandrake": {
+  "group": "chars",
+  "src": "media/chars/mandrake.mp4",
+  "src_m": "media/chars/mandrake_m.mp4",
+  "poster": "media/chars/mandrake.jpg",
+  "w": 980,
+  "h": 1280,
+  "dur": 18.2,
+  "mb": 3.59
+ },
  "grandma_idle": {
   "group": "chars",
   "src": "media/chars/grandma_idle.mp4",
