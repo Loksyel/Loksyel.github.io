@@ -1,0 +1,614 @@
+{
+ "jl_gameplay": {
+  "group": "jl",
+  "src": "media/jl/jl_gameplay.mp4",
+  "poster": "media/jl/jl_gameplay.jpg",
+  "w": 590,
+  "h": 1280,
+  "dur": 25.6,
+  "mb": 9.26
+ },
+ "jl_big_match": {
+  "group": "jl",
+  "src": "media/jl/jl_big_match.mp4",
+  "poster": "media/jl/jl_big_match.jpg",
+  "w": 590,
+  "h": 1280,
+  "dur": 4.5,
+  "mb": 1.86
+ },
+ "jl_level_complete": {
+  "group": "jl",
+  "src": "media/jl/jl_level_complete.mp4",
+  "poster": "media/jl/jl_level_complete.jpg",
+  "w": 590,
+  "h": 1280,
+  "dur": 22.0,
+  "mb": 6.28
+ },
+ "jl_chapter_complete": {
+  "group": "jl",
+  "src": "media/jl/jl_chapter_complete.mp4",
+  "poster": "media/jl/jl_chapter_complete.jpg",
+  "w": 590,
+  "h": 1280,
+  "dur": 5.5,
+  "mb": 1.27
+ },
+ "jl_race_start": {
+  "group": "jl",
+  "src": "media/jl/jl_race_start.mp4",
+  "poster": "media/jl/jl_race_start.jpg",
+  "w": 590,
+  "h": 1280,
+  "dur": 4.5,
+  "mb": 0.33
+ },
+ "jl_race_progress": {
+  "group": "jl",
+  "src": "media/jl/jl_race_progress.mp4",
+  "poster": "media/jl/jl_race_progress.jpg",
+  "w": 590,
+  "h": 1280,
+  "dur": 6.8,
+  "mb": 2.37
+ },
+ "jl_race_finish": {
+  "group": "jl",
+  "src": "media/jl/jl_race_finish.mp4",
+  "poster": "media/jl/jl_race_finish.jpg",
+  "w": 590,
+  "h": 1280,
+  "dur": 10.6,
+  "mb": 1.98
+ },
+ "jl_star_trail_start": {
+  "group": "jl",
+  "src": "media/jl/jl_star_trail_start.mp4",
+  "poster": "media/jl/jl_star_trail_start.jpg",
+  "w": 590,
+  "h": 1280,
+  "dur": 5.5,
+  "mb": 0.31
+ },
+ "jl_star_trail_stage": {
+  "group": "jl",
+  "src": "media/jl/jl_star_trail_stage.mp4",
+  "poster": "media/jl/jl_star_trail_stage.jpg",
+  "w": 590,
+  "h": 1280,
+  "dur": 7.3,
+  "mb": 2.16
+ },
+ "jl_tournament": {
+  "group": "jl",
+  "src": "media/jl/jl_tournament.mp4",
+  "poster": "media/jl/jl_tournament.jpg",
+  "w": 590,
+  "h": 1280,
+  "dur": 33.7,
+  "mb": 2.68
+ },
+ "jl_story": {
+  "group": "jl",
+  "src": "media/jl/jl_story.mp4",
+  "poster": "media/jl/jl_story.jpg",
+  "w": 590,
+  "h": 1280,
+  "dur": 36.9,
+  "mb": 7.39
+ },
+ "jl_daily": {
+  "group": "jl",
+  "src": "media/jl/jl_daily.mp4",
+  "poster": "media/jl/jl_daily.jpg",
+  "w": 590,
+  "h": 1280,
+  "dur": 36.9,
+  "mb": 5.64
+ },
+ "jl_daily_month": {
+  "group": "jl",
+  "src": "media/jl/jl_daily_month.mp4",
+  "poster": "media/jl/jl_daily_month.jpg",
+  "w": 590,
+  "h": 1280,
+  "dur": 37.6,
+  "mb": 5.98
+ },
+ "jl_special_bw": {
+  "group": "jl",
+  "src": "media/jl/jl_special_bw.mp4",
+  "poster": "media/jl/jl_special_bw.jpg",
+  "w": 590,
+  "h": 1280,
+  "dur": 31.0,
+  "mb": 4.65
+ },
+ "jl_profile": {
+  "group": "jl",
+  "src": "media/jl/jl_profile.mp4",
+  "poster": "media/jl/jl_profile.jpg",
+  "w": 590,
+  "h": 1280,
+  "dur": 18.9,
+  "mb": 0.73
+ },
+ "jl_daily_rewards": {
+  "group": "jl",
+  "src": "media/jl/jl_daily_rewards.mp4",
+  "poster": "media/jl/jl_daily_rewards.jpg",
+  "w": 590,
+  "h": 1280,
+  "dur": 8.6,
+  "mb": 0.44
+ },
+ "jl_special_deal": {
+  "group": "jl",
+  "src": "media/jl/jl_special_deal.mp4",
+  "poster": "media/jl/jl_special_deal.jpg",
+  "w": 590,
+  "h": 1280,
+  "dur": 7.8,
+  "mb": 0.54
+ },
+ "jl_no_ads": {
+  "group": "jl",
+  "src": "media/jl/jl_no_ads.mp4",
+  "poster": "media/jl/jl_no_ads.jpg",
+  "w": 590,
+  "h": 1280,
+  "dur": 5.2,
+  "mb": 0.47
+ },
+ "vs_gameplay": {
+  "group": "vs",
+  "src": "media/vs/vs_gameplay.mp4",
+  "poster": "media/vs/vs_gameplay.jpg",
+  "w": 590,
+  "h": 1280,
+  "dur": 51.8,
+  "mb": 5.78
+ },
+ "vs_story_sprint": {
+  "group": "vs",
+  "src": "media/vs/vs_story_sprint.mp4",
+  "poster": "media/vs/vs_story_sprint.jpg",
+  "w": 590,
+  "h": 1280,
+  "dur": 48.2,
+  "mb": 4.46
+ },
+ "vs_chapter_piece": {
+  "group": "vs",
+  "src": "media/vs/vs_chapter_piece.mp4",
+  "poster": "media/vs/vs_chapter_piece.jpg",
+  "w": 590,
+  "h": 1280,
+  "dur": 3.8,
+  "mb": 0.42
+ },
+ "vs_chapter_complete": {
+  "group": "vs",
+  "src": "media/vs/vs_chapter_complete.mp4",
+  "poster": "media/vs/vs_chapter_complete.jpg",
+  "w": 590,
+  "h": 1280,
+  "dur": 10.5,
+  "mb": 1.13
+ },
+ "ch_gameplay": {
+  "group": "ch",
+  "src": "media/ch/ch_gameplay.mp4",
+  "poster": "media/ch/ch_gameplay.jpg",
+  "w": 720,
+  "h": 1280,
+  "dur": 45.4,
+  "mb": 2.68
+ },
+ "ch_wheel": {
+  "group": "ch",
+  "src": "media/ch/ch_wheel.mp4",
+  "poster": "media/ch/ch_wheel.jpg",
+  "w": 720,
+  "h": 1280,
+  "dur": 2.9,
+  "mb": 0.2
+ },
+ "ch_hand": {
+  "group": "ch",
+  "src": "media/ch/ch_hand.mp4",
+  "poster": "media/ch/ch_hand.jpg",
+  "w": 720,
+  "h": 1280,
+  "dur": 3.2,
+  "mb": 0.19
+ },
+ "ch_portal": {
+  "group": "ch",
+  "src": "media/ch/ch_portal.mp4",
+  "poster": "media/ch/ch_portal.jpg",
+  "w": 720,
+  "h": 1280,
+  "dur": 3.9,
+  "mb": 0.25
+ },
+ "ch_map": {
+  "group": "ch",
+  "src": "media/ch/ch_map.mp4",
+  "poster": "media/ch/ch_map.jpg",
+  "w": 760,
+  "h": 1280,
+  "dur": 5.9,
+  "mb": 0.59
+ },
+ "ch_lives_popup": {
+  "group": "ch",
+  "src": "media/ch/ch_lives_popup.mp4",
+  "poster": "media/ch/ch_lives_popup.jpg",
+  "w": 760,
+  "h": 1280,
+  "dur": 3.8,
+  "mb": 0.36
+ },
+ "ch_shop": {
+  "group": "ch",
+  "src": "media/ch/ch_shop.mp4",
+  "poster": "media/ch/ch_shop.jpg",
+  "w": 760,
+  "h": 1280,
+  "dur": 16.1,
+  "mb": 2.22
+ },
+ "rw_gameplay": {
+  "group": "rw",
+  "src": "media/rw/rw_gameplay.mp4",
+  "poster": "media/rw/rw_gameplay.jpg",
+  "w": 640,
+  "h": 1280,
+  "dur": 24.2,
+  "mb": 1.11
+ },
+ "rw_complete": {
+  "group": "rw",
+  "src": "media/rw/rw_complete.mp4",
+  "poster": "media/rw/rw_complete.jpg",
+  "w": 640,
+  "h": 1280,
+  "dur": 27.5,
+  "mb": 1.48
+ },
+ "wi_gameplay": {
+  "group": "wi",
+  "src": "media/wi/wi_gameplay.mp4",
+  "poster": "media/wi/wi_gameplay.jpg",
+  "w": 640,
+  "h": 1280,
+  "dur": 26.4,
+  "mb": 1.24
+ },
+ "gnome_1": {
+  "group": "gnome",
+  "src": "media/gnome/gnome_1.mp4",
+  "poster": "media/gnome/gnome_1.jpg",
+  "w": 1280,
+  "h": 992,
+  "dur": 3.3,
+  "mb": 0.39
+ },
+ "gnome_2": {
+  "group": "gnome",
+  "src": "media/gnome/gnome_2.mp4",
+  "poster": "media/gnome/gnome_2.jpg",
+  "w": 1280,
+  "h": 992,
+  "dur": 4.7,
+  "mb": 0.52
+ },
+ "gnome_3": {
+  "group": "gnome",
+  "src": "media/gnome/gnome_3.mp4",
+  "poster": "media/gnome/gnome_3.jpg",
+  "w": 1280,
+  "h": 992,
+  "dur": 3.6,
+  "mb": 0.42
+ },
+ "girl_phone": {
+  "group": "girl",
+  "src": "media/girl/girl_phone.mp4",
+  "poster": "media/girl/girl_phone.jpg",
+  "w": 1280,
+  "h": 1280,
+  "dur": 4.0,
+  "mb": 0.42
+ },
+ "girl_book": {
+  "group": "girl",
+  "src": "media/girl/girl_book.mp4",
+  "poster": "media/girl/girl_book.jpg",
+  "w": 1280,
+  "h": 1280,
+  "dur": 4.3,
+  "mb": 0.39
+ },
+ "cats_dance": {
+  "group": "cats",
+  "src": "media/cats/cats_dance.mp4",
+  "poster": "media/cats/cats_dance.jpg",
+  "w": 1280,
+  "h": 696,
+  "dur": 5.0,
+  "mb": 0.58
+ },
+ "cats_dance_slow": {
+  "group": "cats",
+  "src": "media/cats/cats_dance_slow.mp4",
+  "poster": "media/cats/cats_dance_slow.jpg",
+  "w": 1280,
+  "h": 690,
+  "dur": 6.2,
+  "mb": 0.51
+ },
+ "win_big_start": {
+  "group": "slot",
+  "src": "media/slot/win_big_start.mp4",
+  "poster": "media/slot/win_big_start.jpg",
+  "w": 564,
+  "h": 1280,
+  "dur": 2.0,
+  "mb": 0.56
+ },
+ "win_big_idle": {
+  "group": "slot",
+  "src": "media/slot/win_big_idle.mp4",
+  "poster": "media/slot/win_big_idle.jpg",
+  "w": 564,
+  "h": 1280,
+  "dur": 4.0,
+  "mb": 0.68
+ },
+ "win_big_to_mega": {
+  "group": "slot",
+  "src": "media/slot/win_big_to_mega.mp4",
+  "poster": "media/slot/win_big_to_mega.jpg",
+  "w": 564,
+  "h": 1280,
+  "dur": 2.0,
+  "mb": 0.73
+ },
+ "win_mega_idle": {
+  "group": "slot",
+  "src": "media/slot/win_mega_idle.mp4",
+  "poster": "media/slot/win_mega_idle.jpg",
+  "w": 564,
+  "h": 1280,
+  "dur": 4.0,
+  "mb": 0.74
+ },
+ "win_mega_to_huge": {
+  "group": "slot",
+  "src": "media/slot/win_mega_to_huge.mp4",
+  "poster": "media/slot/win_mega_to_huge.jpg",
+  "w": 564,
+  "h": 1280,
+  "dur": 2.0,
+  "mb": 0.71
+ },
+ "win_huge_idle": {
+  "group": "slot",
+  "src": "media/slot/win_huge_idle.mp4",
+  "poster": "media/slot/win_huge_idle.jpg",
+  "w": 564,
+  "h": 1280,
+  "dur": 4.0,
+  "mb": 0.68
+ },
+ "story_boat": {
+  "group": "stories",
+  "src": "media/stories/story_boat.mp4",
+  "poster": "media/stories/story_boat.jpg",
+  "w": 720,
+  "h": 1280,
+  "dur": 6.7,
+  "mb": 3.49
+ },
+ "story_magic": {
+  "group": "stories",
+  "src": "media/stories/story_magic.mp4",
+  "poster": "media/stories/story_magic.jpg",
+  "w": 720,
+  "h": 1280,
+  "dur": 9.4,
+  "mb": 2.26
+ },
+ "story_football": {
+  "group": "stories",
+  "src": "media/stories/story_football.mp4",
+  "poster": "media/stories/story_football.jpg",
+  "w": 720,
+  "h": 1280,
+  "dur": 5.9,
+  "mb": 1.97
+ },
+ "story_gate": {
+  "group": "stories",
+  "src": "media/stories/story_gate.mp4",
+  "poster": "media/stories/story_gate.jpg",
+  "w": 1280,
+  "h": 1280,
+  "dur": 5.9,
+  "mb": 0.75
+ },
+ "room_13": {
+  "group": "rooms",
+  "src": "media/rooms/room_13.mp4",
+  "poster": "media/rooms/room_13.jpg",
+  "w": 1280,
+  "h": 680,
+  "dur": 10.2,
+  "mb": 0.76
+ },
+ "room_14": {
+  "group": "rooms",
+  "src": "media/rooms/room_14.mp4",
+  "poster": "media/rooms/room_14.jpg",
+  "w": 1280,
+  "h": 702,
+  "dur": 10.0,
+  "mb": 1.05
+ },
+ "room_17": {
+  "group": "rooms",
+  "src": "media/rooms/room_17.mp4",
+  "poster": "media/rooms/room_17.jpg",
+  "w": 1280,
+  "h": 692,
+  "dur": 10.2,
+  "mb": 1.05
+ },
+ "room_tea_blue": {
+  "group": "rooms",
+  "src": "media/rooms/room_tea_blue.mp4",
+  "poster": "media/rooms/room_tea_blue.jpg",
+  "w": 1280,
+  "h": 718,
+  "dur": 10.0,
+  "mb": 1.1
+ },
+ "room_green_1": {
+  "group": "rooms",
+  "src": "media/rooms/room_green_1.mp4",
+  "poster": "media/rooms/room_green_1.jpg",
+  "w": 1280,
+  "h": 732,
+  "dur": 10.0,
+  "mb": 1.33
+ },
+ "room_green_2": {
+  "group": "rooms",
+  "src": "media/rooms/room_green_2.mp4",
+  "poster": "media/rooms/room_green_2.jpg",
+  "w": 1280,
+  "h": 718,
+  "dur": 10.0,
+  "mb": 1.25
+ },
+ "repair_destruction": {
+  "group": "repair",
+  "src": "media/repair/repair_destruction.mp4",
+  "poster": "media/repair/repair_destruction.jpg",
+  "w": 1280,
+  "h": 704,
+  "dur": 9.6,
+  "mb": 0.52
+ },
+ "repair_extinguish": {
+  "group": "repair",
+  "src": "media/repair/repair_extinguish.mp4",
+  "poster": "media/repair/repair_extinguish.jpg",
+  "w": 1280,
+  "h": 704,
+  "dur": 4.9,
+  "mb": 0.26
+ },
+ "repair_ladder": {
+  "group": "repair",
+  "src": "media/repair/repair_ladder.mp4",
+  "poster": "media/repair/repair_ladder.jpg",
+  "w": 1280,
+  "h": 704,
+  "dur": 4.3,
+  "mb": 0.21
+ },
+ "witch": {
+  "group": "chars",
+  "src": "media/chars/witch.mp4",
+  "poster": "media/chars/witch.jpg",
+  "w": 1010,
+  "h": 1280,
+  "dur": 2.0,
+  "mb": 0.18
+ },
+ "irva": {
+  "group": "chars",
+  "src": "media/chars/irva.mp4",
+  "poster": "media/chars/irva.jpg",
+  "w": 966,
+  "h": 1280,
+  "dur": 2.0,
+  "mb": 0.25
+ },
+ "margot": {
+  "group": "chars",
+  "src": "media/chars/margot.mp4",
+  "poster": "media/chars/margot.jpg",
+  "w": 990,
+  "h": 1280,
+  "dur": 4.0,
+  "mb": 0.54
+ },
+ "grandma_idle": {
+  "group": "chars",
+  "src": "media/chars/grandma_idle.mp4",
+  "poster": "media/chars/grandma_idle.jpg",
+  "w": 928,
+  "h": 1216,
+  "dur": 10.0,
+  "mb": 1.04
+ },
+ "grandma_smile": {
+  "group": "chars",
+  "src": "media/chars/grandma_smile.mp4",
+  "poster": "media/chars/grandma_smile.jpg",
+  "w": 912,
+  "h": 1200,
+  "dur": 7.9,
+  "mb": 0.84
+ },
+ "grandma_lie": {
+  "group": "chars",
+  "src": "media/chars/grandma_lie.mp4",
+  "poster": "media/chars/grandma_lie.jpg",
+  "w": 976,
+  "h": 1280,
+  "dur": 10.0,
+  "mb": 1.3
+ },
+ "bw_discontent": {
+  "group": "chars",
+  "src": "media/chars/bw_discontent.mp4",
+  "poster": "media/chars/bw_discontent.jpg",
+  "w": 992,
+  "h": 1152,
+  "dur": 10.0,
+  "mb": 1.02
+ },
+ "bw_evil_plan": {
+  "group": "chars",
+  "src": "media/chars/bw_evil_plan.mp4",
+  "poster": "media/chars/bw_evil_plan.jpg",
+  "w": 960,
+  "h": 1136,
+  "dur": 10.0,
+  "mb": 0.98
+ },
+ "fx_ball": {
+  "group": "fx",
+  "src": "media/fx/fx_ball.mp4",
+  "poster": "media/fx/fx_ball.jpg",
+  "w": 704,
+  "h": 928,
+  "dur": 10.1,
+  "mb": 0.81
+ },
+ "fx_bomb": {
+  "group": "fx",
+  "src": "media/fx/fx_bomb.mp4",
+  "poster": "media/fx/fx_bomb.jpg",
+  "w": 1280,
+  "h": 1280,
+  "dur": 21.1,
+  "mb": 3.87
+ }
+}
