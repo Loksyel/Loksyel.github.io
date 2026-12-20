@@ -26,8 +26,8 @@
   "poster": "media/jl/jl_level_complete.jpg",
   "w": 590,
   "h": 1280,
-  "dur": 22.0,
-  "mb": 6.28
+  "dur": 18.1,
+  "mb": 2.39
  },
  "jl_chapter_complete": {
   "group": "jl",
@@ -36,7 +36,7 @@
   "poster": "media/jl/jl_chapter_complete.jpg",
   "w": 590,
   "h": 1280,
-  "dur": 5.5,
+  "dur": 6.7,
   "mb": 1.27
  },
  "jl_race_start": {
@@ -208,16 +208,6 @@
   "h": 1280,
   "dur": 11.6,
   "mb": 2.1
- },
- "vs_chapter_piece": {
-  "group": "vs",
-  "src": "media/vs/vs_chapter_piece.mp4",
-  "src_m": "media/vs/vs_chapter_piece_m.mp4",
-  "poster": "media/vs/vs_chapter_piece.jpg",
-  "w": 590,
-  "h": 1280,
-  "dur": 3.8,
-  "mb": 0.42
  },
  "vs_chapter_complete": {
   "group": "vs",

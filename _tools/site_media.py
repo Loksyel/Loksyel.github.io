@@ -21,8 +21,8 @@ ITEMS = [
     # JigLive
     ("jl", "jl_gameplay", G + "/JL/Gameplay/JL_gameplay.mp4", 12),
     ("jl", "jl_big_match", G + "/JL/BigMatch/JL_big_match.mp4", None),
-    ("jl", "jl_level_complete", G + "/JL/Win/JL_level_complete.mp4", 15),
-    ("jl", "jl_chapter_complete", G + "/JL/Chapter/JL_chapter_complete.mp4", 3),
+    ("jl", "jl_level_complete", G + "/JL/Win/JL_level_complete.mp4", 8),
+    ("jl", "jl_chapter_complete", G + "/JL/Chapter/JL_chapter_complete.mp4", 4.5),
     ("jl", "jl_race_start", G + "/JL/Race/JL_race_start.mp4", 0.5),
     ("jl", "jl_race_progress", G + "/JL/Race/JL_race_progress.mp4", 5),
     ("jl", "jl_race_finish", G + "/JL/Race/JL_race_finish.mp4", 7),
