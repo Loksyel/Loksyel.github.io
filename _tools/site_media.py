@@ -38,7 +38,7 @@ ITEMS = [
     ("jl", "jl_special_deal", G + "/JL/SpecialDeal/JL_special_deal.mp4", None),
     ("jl", "jl_no_ads", G + "/JL/NoAds/JL_no_ads.mp4", 2),
     # Video Solitaire
-    ("vs", "vs_gameplay", G + "/VS/Gameplay/VS_gameplay60.mp4", 6),
+    ("vs", "vs_gameplay", G + "/VS/Gameplay/VS_gameplay60.mp4", 6),  # TODO: replace with the dense 30 fps cut once approved
     # ("vs", "vs_combos", G + "/VS/Combos/VS_combos.mp4", 1.2),  # off: combo labels vanish too fast in the recording
     ("vs", "vs_chapter_piece", G + "/VS/Chapter/VS_chapter_piece.mp4", 2),
     ("vs", "vs_chapter_complete", G + "/VS/Chapter/VS_chapter_complete.mp4", 5.5),
@@ -103,7 +103,7 @@ def probe(src):
     return int(h) * 3600 + int(m) * 60 + float(s), int(w), int(hh)
 
 
-FPS60 = {"vs_gameplay", "vs_combos"}  # re-recorded at 60 fps: keep it (smooth particles)
+FPS60 = set()  # VS is recorded at 30 fps in real time now (60 fps made the editor slow the game down)  # re-recorded at 60 fps: keep it (smooth particles)
 
 
 def encode(item):
