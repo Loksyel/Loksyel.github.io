@@ -42,7 +42,7 @@ Source videos/GIFs live outside the repo: `D:\My Work\portfolio\PortfolioArtifac
 - The 2-page "About me" PDF is built from `_tools/pdf/cv.html` (thumbnails in `_tools/pdf/thumbs/`) by `python _tools/build_pdf.py` straight into `cv/Anastasiia_Hromova_Portfolio.pdf`, which the "About me · PDF" button in About opens in a new tab. To change the PDF: edit `cv.html`, run `build_pdf.py`, commit and push. Keep its texts in sync with About on the site. `_tools/pdf/portfolio.html` is an older 7-page layout (not used).
 - Header: "Senior Technical Animator", one lead line. Do not stress one engine ("integrated into any engine"); no "tech lead" in the header.
 - About: one short AI line in the same voice as the bio (no deep detail, no specific AI vendor names).
-- Animation section on top: Video stories, Girl, then one full-width **Characters** block (main heroes PenPen, Irva, Margot in the first row; Grandma, Businesswoman and Gnome as titled sub-groups under them). "More animation" (below Games) is only non-character work: cats, slot, interiors, room repair, FX. Do not move groups up or down unless asked.
+- Animation section on top: Video stories, Cozy evening (girl with phone and book; not "Girl"), then one full-width **Characters** block (main heroes PenPen, Irva, Margot in the first row; Grandma, Businesswoman and Gnome as titled sub-groups under them). "More animation" (below Games) is only non-character work: cats, slot, interiors, room repair, FX. Do not move groups up or down unless asked.
 - Related clips are grouped visibly side by side; never hide them in tabs or "show more".
 - Games section note: animation and effects were made and integrated by the owner.
 - Clip edits: cut only in calm moments (never mid-animation, never inside one open popup, let transitions finish), no speed-up, keep clips short, no idle-only popups.
@@ -51,6 +51,13 @@ Source videos/GIFs live outside the repo: `D:\My Work\portfolio\PortfolioArtifac
 - Tab icon `favicon.ico` (+ `img/icon-192.png`, `img/apple-touch-icon.png`) is her face from the banner; link preview image for messengers/LinkedIn is `img/og.jpg` (1200×630 banner crop). Both cut from `_tools/banner/out/pixel4/wide_1.png`.
 
 - Phones: card previews use light copies `media/<group>/<name>_m.mp4` (long side 640, written by `site_media.py` next to each clip; the viewer still plays the full clip). On touch screens at most 2 card previews play at once; the showreel plays only clips inside the strip and pauses when scrolled away. No fixed background or blur under the menu on touch screens (they made scrolling stutter on weak phones).
+
+## Recording game clips in Unity (Video Solitaire, 2026-12)
+- Unity Recorder in Constant 60 fps mode advances game time 1/60 s per frame, but most of the game's particle systems use *unscaled* (real) time, so when the editor renders slower than 60 fps they play sped up in the video. Before recording, in Play Mode, hook `Canvas.willRenderCanvases` and set `main.useUnscaledTime = false` on every scene ParticleSystem each frame (runtime only, never on prefab assets).
+- The Recorder's movie encoder crashed Unity on low RAM; record a JPEG frame sequence (ImageRecorderSettings, 60 fps) and assemble it with ffmpeg instead.
+- Keep `vs_gameplay` and `vs_combos` at 60 fps on the site (`FPS60` in `site_media.py`).
+- Unfocused editor does not tick: turn on auto-tick / Run In Background before Play Mode.
+- Turn ads off with the game's cheats before recording and restore them after.
 
 ## Gotchas
 - `site_media.py` rewrites every poster on each run; a browser that loaded the page mid-run can cache a broken poster (fix: hard refresh, or touch the jpg and rebuild).

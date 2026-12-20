@@ -38,7 +38,8 @@ ITEMS = [
     ("jl", "jl_special_deal", G + "/JL/SpecialDeal/JL_special_deal.mp4", None),
     ("jl", "jl_no_ads", G + "/JL/NoAds/JL_no_ads.mp4", 2),
     # Video Solitaire
-    ("vs", "vs_gameplay", G + "/VS/Gameplay/VS_gameplay.mp4", 8),
+    ("vs", "vs_gameplay", G + "/VS/Gameplay/VS_gameplay60.mp4", 6),
+    ("vs", "vs_combos", G + "/VS/Combos/VS_combos.mp4", 1.2),
     ("vs", "vs_chapter_piece", G + "/VS/Chapter/VS_chapter_piece.mp4", 2),
     ("vs", "vs_chapter_complete", G + "/VS/Chapter/VS_chapter_complete.mp4", 5.5),
     # Colorwood Hexa
@@ -101,22 +102,26 @@ def probe(src):
     return int(h) * 3600 + int(m) * 60 + float(s), int(w), int(hh)
 
 
+FPS60 = {"vs_gameplay", "vs_combos"}  # re-recorded at 60 fps: keep it (smooth particles)
+
+
 def encode(item):
     group, name, src, poster_t = item
+    fps = 60 if name in FPS60 else 30
     dur, w, h = probe(src)
     out_dir = f"{MEDIA}/{group}"
     os.makedirs(out_dir, exist_ok=True)
     mp4, jpg = f"{out_dir}/{name}.mp4", f"{out_dir}/{name}.jpg"
     scale = "scale=-2:'trunc(min(1280,ih)/2)*2'" if h >= w else "scale='trunc(min(1280,iw)/2)*2':-2"
-    if not os.path.exists(mp4) or "--force" in sys.argv:
+    if not os.path.exists(mp4) or os.path.getsize(mp4) < 10000 or "--force" in sys.argv:  # <10 KB = stub from a failed run
         r = subprocess.run([FF, "-hide_banner", "-loglevel", "error", "-y", "-i", src, "-an",
-                            "-vf", f"{scale}:flags=lanczos,fps=30,format=yuv420p",
+                            "-vf", f"{scale}:flags=lanczos,fps={fps},format=yuv420p",
                             "-c:v", "libx264", "-preset", "slow", "-crf", "24", "-profile:v", "high", "-level", "4.1",
                             "-x264-params", "ref=3", "-movflags", "+faststart", mp4], capture_output=True, text=True)
         if r.returncode:
             return name, "FAILED " + r.stderr[-400:]
     small = f"{out_dir}/{name}_m.mp4"  # light copy for phones: card previews only
-    if not os.path.exists(small) or os.path.getmtime(small) < os.path.getmtime(mp4) or "--force" in sys.argv:
+    if not os.path.exists(small) or os.path.getsize(small) < 10000 or os.path.getmtime(small) < os.path.getmtime(mp4) or "--force" in sys.argv:
         sc = "scale=-2:'trunc(min(640,ih)/2)*2'" if h >= w else "scale='trunc(min(640,iw)/2)*2':-2"
         r = subprocess.run([FF, "-hide_banner", "-loglevel", "error", "-y", "-i", mp4, "-an",
                             "-vf", f"{sc}:flags=lanczos,format=yuv420p",
