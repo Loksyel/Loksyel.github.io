@@ -11,7 +11,7 @@ FF = imageio_ffmpeg.get_ffmpeg_exe()
 SITE = os.path.dirname(TOOLS)
 M = json.load(open(f"{SITE}/media/manifest.json"))
 REEL = ["story_boat", "jl_race_finish", "witch", "girl_phone", "jl_star_trail_stage", "story_magic", "gnome_1",
-        "vs_chapter_piece", "cats_dance", "jl_big_match", "story_football", "win_big_to_mega", "girl_book",
+        "vs_combos", "cats_dance", "jl_big_match", "story_football", "win_big_to_mega", "girl_book",
         "jl_star_trail_start"]
 os.makedirs(f"{SITE}/media/reel", exist_ok=True)
 

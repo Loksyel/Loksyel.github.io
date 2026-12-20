@@ -42,7 +42,7 @@ ITEMS = [
     ("vs", "vs_gameplay", G + "/VS/Gameplay/VS_level_start.mp4", 6),
     ("vs", "vs_combos", G + "/VS/Combos/VS_combos.mp4", 1.6),
     ("vs", "vs_win", G + "/VS/Win/VS_win_popup.mp4", 2.5),
-    ("vs", "vs_chapter_piece", G + "/VS/Chapter/VS_chapter_piece.mp4", 2),
+    # off (owner removed it 2026-12-21): ("vs", "vs_chapter_piece", G + "/VS/Chapter/VS_chapter_piece.mp4", 2),
     ("vs", "vs_chapter_complete", G + "/VS/Chapter/VS_chapter_complete.mp4", 5.5),
     # Colorwood Hexa
     ("ch", "ch_gameplay", G + "/ColorwoodHexa/CH_gameplay.mp4", None),
