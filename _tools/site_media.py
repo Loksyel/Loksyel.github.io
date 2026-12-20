@@ -115,11 +115,20 @@ def encode(item):
                             "-x264-params", "ref=3", "-movflags", "+faststart", mp4], capture_output=True, text=True)
         if r.returncode:
             return name, "FAILED " + r.stderr[-400:]
+    small = f"{out_dir}/{name}_m.mp4"  # light copy for phones: card previews only
+    if not os.path.exists(small) or os.path.getmtime(small) < os.path.getmtime(mp4) or "--force" in sys.argv:
+        sc = "scale=-2:'trunc(min(640,ih)/2)*2'" if h >= w else "scale='trunc(min(640,iw)/2)*2':-2"
+        r = subprocess.run([FF, "-hide_banner", "-loglevel", "error", "-y", "-i", mp4, "-an",
+                            "-vf", f"{sc}:flags=lanczos,format=yuv420p",
+                            "-c:v", "libx264", "-preset", "slow", "-crf", "26", "-profile:v", "main", "-level", "3.1",
+                            "-movflags", "+faststart", small], capture_output=True, text=True)
+        if r.returncode:
+            return name, "FAILED small " + r.stderr[-400:]
     t = poster_t if poster_t is not None else round(dur * 0.4, 2)
     subprocess.run([FF, "-hide_banner", "-loglevel", "error", "-y", "-ss", str(min(t, max(0, dur - 0.1))), "-i", mp4,
                     "-frames:v", "1", "-vf", "scale='min(720,iw)':-2", "-q:v", "4", jpg])
     _, ow, oh = probe(mp4)
-    return name, {"group": group, "src": f"media/{group}/{name}.mp4", "poster": f"media/{group}/{name}.jpg",
+    return name, {"group": group, "src": f"media/{group}/{name}.mp4", "src_m": f"media/{group}/{name}_m.mp4", "poster": f"media/{group}/{name}.jpg",
                   "w": ow, "h": oh, "dur": round(dur, 1), "mb": round(os.path.getsize(mp4) / 1e6, 2)}
 
 

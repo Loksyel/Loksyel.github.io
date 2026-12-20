@@ -50,6 +50,8 @@ Source videos/GIFs live outside the repo: `D:\My Work\portfolio\PortfolioArtifac
 
 - Tab icon `favicon.ico` (+ `img/icon-192.png`, `img/apple-touch-icon.png`) is her face from the banner; link preview image for messengers/LinkedIn is `img/og.jpg` (1200×630 banner crop). Both cut from `_tools/banner/out/pixel4/wide_1.png`.
 
+- Phones: card previews use light copies `media/<group>/<name>_m.mp4` (long side 640, written by `site_media.py` next to each clip; the viewer still plays the full clip). On touch screens at most 2 card previews play at once; the showreel plays only clips inside the strip and pauses when scrolled away. No fixed background or blur under the menu on touch screens (they made scrolling stutter on weak phones).
+
 ## Gotchas
 - `site_media.py` rewrites every poster on each run; a browser that loaded the page mid-run can cache a broken poster (fix: hard refresh, or touch the jpg and rebuild).
 - Cache-busting uses file mtimes, so after replacing a media file just rebuild; users may still need Ctrl+F5.

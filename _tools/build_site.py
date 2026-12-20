@@ -62,7 +62,7 @@ E = html.escape
 def card(key, label):
     m = M[key]
     ratio = m["w"] / m["h"]
-    return (f'<figure class="card" tabindex="0" data-src="{m["src"]}" data-title="{E(label)}" '
+    return (f'<figure class="card" tabindex="0" data-src="{m["src"]}" data-src-m="{m.get("src_m", m["src"])}" data-title="{E(label)}" '
             f'style="--ar:{m["w"]}/{m["h"]};--r:{m["w"] / m["h"]:.3f}"{" data-wide" if m["w"] / m["h"] > 1.3 else (" data-sq" if m["w"] / m["h"] > 0.75 else "")}>'
             f'<div class="frame"><img src="{m["poster"]}" alt="{E(label)}" loading="lazy" width="{m["w"]}" height="{m["h"]}">'
             f'<span class="play" aria-hidden="true"></span></div>'
@@ -107,7 +107,7 @@ reel_keys = json.load(open(f"{SITE}/media/reel/reel.json"))
 reel_html = ('<div class="reel" aria-label="Showreel"><div class="track">' + "".join(
     f'<button class="ri" data-src="{M[k]["src"]}" data-poster="{M[k]["poster"]}" data-title="{E(TITLES.get(k, k))}" '
     f'style="--r:{M[k]["w"] / M[k]["h"]:.3f}"><video src="media/reel/{k}.mp4" poster="{M[k]["poster"]}" muted loop playsinline '
-    f'autoplay preload="metadata"></video></button>' for k in reel_keys if k in M) + '</div></div>')
+    f'preload="metadata"></video></button>' for k in reel_keys if k in M) + '</div></div>')
 
 page = open(TOOLS + "/site_template.html", encoding="utf-8").read()
 page = (page.replace("{{GAMES}}", "\n".join(games_html)).replace("{{ANIM}}", "\n".join(anim_html)).replace("{{REEL}}", reel_html).replace("{{MORE}}", "\n".join(more_html))
@@ -117,6 +117,6 @@ def _bust(m):
     url = m.group(2)
     p = os.path.join(SITE, url)
     return f'{m.group(1)}{url}?v={int(os.path.getmtime(p))}' if os.path.isfile(p) else m.group(0)
-page = re.sub(r'((?:src|poster|data-src|data-poster)="|url\()((?:img|media)/[^"?)]+)', _bust, page)
+page = re.sub(r'((?:src|poster|data-src|data-src-m|data-poster)="|url\()((?:img|media)/[^"?)]+)', _bust, page)
 open(f"{SITE}/index.html", "w", encoding="utf-8").write(page)
 print("index.html", len(page) // 1024, "KB;", "CV:", cv or "none")

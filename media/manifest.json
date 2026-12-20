@@ -2,6 +2,7 @@
  "jl_gameplay": {
   "group": "jl",
   "src": "media/jl/jl_gameplay.mp4",
+  "src_m": "media/jl/jl_gameplay_m.mp4",
   "poster": "media/jl/jl_gameplay.jpg",
   "w": 590,
   "h": 1280,
@@ -11,6 +12,7 @@
  "jl_big_match": {
   "group": "jl",
   "src": "media/jl/jl_big_match.mp4",
+  "src_m": "media/jl/jl_big_match_m.mp4",
   "poster": "media/jl/jl_big_match.jpg",
   "w": 590,
   "h": 1280,
@@ -20,6 +22,7 @@
  "jl_level_complete": {
   "group": "jl",
   "src": "media/jl/jl_level_complete.mp4",
+  "src_m": "media/jl/jl_level_complete_m.mp4",
   "poster": "media/jl/jl_level_complete.jpg",
   "w": 590,
   "h": 1280,
@@ -29,6 +32,7 @@
  "jl_chapter_complete": {
   "group": "jl",
   "src": "media/jl/jl_chapter_complete.mp4",
+  "src_m": "media/jl/jl_chapter_complete_m.mp4",
   "poster": "media/jl/jl_chapter_complete.jpg",
   "w": 590,
   "h": 1280,
@@ -38,6 +42,7 @@
  "jl_race_start": {
   "group": "jl",
   "src": "media/jl/jl_race_start.mp4",
+  "src_m": "media/jl/jl_race_start_m.mp4",
   "poster": "media/jl/jl_race_start.jpg",
   "w": 590,
   "h": 1280,
@@ -47,6 +52,7 @@
  "jl_race_progress": {
   "group": "jl",
   "src": "media/jl/jl_race_progress.mp4",
+  "src_m": "media/jl/jl_race_progress_m.mp4",
   "poster": "media/jl/jl_race_progress.jpg",
   "w": 590,
   "h": 1280,
@@ -56,6 +62,7 @@
  "jl_race_finish": {
   "group": "jl",
   "src": "media/jl/jl_race_finish.mp4",
+  "src_m": "media/jl/jl_race_finish_m.mp4",
   "poster": "media/jl/jl_race_finish.jpg",
   "w": 590,
   "h": 1280,
@@ -65,6 +72,7 @@
  "jl_star_trail_start": {
   "group": "jl",
   "src": "media/jl/jl_star_trail_start.mp4",
+  "src_m": "media/jl/jl_star_trail_start_m.mp4",
   "poster": "media/jl/jl_star_trail_start.jpg",
   "w": 590,
   "h": 1280,
@@ -74,6 +82,7 @@
  "jl_star_trail_stage": {
   "group": "jl",
   "src": "media/jl/jl_star_trail_stage.mp4",
+  "src_m": "media/jl/jl_star_trail_stage_m.mp4",
   "poster": "media/jl/jl_star_trail_stage.jpg",
   "w": 590,
   "h": 1280,
@@ -83,6 +92,7 @@
  "jl_tournament": {
   "group": "jl",
   "src": "media/jl/jl_tournament.mp4",
+  "src_m": "media/jl/jl_tournament_m.mp4",
   "poster": "media/jl/jl_tournament.jpg",
   "w": 590,
   "h": 1280,
@@ -92,6 +102,7 @@
  "jl_story": {
   "group": "jl",
   "src": "media/jl/jl_story.mp4",
+  "src_m": "media/jl/jl_story_m.mp4",
   "poster": "media/jl/jl_story.jpg",
   "w": 590,
   "h": 1280,
@@ -101,6 +112,7 @@
  "jl_daily": {
   "group": "jl",
   "src": "media/jl/jl_daily.mp4",
+  "src_m": "media/jl/jl_daily_m.mp4",
   "poster": "media/jl/jl_daily.jpg",
   "w": 590,
   "h": 1280,
@@ -110,6 +122,7 @@
  "jl_daily_month": {
   "group": "jl",
   "src": "media/jl/jl_daily_month.mp4",
+  "src_m": "media/jl/jl_daily_month_m.mp4",
   "poster": "media/jl/jl_daily_month.jpg",
   "w": 590,
   "h": 1280,
@@ -119,6 +132,7 @@
  "jl_special_bw": {
   "group": "jl",
   "src": "media/jl/jl_special_bw.mp4",
+  "src_m": "media/jl/jl_special_bw_m.mp4",
   "poster": "media/jl/jl_special_bw.jpg",
   "w": 590,
   "h": 1280,
@@ -128,6 +142,7 @@
  "jl_profile": {
   "group": "jl",
   "src": "media/jl/jl_profile.mp4",
+  "src_m": "media/jl/jl_profile_m.mp4",
   "poster": "media/jl/jl_profile.jpg",
   "w": 590,
   "h": 1280,
@@ -137,6 +152,7 @@
  "jl_daily_rewards": {
   "group": "jl",
   "src": "media/jl/jl_daily_rewards.mp4",
+  "src_m": "media/jl/jl_daily_rewards_m.mp4",
   "poster": "media/jl/jl_daily_rewards.jpg",
   "w": 590,
   "h": 1280,
@@ -146,6 +162,7 @@
  "jl_special_deal": {
   "group": "jl",
   "src": "media/jl/jl_special_deal.mp4",
+  "src_m": "media/jl/jl_special_deal_m.mp4",
   "poster": "media/jl/jl_special_deal.jpg",
   "w": 590,
   "h": 1280,
@@ -155,6 +172,7 @@
  "jl_no_ads": {
   "group": "jl",
   "src": "media/jl/jl_no_ads.mp4",
+  "src_m": "media/jl/jl_no_ads_m.mp4",
   "poster": "media/jl/jl_no_ads.jpg",
   "w": 590,
   "h": 1280,
@@ -164,6 +182,7 @@
  "vs_gameplay": {
   "group": "vs",
   "src": "media/vs/vs_gameplay.mp4",
+  "src_m": "media/vs/vs_gameplay_m.mp4",
   "poster": "media/vs/vs_gameplay.jpg",
   "w": 590,
   "h": 1280,
@@ -173,6 +192,7 @@
  "vs_story_sprint": {
   "group": "vs",
   "src": "media/vs/vs_story_sprint.mp4",
+  "src_m": "media/vs/vs_story_sprint_m.mp4",
   "poster": "media/vs/vs_story_sprint.jpg",
   "w": 590,
   "h": 1280,
@@ -182,6 +202,7 @@
  "vs_chapter_piece": {
   "group": "vs",
   "src": "media/vs/vs_chapter_piece.mp4",
+  "src_m": "media/vs/vs_chapter_piece_m.mp4",
   "poster": "media/vs/vs_chapter_piece.jpg",
   "w": 590,
   "h": 1280,
@@ -191,6 +212,7 @@
  "vs_chapter_complete": {
   "group": "vs",
   "src": "media/vs/vs_chapter_complete.mp4",
+  "src_m": "media/vs/vs_chapter_complete_m.mp4",
   "poster": "media/vs/vs_chapter_complete.jpg",
   "w": 590,
   "h": 1280,
@@ -200,6 +222,7 @@
  "ch_gameplay": {
   "group": "ch",
   "src": "media/ch/ch_gameplay.mp4",
+  "src_m": "media/ch/ch_gameplay_m.mp4",
   "poster": "media/ch/ch_gameplay.jpg",
   "w": 720,
   "h": 1280,
@@ -209,6 +232,7 @@
  "ch_wheel": {
   "group": "ch",
   "src": "media/ch/ch_wheel.mp4",
+  "src_m": "media/ch/ch_wheel_m.mp4",
   "poster": "media/ch/ch_wheel.jpg",
   "w": 720,
   "h": 1280,
@@ -218,6 +242,7 @@
  "ch_hand": {
   "group": "ch",
   "src": "media/ch/ch_hand.mp4",
+  "src_m": "media/ch/ch_hand_m.mp4",
   "poster": "media/ch/ch_hand.jpg",
   "w": 720,
   "h": 1280,
@@ -227,6 +252,7 @@
  "ch_portal": {
   "group": "ch",
   "src": "media/ch/ch_portal.mp4",
+  "src_m": "media/ch/ch_portal_m.mp4",
   "poster": "media/ch/ch_portal.jpg",
   "w": 720,
   "h": 1280,
@@ -236,6 +262,7 @@
  "ch_map": {
   "group": "ch",
   "src": "media/ch/ch_map.mp4",
+  "src_m": "media/ch/ch_map_m.mp4",
   "poster": "media/ch/ch_map.jpg",
   "w": 760,
   "h": 1280,
@@ -245,6 +272,7 @@
  "ch_lives_popup": {
   "group": "ch",
   "src": "media/ch/ch_lives_popup.mp4",
+  "src_m": "media/ch/ch_lives_popup_m.mp4",
   "poster": "media/ch/ch_lives_popup.jpg",
   "w": 760,
   "h": 1280,
@@ -254,6 +282,7 @@
  "ch_shop": {
   "group": "ch",
   "src": "media/ch/ch_shop.mp4",
+  "src_m": "media/ch/ch_shop_m.mp4",
   "poster": "media/ch/ch_shop.jpg",
   "w": 760,
   "h": 1280,
@@ -263,6 +292,7 @@
  "rw_gameplay": {
   "group": "rw",
   "src": "media/rw/rw_gameplay.mp4",
+  "src_m": "media/rw/rw_gameplay_m.mp4",
   "poster": "media/rw/rw_gameplay.jpg",
   "w": 640,
   "h": 1280,
@@ -272,6 +302,7 @@
  "rw_complete": {
   "group": "rw",
   "src": "media/rw/rw_complete.mp4",
+  "src_m": "media/rw/rw_complete_m.mp4",
   "poster": "media/rw/rw_complete.jpg",
   "w": 640,
   "h": 1280,
@@ -281,6 +312,7 @@
  "wi_gameplay": {
   "group": "wi",
   "src": "media/wi/wi_gameplay.mp4",
+  "src_m": "media/wi/wi_gameplay_m.mp4",
   "poster": "media/wi/wi_gameplay.jpg",
   "w": 640,
   "h": 1280,
@@ -290,6 +322,7 @@
  "gnome_1": {
   "group": "gnome",
   "src": "media/gnome/gnome_1.mp4",
+  "src_m": "media/gnome/gnome_1_m.mp4",
   "poster": "media/gnome/gnome_1.jpg",
   "w": 1280,
   "h": 992,
@@ -299,6 +332,7 @@
  "gnome_2": {
   "group": "gnome",
   "src": "media/gnome/gnome_2.mp4",
+  "src_m": "media/gnome/gnome_2_m.mp4",
   "poster": "media/gnome/gnome_2.jpg",
   "w": 1280,
   "h": 992,
@@ -308,6 +342,7 @@
  "gnome_3": {
   "group": "gnome",
   "src": "media/gnome/gnome_3.mp4",
+  "src_m": "media/gnome/gnome_3_m.mp4",
   "poster": "media/gnome/gnome_3.jpg",
   "w": 1280,
   "h": 992,
@@ -317,6 +352,7 @@
  "girl_phone": {
   "group": "girl",
   "src": "media/girl/girl_phone.mp4",
+  "src_m": "media/girl/girl_phone_m.mp4",
   "poster": "media/girl/girl_phone.jpg",
   "w": 1280,
   "h": 1280,
@@ -326,6 +362,7 @@
  "girl_book": {
   "group": "girl",
   "src": "media/girl/girl_book.mp4",
+  "src_m": "media/girl/girl_book_m.mp4",
   "poster": "media/girl/girl_book.jpg",
   "w": 1280,
   "h": 1280,
@@ -335,6 +372,7 @@
  "cats_dance": {
   "group": "cats",
   "src": "media/cats/cats_dance.mp4",
+  "src_m": "media/cats/cats_dance_m.mp4",
   "poster": "media/cats/cats_dance.jpg",
   "w": 1280,
   "h": 696,
@@ -344,6 +382,7 @@
  "cats_dance_slow": {
   "group": "cats",
   "src": "media/cats/cats_dance_slow.mp4",
+  "src_m": "media/cats/cats_dance_slow_m.mp4",
   "poster": "media/cats/cats_dance_slow.jpg",
   "w": 1280,
   "h": 690,
@@ -353,6 +392,7 @@
  "win_big_start": {
   "group": "slot",
   "src": "media/slot/win_big_start.mp4",
+  "src_m": "media/slot/win_big_start_m.mp4",
   "poster": "media/slot/win_big_start.jpg",
   "w": 564,
   "h": 1280,
@@ -362,6 +402,7 @@
  "win_big_idle": {
   "group": "slot",
   "src": "media/slot/win_big_idle.mp4",
+  "src_m": "media/slot/win_big_idle_m.mp4",
   "poster": "media/slot/win_big_idle.jpg",
   "w": 564,
   "h": 1280,
@@ -371,6 +412,7 @@
  "win_big_to_mega": {
   "group": "slot",
   "src": "media/slot/win_big_to_mega.mp4",
+  "src_m": "media/slot/win_big_to_mega_m.mp4",
   "poster": "media/slot/win_big_to_mega.jpg",
   "w": 564,
   "h": 1280,
@@ -380,6 +422,7 @@
  "win_mega_idle": {
   "group": "slot",
   "src": "media/slot/win_mega_idle.mp4",
+  "src_m": "media/slot/win_mega_idle_m.mp4",
   "poster": "media/slot/win_mega_idle.jpg",
   "w": 564,
   "h": 1280,
@@ -389,6 +432,7 @@
  "win_mega_to_huge": {
   "group": "slot",
   "src": "media/slot/win_mega_to_huge.mp4",
+  "src_m": "media/slot/win_mega_to_huge_m.mp4",
   "poster": "media/slot/win_mega_to_huge.jpg",
   "w": 564,
   "h": 1280,
@@ -398,6 +442,7 @@
  "win_huge_idle": {
   "group": "slot",
   "src": "media/slot/win_huge_idle.mp4",
+  "src_m": "media/slot/win_huge_idle_m.mp4",
   "poster": "media/slot/win_huge_idle.jpg",
   "w": 564,
   "h": 1280,
@@ -407,6 +452,7 @@
  "story_boat": {
   "group": "stories",
   "src": "media/stories/story_boat.mp4",
+  "src_m": "media/stories/story_boat_m.mp4",
   "poster": "media/stories/story_boat.jpg",
   "w": 720,
   "h": 1280,
@@ -416,6 +462,7 @@
  "story_magic": {
   "group": "stories",
   "src": "media/stories/story_magic.mp4",
+  "src_m": "media/stories/story_magic_m.mp4",
   "poster": "media/stories/story_magic.jpg",
   "w": 720,
   "h": 1280,
@@ -425,6 +472,7 @@
  "story_football": {
   "group": "stories",
   "src": "media/stories/story_football.mp4",
+  "src_m": "media/stories/story_football_m.mp4",
   "poster": "media/stories/story_football.jpg",
   "w": 720,
   "h": 1280,
@@ -434,6 +482,7 @@
  "story_gate": {
   "group": "stories",
   "src": "media/stories/story_gate.mp4",
+  "src_m": "media/stories/story_gate_m.mp4",
   "poster": "media/stories/story_gate.jpg",
   "w": 1280,
   "h": 1280,
@@ -443,6 +492,7 @@
  "room_13": {
   "group": "rooms",
   "src": "media/rooms/room_13.mp4",
+  "src_m": "media/rooms/room_13_m.mp4",
   "poster": "media/rooms/room_13.jpg",
   "w": 1280,
   "h": 680,
@@ -452,6 +502,7 @@
  "room_14": {
   "group": "rooms",
   "src": "media/rooms/room_14.mp4",
+  "src_m": "media/rooms/room_14_m.mp4",
   "poster": "media/rooms/room_14.jpg",
   "w": 1280,
   "h": 702,
@@ -461,6 +512,7 @@
  "room_17": {
   "group": "rooms",
   "src": "media/rooms/room_17.mp4",
+  "src_m": "media/rooms/room_17_m.mp4",
   "poster": "media/rooms/room_17.jpg",
   "w": 1280,
   "h": 692,
@@ -470,6 +522,7 @@
  "room_tea_blue": {
   "group": "rooms",
   "src": "media/rooms/room_tea_blue.mp4",
+  "src_m": "media/rooms/room_tea_blue_m.mp4",
   "poster": "media/rooms/room_tea_blue.jpg",
   "w": 1280,
   "h": 718,
@@ -479,6 +532,7 @@
  "room_green_1": {
   "group": "rooms",
   "src": "media/rooms/room_green_1.mp4",
+  "src_m": "media/rooms/room_green_1_m.mp4",
   "poster": "media/rooms/room_green_1.jpg",
   "w": 1280,
   "h": 732,
@@ -488,6 +542,7 @@
  "room_green_2": {
   "group": "rooms",
   "src": "media/rooms/room_green_2.mp4",
+  "src_m": "media/rooms/room_green_2_m.mp4",
   "poster": "media/rooms/room_green_2.jpg",
   "w": 1280,
   "h": 718,
@@ -497,6 +552,7 @@
  "repair_destruction": {
   "group": "repair",
   "src": "media/repair/repair_destruction.mp4",
+  "src_m": "media/repair/repair_destruction_m.mp4",
   "poster": "media/repair/repair_destruction.jpg",
   "w": 1280,
   "h": 704,
@@ -506,6 +562,7 @@
  "repair_extinguish": {
   "group": "repair",
   "src": "media/repair/repair_extinguish.mp4",
+  "src_m": "media/repair/repair_extinguish_m.mp4",
   "poster": "media/repair/repair_extinguish.jpg",
   "w": 1280,
   "h": 704,
@@ -515,6 +572,7 @@
  "repair_ladder": {
   "group": "repair",
   "src": "media/repair/repair_ladder.mp4",
+  "src_m": "media/repair/repair_ladder_m.mp4",
   "poster": "media/repair/repair_ladder.jpg",
   "w": 1280,
   "h": 704,
@@ -524,6 +582,7 @@
  "witch": {
   "group": "chars",
   "src": "media/chars/witch.mp4",
+  "src_m": "media/chars/witch_m.mp4",
   "poster": "media/chars/witch.jpg",
   "w": 1010,
   "h": 1280,
@@ -533,6 +592,7 @@
  "irva": {
   "group": "chars",
   "src": "media/chars/irva.mp4",
+  "src_m": "media/chars/irva_m.mp4",
   "poster": "media/chars/irva.jpg",
   "w": 966,
   "h": 1280,
@@ -542,6 +602,7 @@
  "margot": {
   "group": "chars",
   "src": "media/chars/margot.mp4",
+  "src_m": "media/chars/margot_m.mp4",
   "poster": "media/chars/margot.jpg",
   "w": 990,
   "h": 1280,
@@ -551,6 +612,7 @@
  "grandma_idle": {
   "group": "chars",
   "src": "media/chars/grandma_idle.mp4",
+  "src_m": "media/chars/grandma_idle_m.mp4",
   "poster": "media/chars/grandma_idle.jpg",
   "w": 928,
   "h": 1216,
@@ -560,6 +622,7 @@
  "grandma_smile": {
   "group": "chars",
   "src": "media/chars/grandma_smile.mp4",
+  "src_m": "media/chars/grandma_smile_m.mp4",
   "poster": "media/chars/grandma_smile.jpg",
   "w": 912,
   "h": 1200,
@@ -569,6 +632,7 @@
  "grandma_lie": {
   "group": "chars",
   "src": "media/chars/grandma_lie.mp4",
+  "src_m": "media/chars/grandma_lie_m.mp4",
   "poster": "media/chars/grandma_lie.jpg",
   "w": 976,
   "h": 1280,
@@ -578,6 +642,7 @@
  "bw_discontent": {
   "group": "chars",
   "src": "media/chars/bw_discontent.mp4",
+  "src_m": "media/chars/bw_discontent_m.mp4",
   "poster": "media/chars/bw_discontent.jpg",
   "w": 992,
   "h": 1152,
@@ -587,6 +652,7 @@
  "bw_evil_plan": {
   "group": "chars",
   "src": "media/chars/bw_evil_plan.mp4",
+  "src_m": "media/chars/bw_evil_plan_m.mp4",
   "poster": "media/chars/bw_evil_plan.jpg",
   "w": 960,
   "h": 1136,
@@ -596,6 +662,7 @@
  "fx_ball": {
   "group": "fx",
   "src": "media/fx/fx_ball.mp4",
+  "src_m": "media/fx/fx_ball_m.mp4",
   "poster": "media/fx/fx_ball.jpg",
   "w": 704,
   "h": 928,
@@ -605,6 +672,7 @@
  "fx_bomb": {
   "group": "fx",
   "src": "media/fx/fx_bomb.mp4",
+  "src_m": "media/fx/fx_bomb_m.mp4",
   "poster": "media/fx/fx_bomb.jpg",
   "w": 1280,
   "h": 1280,
