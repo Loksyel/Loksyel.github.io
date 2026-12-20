@@ -48,6 +48,8 @@ Source videos/GIFs live outside the repo: `D:\My Work\portfolio\PortfolioArtifac
 - Clip edits: cut only in calm moments (never mid-animation, never inside one open popup, let transitions finish), no speed-up, keep clips short, no idle-only popups.
 - Banner: on hold ("don't touch the banner") unless the owner asks.
 
+- Tab icon `favicon.ico` (+ `img/icon-192.png`, `img/apple-touch-icon.png`) is her face from the banner; link preview image for messengers/LinkedIn is `img/og.jpg` (1200×630 banner crop). Both cut from `_tools/banner/out/pixel4/wide_1.png`.
+
 ## Gotchas
 - `site_media.py` rewrites every poster on each run; a browser that loaded the page mid-run can cache a broken poster (fix: hard refresh, or touch the jpg and rebuild).
 - Cache-busting uses file mtimes, so after replacing a media file just rebuild; users may still need Ctrl+F5.
