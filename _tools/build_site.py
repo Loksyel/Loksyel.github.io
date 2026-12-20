@@ -39,7 +39,7 @@ GAMES = [
 ANIM = [
     ("Video stories", [("story_boat", "Boat"), ("story_magic", "Magic"),
                        ("story_football", "Football"), ("story_gate", "Greenhouse gate")]),
-    ("Cozy evening", [("girl_phone", "Phone"), ("girl_book", "Book")]),
+    ("Plot twist", [("girl_phone", "Phone"), ("girl_book", "Book")]),
     ("Characters", [("witch", "PenPen"), ("irva", "Irva"), ("margot", "Margot")]),
     ("Grandma · emotions", [("grandma_smile", "Smile"), ("grandma_lie", "Lie")]),
     ("Businesswoman · emotions", [("bw_discontent", "Discontent"), ("bw_evil_plan", "Evil plan")]),
@@ -85,7 +85,7 @@ for gid, name, cover, groups in GAMES:
     parts.append('<div class="flow">' + "".join(group(t, it) for t, it in groups) + "</div></article>")
     games_html.append("".join(parts))
 
-FEATURED = ("Video stories", "Cozy evening")
+FEATURED = ("Video stories", "Plot twist")
 # Characters: one full-width block, main heroes first, the other characters as sub-groups under them
 CHARS = ("Characters", "Grandma · emotions", "Businesswoman · emotions", "Gnome · Mystery Box")
 chars_inner = "".join(group(t, it) for t, it in ANIM if t in CHARS)
