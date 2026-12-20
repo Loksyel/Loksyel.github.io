@@ -1,0 +1,409 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anastasiia Hromova · Senior Technical Animator</title>
+<meta name="description" content="Portfolio of Anastasiia Hromova, Senior Technical Animator: Spine, UI and VFX animation for games, integrated into any engine.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700&family=Silkscreen&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#110722; --bg2:#1a0c34; --panel:#221245; --line:#3a2470;
+  --mag:#ff4fe0; --vio:#a855ff; --org:#ff8a3d; --text:#f4ecff; --mut:#b7a3db;
+  --glow:0 0 18px rgba(255,79,224,.55),0 0 42px rgba(168,85,255,.35);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.55 Nunito,system-ui,sans-serif;
+  background-image:radial-gradient(1200px 600px at 80% -10%,rgba(168,85,255,.18),transparent 60%),
+  radial-gradient(900px 500px at 0% 30%,rgba(255,79,224,.10),transparent 60%);
+  background-attachment:fixed}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.5;
+  background-image:radial-gradient(1.5px 1.5px at 12% 18%,#fff8,transparent),radial-gradient(1.5px 1.5px at 72% 32%,#fff6,transparent),
+  radial-gradient(1.5px 1.5px at 38% 74%,#fff5,transparent),radial-gradient(1.5px 1.5px at 88% 82%,#fff6,transparent),
+  radial-gradient(1.5px 1.5px at 56% 8%,#fff5,transparent),radial-gradient(1.5px 1.5px at 22% 52%,#fff4,transparent)}
+a{color:inherit}
+main,header,footer,nav{position:relative;z-index:1}
+
+/* nav */
+nav.top{position:fixed;top:0;left:0;right:0;z-index:20;display:flex;align-items:center;gap:22px;
+  padding:12px clamp(16px,4vw,48px);background:rgba(17,7,34,.72);backdrop-filter:blur(10px);border-bottom:1px solid #ffffff10}
+.logo{font:700 20px Fredoka;text-decoration:none;letter-spacing:.5px}
+.logo b{color:var(--mag);text-shadow:var(--glow)}
+nav.top .links{display:flex;gap:20px;margin-left:auto;align-items:center}
+nav.top .links a{text-decoration:none;font:12px Silkscreen;letter-spacing:1px;color:var(--mut)}
+nav.top .links a:hover{color:#fff;text-shadow:var(--glow)}
+.btn{display:inline-block;text-decoration:none;font:600 14px Fredoka;padding:8px 16px;border-radius:10px;
+  background:linear-gradient(180deg,#ffa25c,#ff7a2b);color:#2a0f00;box-shadow:0 4px 0 #b8501b,0 0 22px rgba(255,138,61,.45)}
+.btn:hover{transform:translateY(-1px)}
+.btn.big{font-size:17px;padding:12px 22px}
+.btn.ghost{background:transparent;color:var(--text);box-shadow:inset 0 0 0 2px var(--mag),0 0 18px rgba(255,79,224,.35)}
+
+/* hero */
+.lead span{display:block;text-wrap:balance}
+.hero{padding-top:60px}
+.banner{position:relative;width:100%;margin:0;aspect-ratio:3168/620;max-height:44vh;background:url(img/hero.jpg) center/cover no-repeat}
+.banner::after{content:"";position:absolute;inset:0;
+  background:linear-gradient(90deg,var(--bg) 0,transparent 10%,transparent 90%,var(--bg) 100%),
+    linear-gradient(180deg,var(--bg) 0,transparent 7%,transparent 82%,var(--bg) 100%)}
+@media (max-width:600px){.banner::after{background:linear-gradient(90deg,var(--bg) 0,transparent 6%,transparent 94%,var(--bg) 100%),linear-gradient(180deg,var(--bg) 0,transparent 7%,transparent 82%,var(--bg) 100%)}.banner{aspect-ratio:1600/620;background-image:url(img/hero_s.jpg)}}
+.intro{max-width:1100px;margin:-10px auto 0;padding:0 clamp(16px,4vw,48px);text-align:center}
+.intro h1{font:700 clamp(34px,6vw,64px)/1.05 Fredoka;margin:12px 0 6px;text-shadow:var(--glow)}
+.intro .role{font:clamp(12px,1.8vw,16px) Silkscreen;color:var(--org);letter-spacing:2px;margin:0 0 22px}
+.intro .lead{max-width:640px;margin:-8px auto 24px;color:#e6dbff;font-size:clamp(15px,1.8vw,18px)}
+.tools{display:flex;justify-content:center;align-items:center;gap:22px;flex-wrap:wrap;margin:0 0 26px}
+.tools img{height:40px;width:auto;filter:drop-shadow(0 0 10px rgba(168,85,255,.5))}
+.tools img.spine{height:30px}
+.cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+
+/* sections */
+section{max-width:1280px;margin:0 auto;padding:56px clamp(16px,4vw,48px) 20px}
+.stitle{display:flex;align-items:baseline;gap:16px;margin:0 0 34px}
+.stitle h2{font:700 clamp(30px,4.5vw,46px) Fredoka;margin:0;background:linear-gradient(90deg,#fff,var(--mag));
+  -webkit-background-clip:text;background-clip:text;color:transparent}
+.stitle span{font:12px Silkscreen;color:var(--mut);letter-spacing:1px}
+.snote{margin:-18px 0 30px;color:#e6dbff;font-size:16px;max-width:720px}
+.stitle::after{content:"";flex:1;height:2px;align-self:center;background:linear-gradient(90deg,var(--mag),transparent);box-shadow:var(--glow);opacity:.7}
+
+/* game blocks */
+.game{flex:1 1 auto;background:linear-gradient(180deg,rgba(34,18,69,.75),rgba(26,12,52,.55));border:1px solid var(--line);
+  border-radius:22px;padding:22px clamp(14px,2.4vw,28px) 26px;margin:0 0 34px;box-shadow:0 10px 40px rgba(0,0,0,.35)}
+.game-head{display:flex;align-items:center;gap:18px;margin:0 0 6px}
+.game-head .cover{width:96px;height:75px;object-fit:cover;border-radius:14px;box-shadow:0 0 0 2px #ffffff18,0 0 24px rgba(255,79,224,.35)}
+.game-head h3{font:700 clamp(22px,3vw,30px) Fredoka;margin:0}
+.sub{font:12px Silkscreen;letter-spacing:1.5px;color:var(--org);margin:18px 0 10px;text-transform:uppercase;white-space:nowrap}
+
+/* drifting showreel: same gap above and below */
+:root{--gap-reel:52px}
+#animation{padding-top:var(--gap-reel)}
+@media (max-width:600px){:root{--gap-reel:36px}}
+.reel{overflow:hidden;padding:42px 0;margin:calc(var(--gap-reel) - 42px) 0 -42px;position:relative;z-index:1;--rh:190px;-webkit-mask:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.reel .track{display:flex;gap:14px;width:max-content;will-change:transform}
+.ri{flex:none;height:var(--rh);width:calc(var(--rh) * var(--r));padding:0;border:0;border-radius:14px;overflow:hidden;cursor:pointer;background:#000;box-shadow:0 0 0 1px #ffffff14}
+.ri video{width:100%;height:100%;object-fit:cover;display:block;pointer-events:none}
+.reel{touch-action:pan-y;cursor:grab;user-select:none}.reel.dragging{cursor:grabbing}.reel.dragging .ri{cursor:grabbing}
+.ri:hover,.ri:focus-visible{box-shadow:0 0 0 2px var(--mag),0 0 16px rgba(255,79,224,.55),0 0 32px rgba(168,85,255,.35);outline:0}
+@media (max-width:600px){.reel{--rh:140px}}
+/* rows: every clip the same height, groups flow side by side */
+.flow{display:flex;flex-wrap:wrap;gap:6px 34px;align-items:flex-start}
+.grp{min-width:0;max-width:100%}
+.grp.chars{flex:1 1 100%}
+#animation .grp.chars .flow{background:none;border:0;padding:0;border-radius:0}
+.grp.chars .grp+.grp .sub{color:var(--mut)}
+.row{display:flex;flex-wrap:wrap;gap:14px}
+.row .card{width:calc(var(--h) * var(--r));max-width:100%}
+.row .card[data-sq]{width:calc(var(--hs) * var(--r))}
+.row .card[data-wide]{width:calc(var(--hw) * var(--r))}
+:root{--h:300px;--hs:230px;--hw:180px}
+#games{--h:236px}
+@media (max-width:1100px){:root{--h:250px;--hs:200px;--hw:160px}#games{--h:210px}}
+.games{display:flex;flex-wrap:wrap;gap:26px}
+.games .game{flex:1 1 auto;margin:0;min-width:0}
+/* grids and cards */
+.grid{display:grid;gap:16px}
+.grid.tall{grid-template-columns:repeat(auto-fill,minmax(160px,1fr))}
+.grid.sq{grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
+.grid.wide{grid-template-columns:repeat(auto-fill,minmax(320px,1fr))}
+.card{margin:0;cursor:pointer;outline:none}
+.frame{position:relative;aspect-ratio:var(--ar);border-radius:14px;overflow:hidden;background:#0b0418;
+  box-shadow:0 0 0 1px #ffffff14,0 8px 24px rgba(0,0,0,.4);transition:transform .2s,box-shadow .2s}
+.frame img,.frame video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.frame video{opacity:0;transition:opacity .2s}
+.frame video.on{opacity:1}
+.card:hover .frame,.card:focus-visible .frame,.card.playing .frame{transform:translateY(-3px);box-shadow:0 0 0 2px var(--mag),var(--glow)}
+.play{position:absolute;left:50%;top:50%;width:46px;height:46px;margin:-23px;border-radius:50%;
+  background:rgba(17,7,34,.55);box-shadow:inset 0 0 0 2px #fff9;transition:opacity .2s}
+.play::after{content:"";position:absolute;left:18px;top:14px;border:9px solid transparent;border-left:14px solid #fff;border-right:0}
+.card.playing .play{opacity:0}
+.card figcaption{font:600 13.5px Nunito;color:var(--mut);margin:8px 2px 0;line-height:1.3}
+.card:hover figcaption{color:#fff}
+.agroup{margin:0 0 18px}
+#animation .flow,#more .flow{background:rgba(34,18,69,.45);border:1px solid var(--line);border-radius:22px;padding:6px clamp(14px,2.4vw,28px) 24px}
+#animation .agroup{background:rgba(34,18,69,.45);border:1px solid var(--line);border-radius:22px;padding:6px clamp(14px,2.4vw,28px) 24px;margin-bottom:26px}
+
+/* about */
+.about{display:grid;grid-template-columns:1.1fr .9fr;gap:34px;align-items:start}
+@media (max-width:860px){.about{grid-template-columns:1fr}}
+.panel{background:rgba(34,18,69,.6);border:1px solid var(--line);border-radius:22px;padding:26px}
+.panel p{margin:0 0 14px;color:#e6dbff}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 22px}
+.chips span{font:600 13px Nunito;padding:6px 12px;border-radius:999px;background:#ffffff0d;box-shadow:inset 0 0 0 1px #ffffff22}
+.xp{list-style:none;margin:0;padding:0}
+.xp li{position:relative;padding:0 0 20px 22px;border-left:2px solid var(--line);margin-left:6px}
+.xp li::before{content:"";position:absolute;left:-7px;top:4px;width:12px;height:12px;border-radius:3px;background:var(--mag);box-shadow:var(--glow)}
+.xp b{display:block;font:600 17px Fredoka}
+.xp small{font:11px Silkscreen;color:var(--org);letter-spacing:1px}
+.xp span{display:block;color:var(--mut);font-size:14px}
+.xp p{margin:6px 0 0;font-size:14px;color:#d9ccf5}
+.lang{margin:4px 0 0 6px;color:#e6dbff}.lang small{font:11px Silkscreen;color:var(--org);letter-spacing:1px;margin-right:8px}
+.contacts{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+footer{text-align:center;padding:60px 16px 40px;font:12px Silkscreen;color:var(--mut);letter-spacing:1px}
+footer b{color:var(--mag);text-shadow:var(--glow);font-weight:400}
+
+/* viewer */
+.viewer{position:fixed;inset:0;z-index:50;display:none;align-items:center;justify-content:center;
+  background:rgba(8,3,18,.92);backdrop-filter:blur(6px)}
+.viewer.open{display:flex}
+.viewer .stage{display:flex;flex-direction:column;align-items:center;gap:10px;max-width:96vw}
+.viewer video{display:block;height:calc(100vh - 150px);max-width:94vw;width:auto;object-fit:contain;border-radius:14px;
+  box-shadow:0 0 0 2px #ffffff18,var(--glow);background:#000;cursor:pointer}
+.viewer .stage:fullscreen{max-width:none;justify-content:center;background:#08030f}
+.viewer .stage:fullscreen video{height:calc(100vh - 110px);max-width:100vw;border-radius:0}
+.viewer .cap{font:600 18px Fredoka;text-align:center}
+.bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px;width:min(94vw,900px);
+  background:rgba(34,18,69,.85);border:1px solid var(--line);border-radius:14px;padding:8px 12px}
+.bar button{border:0;background:#2a1650;color:#fff;min-width:38px;height:34px;padding:0 10px;border-radius:9px;cursor:pointer;font:600 14px Nunito}
+.bar button:hover,.bar button.on{box-shadow:inset 0 0 0 2px var(--mag);color:#fff}
+.bar button.on{background:#4a1d6e}
+.bar input[type=range]{flex:1 1 220px;accent-color:var(--mag);min-width:140px}
+.bar .tc{font:11px Silkscreen;color:var(--mut);min-width:118px;text-align:center}
+.bar .sep{width:1px;height:22px;background:var(--line)}
+@media (max-width:600px){.viewer video{height:calc(100vh - 230px)}.bar .sep{display:none}}
+.viewer > button{position:absolute;border:0;background:rgba(34,18,69,.8);color:#fff;width:48px;height:48px;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;padding:0;cursor:pointer;box-shadow:inset 0 0 0 1px #ffffff30}
+.viewer > button svg{width:20px;height:20px;display:block;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.viewer > button:hover{box-shadow:inset 0 0 0 2px var(--mag),var(--glow)}
+.viewer .x{top:18px;right:18px}
+.viewer .prev{left:18px;top:50%;margin-top:-24px}
+.viewer .next{right:18px;top:50%;margin-top:-24px}
+@media (max-width:600px){.flow{display:block}.row{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.row .card,.row .card[data-sq],.row .card[data-wide]{width:auto}.row .card[data-wide]{grid-column:span 2}.grid{gap:10px}.grid.tall{grid-template-columns:repeat(2,1fr)}.grid.sq{grid-template-columns:repeat(2,1fr)}.grid.wide{grid-template-columns:1fr}
+  .stitle span{display:none}.tools{gap:14px}.tools img{height:32px}.tools img.spine{height:24px}
+  .game-head .cover{width:72px;height:56px}.card figcaption{font-size:12.5px}section{padding-top:40px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.frame{transition:none}}
+</style>
+</head>
+<body>
+<nav class="top">
+  <a class="logo" href="#top">A<b>H</b></a>
+  <div class="links"><a href="#animation">Animation</a><a href="#games">Games</a><a href="#more">More</a><a href="#about">About</a>{{CV_NAV}}</div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="banner" role="img" aria-label="Pixel-art gamer room at night: Good Games, Better Vibes"></div>
+  <div class="intro">
+    <h1>Anastasiia Hromova</h1>
+    <p class="role">Senior Technical Animator</p>
+    <p class="lead"><span>Spine animation, UI and VFX for games, integrated into any engine.</span></p>
+    <div class="tools">
+      <img class="spine" src="img/t_spine.png" alt="Spine">
+      <img src="img/t_unity.png" alt="Unity">
+      <img src="img/t_claude.svg" alt="Claude">
+      <img src="img/t_ae.png" alt="After Effects">
+      <img src="img/t_ps.png" alt="Photoshop">
+      <img src="img/t_figma.png" alt="Figma">
+    </div>
+    <div class="cta"><a class="btn big" href="#animation">See the work</a><a class="btn big ghost" href="#about">About me</a></div>
+  </div>
+</header>
+
+<main>
+{{REEL}}
+
+<section id="animation">
+  <div class="stitle"><h2>Animation</h2><span>spine · after effects</span></div>
+  {{ANIM}}
+</section>
+
+<section id="games">
+  <div class="stitle"><h2>Games</h2><span>animation · integration · ui</span></div>
+  <p class="snote">Animation and effects in these games: made by me and integrated into the game by me.</p>
+  {{GAMES}}
+</section>
+
+<section id="more">
+  <div class="stitle"><h2>More animation</h2><span>spine · after effects</span></div>
+  {{MORE}}
+</section>
+
+<section id="about">
+  <div class="stitle"><h2>About</h2><span>good games, better vibes</span></div>
+  <div class="about">
+    <div class="panel">
+      <p>Senior Technical Animator. I animate characters, UI, effects and environments in Spine and After Effects, and bring them into the game engine: integration, optimization, shaders and technical solutions for gameplay features.</p>
+      <p>I also use AI in my work: agents, MCP workflows and AI video.</p>
+      <p>I like finding practical solutions and I believe work can be fun.</p>
+      <div class="chips"><span>Spine 2D</span><span>Unity</span><span>Engine integration</span><span>UI animation</span><span>VFX</span><span>Character animation</span><span>After Effects</span><span>Photoshop</span><span>Asset optimization</span><span>Shaders</span><span>Git</span><span>AI workflows</span><span>AI agents</span><span>AI video stories</span></div>
+      <div class="contacts">
+        {{CV_ABOUT}}
+        <a class="btn big ghost" href="mailto:gromova.nastya2010@gmail.com">Email me</a>
+        <a class="btn big ghost" href="https://www.linkedin.com/in/anastasiia-gromova-851631183/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+    <div class="panel">
+      <ul class="xp">
+        <li><small>2024 — now</small><b>2D Tech Lead, Technical Animator</b><span>Burny Games</span>
+          <p>Full cycle of animation and in-engine integration, asset optimization, shaders, technical solutions for gameplay features, mentoring animators and integrators.</p></li>
+        <li><small>2024 — now</small><b>2D Animator</b><span>Freelance</span>
+          <p>Characters, environments and effects in Spine and After Effects, integrated into the game.</p></li>
+        <li><small>2022 — 2023</small><b>2D Animator</b><span>Enixan</span>
+          <p>Spine animation, PSD preparation in Photoshop, in-engine animation, After Effects effects.</p></li>
+      </ul>
+      <p class="lang"><small>Languages</small> English · Ukrainian · Russian</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>made with <b>&hearts;</b> · good games, better vibes</footer>
+
+<div class="viewer" id="viewer" aria-modal="true" role="dialog">
+  <div class="stage" id="vstage">
+    <video id="vv" playsinline muted loop></video>
+    <div class="cap" id="vcap"></div>
+    <div class="bar">
+      <button id="bprev" title="Previous frame ( , )">&#9664;|</button>
+      <button id="bplay" title="Play / pause (Space)">&#10074;&#10074;</button>
+      <button id="bnext" title="Next frame ( . )">|&#9654;</button>
+      <input id="bseek" type="range" min="0" max="1000" step="1" value="0" aria-label="Seek">
+      <span class="tc" id="btc">0 / 0</span>
+      <span class="sep"></span>
+      <button data-rate="0.1">0.1&times;</button><button data-rate="0.25">0.25&times;</button><button data-rate="0.5">0.5&times;</button><button data-rate="1" class="on">1&times;</button>
+      <span class="sep"></span>
+      <button id="bfs" title="Fullscreen (F)">&#x26F6;</button>
+    </div>
+  </div>
+  <button class="x" id="vx" aria-label="Close"><svg viewBox="0 0 20 20"><path d="M5 5l10 10M15 5L5 15"/></svg></button>
+  <button class="prev" id="vp" aria-label="Previous"><svg viewBox="0 0 20 20"><path d="M12.5 4.5L7 10l5.5 5.5"/></svg></button>
+  <button class="next" id="vn" aria-label="Next"><svg viewBox="0 0 20 20"><path d="M7.5 4.5L13 10l-5.5 5.5"/></svg></button>
+</div>
+
+<script>
+(() => {
+  const cards = [...document.querySelectorAll('.card')];
+  const hoverable = matchMedia('(hover: hover) and (pointer: fine)').matches;
+
+  function vid(card) {
+    let v = card.querySelector('video');
+    if (!v) {
+      v = document.createElement('video');
+      v.muted = true; v.loop = true; v.playsInline = true; v.preload = 'auto';
+      v.src = card.dataset.src;
+      v.addEventListener('playing', () => v.classList.add('on'));
+      card.querySelector('.frame').insertBefore(v, card.querySelector('.play'));
+    }
+    return v;
+  }
+  function start(card) { const v = vid(card); card.classList.add('playing'); v.play().catch(() => {}); }
+  function stop(card) {
+    const v = card.querySelector('video'); card.classList.remove('playing');
+    if (v) { v.pause(); }
+  }
+
+  if (hoverable) {
+    cards.forEach(c => {
+      c.addEventListener('mouseenter', () => start(c));
+      c.addEventListener('mouseleave', () => stop(c));
+      c.addEventListener('focus', () => start(c));
+      c.addEventListener('blur', () => stop(c));
+    });
+  } else {
+    // touch screens: play what is on screen, pause what scrolled away
+    const io = new IntersectionObserver(es => es.forEach(e => e.isIntersecting ? start(e.target) : stop(e.target)),
+      { threshold: 0.6 });
+    cards.forEach(c => io.observe(c));
+  }
+
+  // viewer
+  const vw = document.getElementById('viewer'), vv = document.getElementById('vv'), cap = document.getElementById('vcap');
+  let list = [], idx = 0;
+  function show(i) {
+    idx = (i + list.length) % list.length;
+    const c = list[idx];
+    vv.src = c.dataset.src; vv.poster = c.dataset.poster || c.querySelector('img').src; cap.textContent = c.dataset.title;
+    vv.defaultPlaybackRate = vv.playbackRate = rate;
+    vv.play().catch(() => {});
+    const one = list.length < 2;
+    document.getElementById('vp').hidden = one; document.getElementById('vn').hidden = one;
+  }
+  function open(card) {
+    list = [...card.closest('.row, .track').querySelectorAll('.card, .ri')];
+    cards.forEach(stop);
+    vw.classList.add('open'); document.body.style.overflow = 'hidden';
+    show(list.indexOf(card));
+  }
+  function close() { vw.classList.remove('open'); vv.pause(); vv.removeAttribute('src'); vv.load(); document.body.style.overflow = ''; }
+  cards.forEach(c => {
+    c.addEventListener('click', () => open(c));
+    c.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(c); } });
+  });
+  // showreel: drifts left on its own; drag it with mouse or finger, or swipe a trackpad sideways
+  const track = document.querySelector('.reel .track');
+  if (track) {
+    const reel = track.parentElement, GAP = 14;
+    let x = 0, last = 0, hover = false, drag = null, moved = false;
+    const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const place = () => {
+      // keep the strip endless: recycle clips that left either edge
+      while (-x >= track.firstElementChild.offsetWidth + GAP) { x += track.firstElementChild.offsetWidth + GAP; track.appendChild(track.firstElementChild); }
+      while (x > 0) { const l = track.lastElementChild; track.prepend(l); x -= l.offsetWidth + GAP; }
+      track.style.transform = `translateX(${x}px)`;
+    };
+    [...track.children].forEach(c => c.addEventListener('click', e => { if (moved) { e.preventDefault(); return; } open(c); }));
+    reel.addEventListener('mouseenter', () => hover = true);
+    reel.addEventListener('mouseleave', () => hover = false);
+    reel.addEventListener('pointerdown', e => { drag = { id: e.pointerId, sx: e.clientX, x0: x }; moved = false; });
+    reel.addEventListener('pointermove', e => {
+      if (!drag || e.pointerId !== drag.id) return;
+      const dx = e.clientX - drag.sx;
+      if (!moved && Math.abs(dx) > 6) { moved = true; reel.setPointerCapture(e.pointerId); reel.classList.add('dragging'); }
+      if (moved) { x = drag.x0 + dx; place(); drag.x0 = x - dx; }
+    });
+    const end = () => { drag = null; reel.classList.remove('dragging'); setTimeout(() => moved = false, 0); };
+    reel.addEventListener('pointerup', end); reel.addEventListener('pointercancel', end);
+    reel.addEventListener('wheel', e => {
+      if (Math.abs(e.deltaX) > Math.abs(e.deltaY)) { e.preventDefault(); x -= e.deltaX; place(); }
+    }, { passive: false });
+    const step = t => {
+      const dt = last ? Math.min(t - last, 50) : 0; last = t;
+      if (!hover && !drag && !still && !vw.classList.contains('open')) { x -= dt * 0.045; place(); }
+      requestAnimationFrame(step);
+    };
+    requestAnimationFrame(step);
+  }
+  document.getElementById('vx').onclick = close;
+  document.getElementById('vp').onclick = () => show(idx - 1);
+  document.getElementById('vn').onclick = () => show(idx + 1);
+  vw.addEventListener('click', e => { if (e.target === vw) close(); });
+  // player controls: play/pause, frame step, scrub, speed, fullscreen
+  const FPS = 30, bplay = document.getElementById('bplay'), seek = document.getElementById('bseek'),
+        tc = document.getElementById('btc'), stage = document.getElementById('vstage');
+  let rate = 1;
+  const toggle = () => vv.paused ? vv.play().catch(() => {}) : vv.pause();
+  const frame = d => { vv.pause(); const f = Math.round(vv.currentTime * FPS) + d;
+    vv.currentTime = Math.min(Math.max(f, 0), Math.floor((vv.duration || 0) * FPS)) / FPS + 0.001; };
+  const fs = () => document.fullscreenElement ? document.exitFullscreen() : stage.requestFullscreen?.();
+  bplay.onclick = toggle; vv.addEventListener('click', toggle);
+  document.getElementById('bprev').onclick = () => frame(-1);
+  document.getElementById('bnext').onclick = () => frame(1);
+  document.getElementById('bfs').onclick = fs;
+  seek.addEventListener('input', () => { if (vv.duration) vv.currentTime = seek.value / 1000 * vv.duration; });
+  document.querySelectorAll('.bar [data-rate]').forEach(b => b.onclick = () => {
+    rate = +b.dataset.rate; vv.playbackRate = vv.defaultPlaybackRate = rate;
+    document.querySelectorAll('.bar [data-rate]').forEach(x => x.classList.toggle('on', x === b));
+  });
+  const tick = () => {
+    if (vw.classList.contains('open')) {
+      bplay.innerHTML = vv.paused ? '&#9654;' : '&#10074;&#10074;';
+      const d = vv.duration || 0;
+      if (d && document.activeElement !== seek) seek.value = vv.currentTime / d * 1000;
+      tc.textContent = `frame ${Math.round(vv.currentTime * FPS)} / ${Math.round(d * FPS)}`;
+    }
+    requestAnimationFrame(tick);
+  };
+  requestAnimationFrame(tick);
+  addEventListener('keydown', e => {
+    if (!vw.classList.contains('open')) return;
+    if (e.key === ' ') { e.preventDefault(); toggle(); }
+    if (e.key === ',') frame(-1);
+    if (e.key === '.') frame(1);
+    if (e.key === 'f' || e.key === 'F') fs();
+    if (e.key === 'Escape' && !document.fullscreenElement) close();
+    if (e.key === 'ArrowLeft') show(idx - 1);
+    if (e.key === 'ArrowRight') show(idx + 1);
+  });
+})();
+</script>
+</body>
+</html>
