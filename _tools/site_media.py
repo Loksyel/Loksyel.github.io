@@ -39,7 +39,7 @@ ITEMS = [
     ("jl", "jl_no_ads", G + "/JL/NoAds/JL_no_ads.mp4", 2),
     # Video Solitaire
     ("vs", "vs_gameplay", G + "/VS/Gameplay/VS_gameplay60.mp4", 6),
-    ("vs", "vs_combos", G + "/VS/Combos/VS_combos.mp4", 1.2),
+    # ("vs", "vs_combos", G + "/VS/Combos/VS_combos.mp4", 1.2),  # off: combo labels vanish too fast in the recording
     ("vs", "vs_chapter_piece", G + "/VS/Chapter/VS_chapter_piece.mp4", 2),
     ("vs", "vs_chapter_complete", G + "/VS/Chapter/VS_chapter_complete.mp4", 5.5),
     # Colorwood Hexa

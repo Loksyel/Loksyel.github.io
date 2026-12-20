@@ -21,7 +21,7 @@ GAMES = [
                            ("jl_special_deal", "Special Deal"), ("jl_no_ads", "Remove Ads")]),
     ]),
     ("vs", "Video Solitaire", "img/cover_vs.jpg", [
-        ("Core loop", [("vs_gameplay", "Level gameplay"), ("vs_combos", "Combo effects"), ("vs_chapter_piece", "Chapter piece"),
+        ("Core loop", [("vs_gameplay", "Level gameplay"), ("vs_chapter_piece", "Chapter piece"),
                        ("vs_chapter_complete", "Chapter complete")]),
     ]),
     ("ch", "Colorwood Hexa", "img/cover_ch.jpg", [

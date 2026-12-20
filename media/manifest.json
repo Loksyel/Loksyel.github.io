@@ -189,16 +189,6 @@
   "dur": 31.9,
   "mb": 4.32
  },
- "vs_combos": {
-  "group": "vs",
-  "src": "media/vs/vs_combos.mp4",
-  "src_m": "media/vs/vs_combos_m.mp4",
-  "poster": "media/vs/vs_combos.jpg",
-  "w": 590,
-  "h": 1280,
-  "dur": 19.6,
-  "mb": 2.23
- },
  "vs_chapter_piece": {
   "group": "vs",
   "src": "media/vs/vs_chapter_piece.mp4",
