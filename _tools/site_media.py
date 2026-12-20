@@ -38,8 +38,10 @@ ITEMS = [
     ("jl", "jl_special_deal", G + "/JL/SpecialDeal/JL_special_deal.mp4", None),
     ("jl", "jl_no_ads", G + "/JL/NoAds/JL_no_ads.mp4", 2),
     # Video Solitaire
-    ("vs", "vs_gameplay", G + "/VS/Gameplay/VS_gameplay60.mp4", 6),  # TODO: replace with the dense 30 fps cut once approved
-    # ("vs", "vs_combos", G + "/VS/Combos/VS_combos.mp4", 1.2),  # off: combo labels vanish too fast in the recording
+    # VS re-recorded 2026-12 in real time, 30 fps (Constant), 1080x2340 at 50 Mbit/s; gameplay has the bot pauses cut (C:/vsrec/dense_cut.py)
+    ("vs", "vs_gameplay", G + "/VS/Gameplay/VS_level_start.mp4", 6),
+    ("vs", "vs_combos", G + "/VS/Combos/VS_combos.mp4", 1.6),
+    ("vs", "vs_win", G + "/VS/Win/VS_win_popup.mp4", 2.5),
     ("vs", "vs_chapter_piece", G + "/VS/Chapter/VS_chapter_piece.mp4", 2),
     ("vs", "vs_chapter_complete", G + "/VS/Chapter/VS_chapter_complete.mp4", 5.5),
     # Colorwood Hexa

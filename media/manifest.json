@@ -186,8 +186,28 @@
   "poster": "media/vs/vs_gameplay.jpg",
   "w": 590,
   "h": 1280,
-  "dur": 31.9,
-  "mb": 4.32
+  "dur": 33.6,
+  "mb": 8.03
+ },
+ "vs_combos": {
+  "group": "vs",
+  "src": "media/vs/vs_combos.mp4",
+  "src_m": "media/vs/vs_combos_m.mp4",
+  "poster": "media/vs/vs_combos.jpg",
+  "w": 622,
+  "h": 1280,
+  "dur": 25.0,
+  "mb": 6.18
+ },
+ "vs_win": {
+  "group": "vs",
+  "src": "media/vs/vs_win.mp4",
+  "src_m": "media/vs/vs_win_m.mp4",
+  "poster": "media/vs/vs_win.jpg",
+  "w": 590,
+  "h": 1280,
+  "dur": 11.6,
+  "mb": 2.1
  },
  "vs_chapter_piece": {
   "group": "vs",
