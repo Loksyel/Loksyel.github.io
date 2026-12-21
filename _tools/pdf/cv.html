@@ -62,7 +62,7 @@ h3{font:8pt Silkscreen;letter-spacing:1.5px;color:var(--org);margin:0 0 2.5mm;te
 .bar .n{font:700 15pt Fredoka}
 .bar .n span{display:inline-block;margin-left:3mm;font:7pt Silkscreen;letter-spacing:1px;color:#1a0c34;background:linear-gradient(90deg,var(--org),#ff6a3d);padding:1.2mm 2.8mm;border-radius:99px;vertical-align:middle;text-transform:uppercase}
 .bar .c{font-weight:700;font-size:9pt;color:var(--mut)}
-.works{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:4mm;padding:6mm 12mm 0;align-items:start}
+.works{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:4mm;padding:6mm 12mm 0}
 .card{min-width:0;background:rgba(34,18,69,.6);border:1px solid var(--line);border-radius:5mm;padding:4mm}
 .card .h{display:flex;align-items:center;gap:2.5mm;margin-bottom:1mm}
 .card .h img.ic{width:9mm;height:7mm;object-fit:cover;border-radius:1.6mm}
@@ -70,8 +70,8 @@ h3{font:8pt Silkscreen;letter-spacing:1.5px;color:var(--org);margin:0 0 2.5mm;te
 .go{margin-left:auto;font:800 8pt Nunito;color:#fff;background:linear-gradient(90deg,#c13cff,var(--mag));padding:1.3mm 3mm;border-radius:99px;white-space:nowrap}
 .card p{margin:0 0 2.5mm;font-size:8.8pt;color:#e6dbff}
 .th{display:flex;gap:2mm}
-.th img{flex:1;min-width:0;width:0;height:33mm;object-fit:cover;border-radius:2.5mm;box-shadow:0 0 0 1px #ffffff1c}
-.th.sq img{height:33mm}
+.th img{flex:1;min-width:0;width:0;height:47mm;object-fit:cover;border-radius:2.5mm;box-shadow:0 0 0 1px #ffffff1c}
+.th.sq img{height:47mm}
 .th.ch img{background:#2a2a2a;object-fit:cover}
 .more{display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;
   background:linear-gradient(160deg,rgba(255,79,224,.18),rgba(168,85,255,.12));border:1px solid var(--mag)}
@@ -95,6 +95,9 @@ h3{font:8pt Silkscreen;letter-spacing:1.5px;color:var(--org);margin:0 0 2.5mm;te
 .aic .tiles .tags{display:block;font-size:7pt;line-height:1.35;color:var(--mut)}
 .aic .also{font-size:8pt;color:var(--mut);margin:2.5mm 0 0}
 .aic.wide{grid-column:1/-1}
+.more.wide{grid-column:1/-1;flex-direction:row;justify-content:space-between;text-align:left;padding:5mm 7mm}
+.more.wide b{margin:0;white-space:nowrap}
+.more.wide p{margin:0 auto 0 6mm}
 .aic.wide ul{column-count:2;column-gap:7mm}
 .aic.wide li{break-inside:avoid}
 .note{position:absolute;left:12mm;right:12mm;bottom:7mm;font-size:7pt;color:#7f6ba6}
@@ -217,14 +220,9 @@ h3{font:8pt Silkscreen;letter-spacing:1.5px;color:var(--org);margin:0 0 2.5mm;te
       <p>UI animation and VFX, integrated into the game by me.</p>
       <div class="th"><img src="thumbs/jl_big_match.jpg"><img src="thumbs/jl_race_finish.jpg"><img src="thumbs/jl_star_trail_stage.jpg"></div>
     </div>
-    <div class="card">
-      <div class="h"><img class="ic" src="thumbs/cover_vs.jpg"><h2>Video Solitaire</h2><a class="go" href="https://loksyel.github.io/#games">Gameplay ›</a></div>
-      <p>Popups and rewards, animated and integrated by me.</p>
-      <div class="th"><img src="thumbs/vs_gameplay.jpg"><img src="thumbs/vs_combos.jpg"><img src="thumbs/vs_chapter_complete.jpg"></div>
-    </div>
-    <div class="card more">
-      <b>Good Games<br>Better Vibes</b>
-      <p>More animation, games and FX<br>with frame-by-frame player</p>
+    <div class="card more wide">
+      <b>Good Games Better Vibes</b>
+      <p>More animation, games and FX with frame-by-frame player</p>
       <a class="go" href="https://loksyel.github.io/">loksyel.github.io ›</a>
     </div>
   </div>
