@@ -40,7 +40,7 @@ GAMES = [
 ANIM = [
     ("Video stories", [("story_boat", "Boat"), ("story_magic", "Magic"),
                        ("story_football", "Football"), ("story_gate", "Greenhouse gate")]),
-    ("Plot twist", [("girl_phone", "Phone"), ("girl_book", "Book")]),
+    ("Plot twist", [("girl_book", "Book"), ("girl_phone", "Phone")]),
     ("Characters", [("witch", "PenPen"), ("irva", "Irva"), ("margot", "Margot"), ("mandrake", "Sleepy Mandrake")]),
     ("Grandma · emotions", [("grandma_smile", "Smile"), ("grandma_lie", "Lie")]),
     ("Businesswoman · emotions", [("bw_discontent", "Discontent"), ("bw_evil_plan", "Evil plan")]),
