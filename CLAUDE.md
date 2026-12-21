@@ -1,6 +1,6 @@
 # Portfolio site: loksyel.github.io
 
-Personal portfolio of Anastasiia Hromova, Senior Technical Animator (Spine, UI, VFX for games).
+Personal portfolio of Anastasiia Gromova, Senior Technical Animator (Spine, UI, VFX for games).
 Static site, published with GitHub Pages from this repo (`main`, root). The owner pushes from GitHub Desktop under the personal account **Loksyel**. Never push, publish or change repo settings without being asked.
 
 ## Structure
@@ -39,7 +39,7 @@ Source videos/GIFs live outside the repo: `D:\My Work\portfolio\PortfolioArtifac
 
 ## Content rules (decided with the owner)
 - Visual-first, few texts. English on the site. No address or phone.
-- The 2-page "About me" PDF is built from `_tools/pdf/cv.html` (thumbnails in `_tools/pdf/thumbs/`) by `python _tools/build_pdf.py` straight into `cv/Anastasiia_Hromova_Portfolio.pdf`, which the "About me · PDF" button in About opens in a new tab. To change the PDF: edit `cv.html`, run `build_pdf.py`, commit and push. Keep its texts in sync with About on the site. `_tools/pdf/portfolio.html` is an older 7-page layout (not used).
+- The 2-page "About me" PDF is built from `_tools/pdf/cv.html` (thumbnails in `_tools/pdf/thumbs/`) by `python _tools/build_pdf.py` straight into `cv/Anastasiia_Gromova_Portfolio.pdf`, which the "About me · PDF" button in About opens in a new tab. To change the PDF: edit `cv.html`, run `build_pdf.py`, commit and push. Keep its texts in sync with About on the site. `_tools/pdf/portfolio.html` is an older 7-page layout (not used).
 - Header: "Senior Technical Animator", one lead line. Do not stress one engine ("integrated into any engine"); no "tech lead" in the header.
 - About: one short AI line in the same voice as the bio (no deep detail, no specific AI vendor names).
 - Animation section on top: Video stories, Plot twist (girl with phone and book: she gets a message that her friends are taken hostage; not "Girl", not "Cozy"), then one full-width **Characters** block (main heroes PenPen, Irva, Margot in the first row; Grandma, Businesswoman and Gnome as titled sub-groups under them). "More animation" (below Games) is only non-character work: cats, slot, interiors, room repair, FX. Do not move groups up or down unless asked.

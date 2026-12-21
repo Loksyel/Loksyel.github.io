@@ -1,4 +1,4 @@
-"""Builds the About-me PDF straight into the site: _tools/pdf/cv.html -> cv/Anastasiia_Hromova_Portfolio.pdf.
+"""Builds the About-me PDF straight into the site: _tools/pdf/cv.html -> cv/Anastasiia_Gromova_Portfolio.pdf.
 Edit cv.html (texts, skills, thumbnails in _tools/pdf/thumbs), run this, then commit and push: the site's
 "About me · PDF" button always opens this file. Uses headless Chrome (or Edge)."""
 import os
@@ -10,7 +10,7 @@ import sys
 TOOLS = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.dirname(TOOLS)
 SRC = os.path.join(TOOLS, "pdf", sys.argv[1] if len(sys.argv) > 1 else "cv.html")
-OUT = os.path.join(SITE, "cv", "Anastasiia_Hromova_Portfolio.pdf")
+OUT = os.path.join(SITE, "cv", "Anastasiia_Gromova_Portfolio.pdf")
 
 BROWSERS = [
     shutil.which("chrome"), shutil.which("msedge"),
