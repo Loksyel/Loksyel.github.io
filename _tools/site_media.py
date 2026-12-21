@@ -30,7 +30,7 @@ ITEMS = [
     ("jl", "jl_star_trail_stage", G + "/JL/StarTrail/JL_star_trail_stage.mp4", 4),
     ("jl", "jl_tournament", G + "/JL/Tournament/JL_tournament.mp4", 6),
     ("jl", "jl_story", G + "/JL/Story/JL_story.mp4", 3),
-    ("jl", "jl_daily", G + "/JL/Daily/JL_daily.mp4", 2.5),
+    # ("jl", "jl_daily", G + "/JL/Daily/JL_daily.mp4", 2.5),  # off (owner removed it 2026-12-21)
     ("jl", "jl_daily_month", G + "/JL/Daily/JL_daily_month.mp4", 32),
     ("jl", "jl_special_bw", G + "/JL/SpecialBW/JL_special_bw.mp4", 5),
     ("jl", "jl_profile", G + "/JL/PlayerProfile/JL_profile.mp4", 4),
