@@ -62,7 +62,7 @@ h3{font:8pt Silkscreen;letter-spacing:1.5px;color:var(--org);margin:0 0 2.5mm;te
 .bar .n{font:700 15pt Fredoka}
 .bar .n span{display:inline-block;margin-left:3mm;font:7pt Silkscreen;letter-spacing:1px;color:#1a0c34;background:linear-gradient(90deg,var(--org),#ff6a3d);padding:1.2mm 2.8mm;border-radius:99px;vertical-align:middle;text-transform:uppercase}
 .bar .c{font-weight:700;font-size:9pt;color:var(--mut)}
-.works{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:5mm;padding:7mm 12mm 0}
+.works{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:4mm;padding:6mm 12mm 0;align-items:start}
 .card{min-width:0;background:rgba(34,18,69,.6);border:1px solid var(--line);border-radius:5mm;padding:4mm}
 .card .h{display:flex;align-items:center;gap:2.5mm;margin-bottom:1mm}
 .card .h img.ic{width:9mm;height:7mm;object-fit:cover;border-radius:1.6mm}
@@ -70,8 +70,8 @@ h3{font:8pt Silkscreen;letter-spacing:1.5px;color:var(--org);margin:0 0 2.5mm;te
 .go{margin-left:auto;font:800 8pt Nunito;color:#fff;background:linear-gradient(90deg,#c13cff,var(--mag));padding:1.3mm 3mm;border-radius:99px;white-space:nowrap}
 .card p{margin:0 0 2.5mm;font-size:8.8pt;color:#e6dbff}
 .th{display:flex;gap:2mm}
-.th img{flex:1;min-width:0;width:0;height:56mm;object-fit:cover;border-radius:2.5mm;box-shadow:0 0 0 1px #ffffff1c}
-.th.sq img{height:56mm}
+.th img{flex:1;min-width:0;width:0;height:38mm;object-fit:cover;border-radius:2.5mm;box-shadow:0 0 0 1px #ffffff1c}
+.th.sq img{height:38mm}
 .th.ch img{background:#2a2a2a;object-fit:cover}
 .more{display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;
   background:linear-gradient(160deg,rgba(255,79,224,.18),rgba(168,85,255,.12));border:1px solid var(--mag)}
@@ -85,6 +85,9 @@ h3{font:8pt Silkscreen;letter-spacing:1.5px;color:var(--org);margin:0 0 2.5mm;te
 .aic li::before{content:"";position:absolute;left:0;top:1.6mm;width:1.6mm;height:1.6mm;border-radius:.5mm;background:var(--mag)}
 .aic li b{color:#fff}
 .aic .big{display:inline-block;font:700 9pt Fredoka;color:#fff;background:#ffffff12;box-shadow:inset 0 0 0 1px var(--mag);border-radius:99px;padding:.3mm 2.2mm;margin-left:1mm}
+.aic.wide{grid-column:1/-1}
+.aic.wide ul{column-count:2;column-gap:7mm}
+.aic.wide li{break-inside:avoid}
 .note{position:absolute;left:12mm;right:12mm;bottom:7mm;font-size:7pt;color:#7f6ba6}
 </style>
 </head>
@@ -175,6 +178,17 @@ h3{font:8pt Silkscreen;letter-spacing:1.5px;color:var(--org);margin:0 0 2.5mm;te
     <div class="c">loksyel.github.io · gromova.nastya2010@gmail.com</div>
   </div>
   <div class="works">
+    <div class="card aic wide">
+      <div class="h"><h2>AI in my pipeline</h2><a class="go" href="https://loksyel.github.io/#ai">Cases ›</a></div>
+      <span class="tag">agents · MCP · video</span>
+      <ul>
+        <li><b>Popup from Figma to Unity:</b> AI agents build and animate it through MCP, following 60+ rules I distilled from production builds. <span class="big">build: 2 days → &lt;1 hour</span> <span class="big">animation: 1 day → 20 min</span></li>
+        <li><b>Whole features from a GDD:</b> code, UI and animation through MCP, from zero to done, by me alone.</li>
+        <li><b>My techart plugin:</b> AI skills the studio uses to bring a screen from Figma into Unity, animate it and check the layout. <span class="big">used on 2–3 projects</span></li>
+        <li><b>AI video and sound:</b> a flow from script to release with Seedance and Kling on fal.ai; sound and voice with ElevenLabs, MMAudio, Stable Audio and MiniMax Speech.</li>
+        <li><b>Automation:</b> gameplay capture from the Unity editor with auto-cut; this portfolio built with an AI agent.</li>
+      </ul>
+    </div>
     <div class="card">
       <div class="h"><h2>Video stories</h2><a class="go" href="https://loksyel.github.io/#animation">Watch ›</a></div>
       <p>Short animated stories, from storyboard to final cut.</p>
@@ -200,16 +214,10 @@ h3{font:8pt Silkscreen;letter-spacing:1.5px;color:var(--org);margin:0 0 2.5mm;te
       <p>Popups and rewards, animated and integrated by me.</p>
       <div class="th"><img src="thumbs/vs_gameplay.jpg"><img src="thumbs/vs_combos.jpg"><img src="thumbs/vs_chapter_complete.jpg"></div>
     </div>
-    <div class="card aic">
-      <div class="h"><h2>AI in my pipeline</h2><a class="go" href="https://loksyel.github.io/#ai">Cases ›</a></div>
-      <span class="tag">agents · MCP · video</span>
-      <ul>
-        <li><b>Popup from Figma to Unity:</b> AI agents build and animate it through MCP, following 60+ rules I distilled from production builds. <span class="big">build: 2 days → &lt;1 hour</span> <span class="big">animation: 1 day → 20 min</span></li>
-        <li><b>Whole features from a GDD:</b> code, UI and animation through MCP, from zero to done, by me alone.</li>
-        <li><b>My techart plugin</b> in the studio's AI toolkit: Figma, Mecanim, code-driven UI motion and a full screen pipeline with layout audit. <span class="big">2–3 projects</span></li>
-        <li><b>AI video and sound:</b> a flow from script to release with Seedance and Kling on fal.ai; sound and voice with ElevenLabs, MMAudio, Stable Audio and MiniMax Speech.</li>
-        <li><b>Automation:</b> gameplay capture from the Unity editor with auto-cut; this portfolio built with an AI agent.</li>
-      </ul>
+    <div class="card more">
+      <b>Good Games<br>Better Vibes</b>
+      <p>More animation, games and FX<br>with frame-by-frame player</p>
+      <a class="go" href="https://loksyel.github.io/">loksyel.github.io ›</a>
     </div>
   </div>
   <div class="note">All game assets, screenshots and trademarks belong to their respective owners. Shown only to demonstrate my professional experience.</div>
