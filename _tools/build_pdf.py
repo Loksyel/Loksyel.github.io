@@ -5,7 +5,8 @@ Edit cv.html (texts, skills, thumbnails in _tools/pdf/thumbs), run this, then co
 The neon glow (headings, numbers, photo ring) is NOT a CSS text-shadow in the PDF: Chrome writes blurred shadows
 as soft masks that iPhone's PDF viewer draws as solid pink boxes. So the glow is rendered once by Chrome into a
 transparent PNG per page (GLOW_CSS below) and laid under the page content as a plain image, which every viewer
-shows correctly. To make another element glow, add its selector to GLOW_CSS and to GLOW_ABOVE."""
+shows correctly. Last, the PDF is flattened (pdf_flatten.py) so LinkedIn, job sites and mail previews never show it blank.
+To make another element glow, add its selector to GLOW_CSS and to GLOW_ABOVE."""
 import os
 import pathlib
 import re
@@ -79,4 +80,8 @@ finally:
     for p in [tmp_glow, tmp_print, shot, *layers]:
         if os.path.exists(p):
             os.remove(p)
+# 3. flatten: one plain image per page + invisible text + links, so every preview service can show it
+sys.path.insert(0, TOOLS)
+from pdf_flatten import flatten  # noqa: E402
+flatten(OUT, OUT, "Anastasiia Gromova - Senior Technical Animator")
 print("PDF:", OUT, round(os.path.getsize(OUT) / 1e6, 2), "MB")
