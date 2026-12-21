@@ -78,6 +78,13 @@ h3{font:8pt Silkscreen;letter-spacing:1.5px;color:var(--org);margin:0 0 2.5mm;te
 .more b{font:700 16pt Fredoka;display:block;margin-bottom:2mm}
 .more p{color:var(--mut);margin:0 0 4mm}
 .more .go{margin:0;font-size:10pt;padding:2mm 5mm}
+.aic{background:linear-gradient(160deg,rgba(255,79,224,.14),rgba(168,85,255,.10));border:1px solid var(--mag)}
+.aic .tag{font:7pt Silkscreen;letter-spacing:1px;color:var(--org);text-transform:uppercase}
+.aic ul{list-style:none;margin:1.5mm 0 0;padding:0}
+.aic li{margin:0 0 1.7mm;padding-left:3.5mm;position:relative;font-size:8.3pt;line-height:1.33;color:#e6dbff}
+.aic li::before{content:"";position:absolute;left:0;top:1.6mm;width:1.6mm;height:1.6mm;border-radius:.5mm;background:var(--mag)}
+.aic li b{color:#fff}
+.aic .big{display:inline-block;font:700 9pt Fredoka;color:#fff;background:#ffffff12;box-shadow:inset 0 0 0 1px var(--mag);border-radius:99px;padding:.3mm 2.2mm;margin-left:1mm}
 .note{position:absolute;left:12mm;right:12mm;bottom:7mm;font-size:7pt;color:#7f6ba6}
 </style>
 </head>
@@ -127,7 +134,7 @@ h3{font:8pt Silkscreen;letter-spacing:1.5px;color:var(--org);margin:0 0 2.5mm;te
     <div class="main">
       <h3>About</h3>
       <p>Senior Technical Animator. I animate characters, UI, effects and environments in Spine, Unity and After Effects, and bring them into the game engine: integration, optimization, shaders and technical solutions for gameplay features.</p>
-      <p>I also use AI in my work: agents, MCP workflows and AI video. I like finding practical solutions and I believe work can be fun.</p>
+      <p>I also build AI tools for animation and integration (AI cases on page 2). I like finding practical solutions and I believe work can be fun.</p>
 
       <h3>Core skills</h3>
       <div class="chips">
@@ -193,10 +200,16 @@ h3{font:8pt Silkscreen;letter-spacing:1.5px;color:var(--org);margin:0 0 2.5mm;te
       <p>Popups and rewards, animated and integrated by me.</p>
       <div class="th"><img src="thumbs/vs_gameplay.jpg"><img src="thumbs/vs_combos.jpg"><img src="thumbs/vs_chapter_complete.jpg"></div>
     </div>
-    <div class="card more">
-      <b>Good Games<br>Better Vibes</b>
-      <p>More animation, games and FX<br>with frame-by-frame player</p>
-      <a class="go" href="https://loksyel.github.io/">loksyel.github.io ›</a>
+    <div class="card aic">
+      <div class="h"><h2>AI in my pipeline</h2><a class="go" href="https://loksyel.github.io/#ai">Cases ›</a></div>
+      <span class="tag">agents · MCP · video</span>
+      <ul>
+        <li><b>Popup from Figma to Unity:</b> AI agents build and animate it through MCP, following 60+ rules I distilled from production builds. <span class="big">build: 2 days → &lt;1 hour</span> <span class="big">animation: 1 day → 20 min</span></li>
+        <li><b>Whole features from a GDD:</b> code, UI and animation through MCP, from zero to done, by me alone.</li>
+        <li><b>My techart plugin</b> in the studio's AI toolkit: Figma, Mecanim, code-driven UI motion and a full screen pipeline with layout audit. <span class="big">2–3 projects</span></li>
+        <li><b>AI video stories:</b> a flow from script to release: script, shots, generation with Seedance on fal.ai, edit.</li>
+        <li><b>Automation:</b> gameplay capture from the Unity editor with auto-cut; this portfolio built with an AI agent.</li>
+      </ul>
     </div>
   </div>
   <div class="note">All game assets, screenshots and trademarks belong to their respective owners. Shown only to demonstrate my professional experience.</div>

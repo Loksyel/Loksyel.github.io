@@ -47,6 +47,7 @@ nav.top{position:fixed;top:0;left:0;right:0;z-index:20;display:flex;align-items:
 nav.top .links{display:flex;gap:20px;margin-left:auto;align-items:center}
 nav.top .links a{text-decoration:none;font:12px Silkscreen;letter-spacing:1px;color:var(--mut)}
 nav.top .links a:hover{color:#fff;text-shadow:var(--glow)}
+@media (max-width:600px){nav.top .links{gap:12px}nav.top .links a{font-size:10px;letter-spacing:.5px}}
 .btn{display:inline-block;text-decoration:none;font:600 14px Fredoka;padding:8px 16px;border-radius:10px;
   background:linear-gradient(180deg,#ffa25c,#ff7a2b);color:#2a0f00;box-shadow:0 4px 0 #b8501b,0 0 22px rgba(255,138,61,.45)}
 .btn:hover{transform:translateY(-1px)}
@@ -143,6 +144,19 @@ section{max-width:1280px;margin:0 auto;padding:56px clamp(16px,4vw,48px) 20px}
 @media (max-width:860px){.about{grid-template-columns:1fr}}
 .panel{background:rgba(34,18,69,.6);border:1px solid var(--line);border-radius:22px;padding:26px}
 .panel p{margin:0 0 14px;color:#e6dbff}
+.panel p a{color:var(--mag);text-decoration:none}
+.ai{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+@media (max-width:860px){.ai{grid-template-columns:1fr}}
+.ai .panel{position:relative;overflow:hidden}
+.ai .panel::before{content:"";position:absolute;inset:0 0 auto;height:3px;background:linear-gradient(90deg,var(--mag),var(--vio),transparent)}
+.ai h3{font:600 21px/1.2 Fredoka;margin:0 0 10px;color:#fff}
+.ai .n{font:11px Silkscreen;color:var(--org);letter-spacing:1px;display:block;margin-bottom:8px}
+.ai .stat{display:inline-flex;align-items:baseline;gap:10px;margin:0 8px 14px 0;padding:8px 14px;border-radius:14px;background:#ffffff0d;box-shadow:inset 0 0 0 1px var(--mag)}
+.ai .stat b{font:700 22px Fredoka;color:#fff;text-shadow:var(--glow)}
+.ai .stat span{color:var(--mut);font-size:14px}
+.ai ul{margin:0 0 4px;padding-left:18px;color:#e6dbff}
+.ai li{margin:0 0 8px}
+.ai li b{color:#fff;font-weight:700}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 22px}
 .chips span{font:600 13px Nunito;padding:6px 12px;border-radius:999px;background:#ffffff0d;box-shadow:inset 0 0 0 1px #ffffff22}
 .xp{list-style:none;margin:0;padding:0}
@@ -194,7 +208,7 @@ footer small{display:block;margin:14px auto 0;max-width:640px;font:12px/1.5 Nuni
 <body>
 <nav class="top">
   <a class="logo" href="#top">A<b>G</b></a>
-  <div class="links"><a href="#animation">Animation</a><a href="#games">Games</a><a href="#more">More</a><a href="#about">About</a></div>
+  <div class="links"><a href="#animation">Animation</a><a href="#games">Games</a><a href="#ai">AI</a><a href="#more">More</a><a href="#about">About</a></div>
 </nav>
 
 <header class="hero" id="top">
@@ -236,6 +250,47 @@ footer small{display:block;margin:14px auto 0;max-width:640px;font:12px/1.5 Nuni
 </div>
 </section>
 
+<section id="ai">
+  <div class="stitle"><h2>AI</h2><span>agents · mcp · video</span></div>
+  <p class="snote">I build AI tools for technical animation and integration: the routine goes to agents, my time goes into the craft.</p>
+  <div class="ai">
+    <div class="panel">
+      <small class="n">Case 01</small>
+      <h3>A game popup from Figma to Unity in under an hour</h3>
+      <div class="stat"><b>2 days → &lt;1 hour</b><span>build, often about 30 minutes</span></div>
+      <div class="stat"><b>1 day → 20 min</b><span>animation</span></div>
+      <p>AI agents read the Figma design and build the popup right in the Unity project through MCP: sprites, layout and states. The animation is made through MCP too: the Animator and Show / Idle / Close clips.</p>
+      <p>With a game design document I can build a whole feature through MCP myself, from zero to done: code, UI and animation.</p>
+      <p>They follow 60+ rules I distilled from real popup builds in JigLive: prefab variants, text, layout, multi-state elements, masking and raycasts.</p>
+    </div>
+    <div class="panel">
+      <small class="n">Case 02</small>
+      <h3>My techart plugin in the studio's AI toolkit</h3>
+      <div class="stat"><b>2–3 projects</b><span>use it today</span></div>
+      <ul>
+        <li><b>Figma → Unity:</b> the design, sprites with the right import settings, the layout.</li>
+        <li><b>Mecanim:</b> popup Show / Idle / Close, wired to the prefab and the code.</li>
+        <li><b>Motion:</b> code-driven UI animation that developers call from code and QA previews in the Inspector.</li>
+        <li><b>Screen:</b> the whole pipeline for one screen, with checkpoints and a layout audit.</li>
+      </ul>
+      <p>The whole company now works with AI plugins like this.</p>
+    </div>
+    <div class="panel">
+      <small class="n">Case 03</small>
+      <h3>AI video stories, from script to release</h3>
+      <p>I set up the whole flow: script, shots, generation with Seedance on fal.ai, edit and final cut.</p>
+    </div>
+    <div class="panel">
+      <small class="n">Case 04</small>
+      <h3>Automation around my own work</h3>
+      <ul>
+        <li><b>Gameplay capture</b> straight from the Unity editor: a bot plays the level, the recorder captures it in real time, idle stretches are cut automatically.</li>
+        <li><b>This site and the PDF</b> were built together with an AI agent.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
 <section id="more">
   <div class="stitle"><h2>More animation</h2><span>spine · after effects</span></div>
   <div class="flow"><div class="grp"><h4 class="sub">Dancing cats</h4><div class="row"><figure class="card" tabindex="0" data-src="media/cats/cats_dance.mp4?v=1797723819" data-src-m="media/cats/cats_dance_m.mp4?v=1797790150" data-title="Dance" style="--ar:1280/696;--r:1.839" data-wide><div class="frame"><img src="media/cats/cats_dance.jpg?v=1797856997" alt="Dance" loading="lazy" width="1280" height="696"><span class="play" aria-hidden="true"></span></div><figcaption>Dance</figcaption></figure><figure class="card" tabindex="0" data-src="media/cats/cats_dance_slow.mp4?v=1797723819" data-src-m="media/cats/cats_dance_slow_m.mp4?v=1797790151" data-title="Dance · slow" style="--ar:1280/690;--r:1.855" data-wide><div class="frame"><img src="media/cats/cats_dance_slow.jpg?v=1797856997" alt="Dance · slow" loading="lazy" width="1280" height="690"><span class="play" aria-hidden="true"></span></div><figcaption>Dance · slow</figcaption></figure></div></div><div class="grp"><h4 class="sub">Slot · Big Win</h4><div class="row"><figure class="card" tabindex="0" data-src="media/slot/win_big_start.mp4?v=1797720089" data-src-m="media/slot/win_big_start_m.mp4?v=1797790150" data-title="Big · start" style="--ar:564/1280;--r:0.441"><div class="frame"><img src="media/slot/win_big_start.jpg?v=1797856997" alt="Big · start" loading="lazy" width="564" height="1280"><span class="play" aria-hidden="true"></span></div><figcaption>Big · start</figcaption></figure><figure class="card" tabindex="0" data-src="media/slot/win_big_idle.mp4?v=1797720096" data-src-m="media/slot/win_big_idle_m.mp4?v=1797790156" data-title="Big · idle" style="--ar:564/1280;--r:0.441"><div class="frame"><img src="media/slot/win_big_idle.jpg?v=1797856997" alt="Big · idle" loading="lazy" width="564" height="1280"><span class="play" aria-hidden="true"></span></div><figcaption>Big · idle</figcaption></figure><figure class="card" tabindex="0" data-src="media/slot/win_big_to_mega.mp4?v=1797720092" data-src-m="media/slot/win_big_to_mega_m.mp4?v=1797790158" data-title="Big → Mega" style="--ar:564/1280;--r:0.441"><div class="frame"><img src="media/slot/win_big_to_mega.jpg?v=1797856998" alt="Big → Mega" loading="lazy" width="564" height="1280"><span class="play" aria-hidden="true"></span></div><figcaption>Big → Mega</figcaption></figure><figure class="card" tabindex="0" data-src="media/slot/win_mega_idle.mp4?v=1797720095" data-src-m="media/slot/win_mega_idle_m.mp4?v=1797790166" data-title="Mega · idle" style="--ar:564/1280;--r:0.441"><div class="frame"><img src="media/slot/win_mega_idle.jpg?v=1797856998" alt="Mega · idle" loading="lazy" width="564" height="1280"><span class="play" aria-hidden="true"></span></div><figcaption>Mega · idle</figcaption></figure><figure class="card" tabindex="0" data-src="media/slot/win_mega_to_huge.mp4?v=1797720094" data-src-m="media/slot/win_mega_to_huge_m.mp4?v=1797790159" data-title="Mega → Huge" style="--ar:564/1280;--r:0.441"><div class="frame"><img src="media/slot/win_mega_to_huge.jpg?v=1797856998" alt="Mega → Huge" loading="lazy" width="564" height="1280"><span class="play" aria-hidden="true"></span></div><figcaption>Mega → Huge</figcaption></figure><figure class="card" tabindex="0" data-src="media/slot/win_huge_idle.mp4?v=1797720107" data-src-m="media/slot/win_huge_idle_m.mp4?v=1797790169" data-title="Huge · idle" style="--ar:564/1280;--r:0.441"><div class="frame"><img src="media/slot/win_huge_idle.jpg?v=1797856999" alt="Huge · idle" loading="lazy" width="564" height="1280"><span class="play" aria-hidden="true"></span></div><figcaption>Huge · idle</figcaption></figure></div></div><div class="grp"><h4 class="sub">Interiors</h4><div class="row"><figure class="card" tabindex="0" data-src="media/rooms/room_13.mp4?v=1797724765" data-src-m="media/rooms/room_13_m.mp4?v=1797790168" data-title="Tea house · 1" style="--ar:1280/680;--r:1.882" data-wide><div class="frame"><img src="media/rooms/room_13.jpg?v=1797856999" alt="Tea house · 1" loading="lazy" width="1280" height="680"><span class="play" aria-hidden="true"></span></div><figcaption>Tea house · 1</figcaption></figure><figure class="card" tabindex="0" data-src="media/rooms/room_17.mp4?v=1797724766" data-src-m="media/rooms/room_17_m.mp4?v=1797790169" data-title="Tea house · 2" style="--ar:1280/692;--r:1.850" data-wide><div class="frame"><img src="media/rooms/room_17.jpg?v=1797857000" alt="Tea house · 2" loading="lazy" width="1280" height="692"><span class="play" aria-hidden="true"></span></div><figcaption>Tea house · 2</figcaption></figure><figure class="card" tabindex="0" data-src="media/rooms/room_tea_blue.mp4?v=1797782252" data-src-m="media/rooms/room_tea_blue_m.mp4?v=1797790171" data-title="Blue tea house" style="--ar:1280/718;--r:1.783" data-wide><div class="frame"><img src="media/rooms/room_tea_blue.jpg?v=1797857000" alt="Blue tea house" loading="lazy" width="1280" height="718"><span class="play" aria-hidden="true"></span></div><figcaption>Blue tea house</figcaption></figure><figure class="card" tabindex="0" data-src="media/rooms/room_green_1.mp4?v=1797783124" data-src-m="media/rooms/room_green_1_m.mp4?v=1797790171" data-title="Greenhouse · 1" style="--ar:1280/732;--r:1.749" data-wide><div class="frame"><img src="media/rooms/room_green_1.jpg?v=1797857000" alt="Greenhouse · 1" loading="lazy" width="1280" height="732"><span class="play" aria-hidden="true"></span></div><figcaption>Greenhouse · 1</figcaption></figure><figure class="card" tabindex="0" data-src="media/rooms/room_green_2.mp4?v=1797783125" data-src-m="media/rooms/room_green_2_m.mp4?v=1797790172" data-title="Greenhouse · 2" style="--ar:1280/718;--r:1.783" data-wide><div class="frame"><img src="media/rooms/room_green_2.jpg?v=1797857000" alt="Greenhouse · 2" loading="lazy" width="1280" height="718"><span class="play" aria-hidden="true"></span></div><figcaption>Greenhouse · 2</figcaption></figure><figure class="card" tabindex="0" data-src="media/rooms/room_14.mp4?v=1797724765" data-src-m="media/rooms/room_14_m.mp4?v=1797790168" data-title="Greenhouse · 3" style="--ar:1280/702;--r:1.823" data-wide><div class="frame"><img src="media/rooms/room_14.jpg?v=1797857000" alt="Greenhouse · 3" loading="lazy" width="1280" height="702"><span class="play" aria-hidden="true"></span></div><figcaption>Greenhouse · 3</figcaption></figure></div></div><div class="grp"><h4 class="sub">Room repair</h4><div class="row"><figure class="card" tabindex="0" data-src="media/repair/repair_destruction.mp4?v=1797720116" data-src-m="media/repair/repair_destruction_m.mp4?v=1797790172" data-title="Destruction" style="--ar:1280/704;--r:1.818" data-wide><div class="frame"><img src="media/repair/repair_destruction.jpg?v=1797857000" alt="Destruction" loading="lazy" width="1280" height="704"><span class="play" aria-hidden="true"></span></div><figcaption>Destruction</figcaption></figure><figure class="card" tabindex="0" data-src="media/repair/repair_extinguish.mp4?v=1797720119" data-src-m="media/repair/repair_extinguish_m.mp4?v=1797790173" data-title="Extinguish" style="--ar:1280/704;--r:1.818" data-wide><div class="frame"><img src="media/repair/repair_extinguish.jpg?v=1797857000" alt="Extinguish" loading="lazy" width="1280" height="704"><span class="play" aria-hidden="true"></span></div><figcaption>Extinguish</figcaption></figure><figure class="card" tabindex="0" data-src="media/repair/repair_ladder.mp4?v=1797720119" data-src-m="media/repair/repair_ladder_m.mp4?v=1797790173" data-title="Ladder repair" style="--ar:1280/704;--r:1.818" data-wide><div class="frame"><img src="media/repair/repair_ladder.jpg?v=1797857000" alt="Ladder repair" loading="lazy" width="1280" height="704"><span class="play" aria-hidden="true"></span></div><figcaption>Ladder repair</figcaption></figure></div></div><div class="grp"><h4 class="sub">FX</h4><div class="row"><figure class="card" tabindex="0" data-src="media/fx/fx_ball.mp4?v=1797723822" data-src-m="media/fx/fx_ball_m.mp4?v=1797790181" data-title="Magic ball" style="--ar:704/928;--r:0.759" data-sq><div class="frame"><img src="media/fx/fx_ball.jpg?v=1797857002" alt="Magic ball" loading="lazy" width="704" height="928"><span class="play" aria-hidden="true"></span></div><figcaption>Magic ball</figcaption></figure><figure class="card" tabindex="0" data-src="media/fx/fx_bomb.mp4?v=1797725919" data-src-m="media/fx/fx_bomb_m.mp4?v=1797790197" data-title="Bomb" style="--ar:1280/1280;--r:1.000" data-sq><div class="frame"><img src="media/fx/fx_bomb.jpg?v=1797857002" alt="Bomb" loading="lazy" width="1280" height="1280"><span class="play" aria-hidden="true"></span></div><figcaption>Bomb</figcaption></figure></div></div></div>
@@ -246,7 +301,7 @@ footer small{display:block;margin:14px auto 0;max-width:640px;font:12px/1.5 Nuni
   <div class="about">
     <div class="panel">
       <p>Senior Technical Animator. I animate characters, UI, effects and environments in Spine, Unity and After Effects, and bring them into the game engine: integration, optimization, shaders and technical solutions for gameplay features.</p>
-      <p>I also use AI in my work: agents, MCP workflows and AI video.</p>
+      <p>I also build AI tools for animation and integration: see <a href="#ai">AI</a>.</p>
       <p>I like finding practical solutions and I believe work can be fun.</p>
       <div class="chips"><span>Spine 2D</span><span>Unity</span><span>Engine integration</span><span>UI animation</span><span>VFX</span><span>Character animation</span><span>After Effects</span><span>Photoshop</span><span>Asset optimization</span><span>Shaders</span><span>Git</span><span>AI workflows</span><span>AI agents</span><span>AI video stories</span></div>
       <div class="contacts">

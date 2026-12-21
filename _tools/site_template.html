@@ -47,6 +47,7 @@ nav.top{position:fixed;top:0;left:0;right:0;z-index:20;display:flex;align-items:
 nav.top .links{display:flex;gap:20px;margin-left:auto;align-items:center}
 nav.top .links a{text-decoration:none;font:12px Silkscreen;letter-spacing:1px;color:var(--mut)}
 nav.top .links a:hover{color:#fff;text-shadow:var(--glow)}
+@media (max-width:600px){nav.top .links{gap:12px}nav.top .links a{font-size:10px;letter-spacing:.5px}}
 .btn{display:inline-block;text-decoration:none;font:600 14px Fredoka;padding:8px 16px;border-radius:10px;
   background:linear-gradient(180deg,#ffa25c,#ff7a2b);color:#2a0f00;box-shadow:0 4px 0 #b8501b,0 0 22px rgba(255,138,61,.45)}
 .btn:hover{transform:translateY(-1px)}
@@ -143,6 +144,19 @@ section{max-width:1280px;margin:0 auto;padding:56px clamp(16px,4vw,48px) 20px}
 @media (max-width:860px){.about{grid-template-columns:1fr}}
 .panel{background:rgba(34,18,69,.6);border:1px solid var(--line);border-radius:22px;padding:26px}
 .panel p{margin:0 0 14px;color:#e6dbff}
+.panel p a{color:var(--mag);text-decoration:none}
+.ai{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+@media (max-width:860px){.ai{grid-template-columns:1fr}}
+.ai .panel{position:relative;overflow:hidden}
+.ai .panel::before{content:"";position:absolute;inset:0 0 auto;height:3px;background:linear-gradient(90deg,var(--mag),var(--vio),transparent)}
+.ai h3{font:600 21px/1.2 Fredoka;margin:0 0 10px;color:#fff}
+.ai .n{font:11px Silkscreen;color:var(--org);letter-spacing:1px;display:block;margin-bottom:8px}
+.ai .stat{display:inline-flex;align-items:baseline;gap:10px;margin:0 8px 14px 0;padding:8px 14px;border-radius:14px;background:#ffffff0d;box-shadow:inset 0 0 0 1px var(--mag)}
+.ai .stat b{font:700 22px Fredoka;color:#fff;text-shadow:var(--glow)}
+.ai .stat span{color:var(--mut);font-size:14px}
+.ai ul{margin:0 0 4px;padding-left:18px;color:#e6dbff}
+.ai li{margin:0 0 8px}
+.ai li b{color:#fff;font-weight:700}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 22px}
 .chips span{font:600 13px Nunito;padding:6px 12px;border-radius:999px;background:#ffffff0d;box-shadow:inset 0 0 0 1px #ffffff22}
 .xp{list-style:none;margin:0;padding:0}
@@ -194,7 +208,7 @@ footer small{display:block;margin:14px auto 0;max-width:640px;font:12px/1.5 Nuni
 <body>
 <nav class="top">
   <a class="logo" href="#top">A<b>G</b></a>
-  <div class="links"><a href="#animation">Animation</a><a href="#games">Games</a><a href="#more">More</a><a href="#about">About</a>{{CV_NAV}}</div>
+  <div class="links"><a href="#animation">Animation</a><a href="#games">Games</a><a href="#ai">AI</a><a href="#more">More</a><a href="#about">About</a>{{CV_NAV}}</div>
 </nav>
 
 <header class="hero" id="top">
@@ -229,6 +243,47 @@ footer small{display:block;margin:14px auto 0;max-width:640px;font:12px/1.5 Nuni
   {{GAMES}}
 </section>
 
+<section id="ai">
+  <div class="stitle"><h2>AI</h2><span>agents · mcp · video</span></div>
+  <p class="snote">I build AI tools for technical animation and integration: the routine goes to agents, my time goes into the craft.</p>
+  <div class="ai">
+    <div class="panel">
+      <small class="n">Case 01</small>
+      <h3>A game popup from Figma to Unity in under an hour</h3>
+      <div class="stat"><b>2 days → &lt;1 hour</b><span>build, often about 30 minutes</span></div>
+      <div class="stat"><b>1 day → 20 min</b><span>animation</span></div>
+      <p>AI agents read the Figma design and build the popup right in the Unity project through MCP: sprites, layout and states. The animation is made through MCP too: the Animator and Show / Idle / Close clips.</p>
+      <p>With a game design document I can build a whole feature through MCP myself, from zero to done: code, UI and animation.</p>
+      <p>They follow 60+ rules I distilled from real popup builds in JigLive: prefab variants, text, layout, multi-state elements, masking and raycasts.</p>
+    </div>
+    <div class="panel">
+      <small class="n">Case 02</small>
+      <h3>My techart plugin in the studio's AI toolkit</h3>
+      <div class="stat"><b>2–3 projects</b><span>use it today</span></div>
+      <ul>
+        <li><b>Figma → Unity:</b> the design, sprites with the right import settings, the layout.</li>
+        <li><b>Mecanim:</b> popup Show / Idle / Close, wired to the prefab and the code.</li>
+        <li><b>Motion:</b> code-driven UI animation that developers call from code and QA previews in the Inspector.</li>
+        <li><b>Screen:</b> the whole pipeline for one screen, with checkpoints and a layout audit.</li>
+      </ul>
+      <p>The whole company now works with AI plugins like this.</p>
+    </div>
+    <div class="panel">
+      <small class="n">Case 03</small>
+      <h3>AI video stories, from script to release</h3>
+      <p>I set up the whole flow: script, shots, generation with Seedance on fal.ai, edit and final cut.</p>
+    </div>
+    <div class="panel">
+      <small class="n">Case 04</small>
+      <h3>Automation around my own work</h3>
+      <ul>
+        <li><b>Gameplay capture</b> straight from the Unity editor: a bot plays the level, the recorder captures it in real time, idle stretches are cut automatically.</li>
+        <li><b>This site and the PDF</b> were built together with an AI agent.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
 <section id="more">
   <div class="stitle"><h2>More animation</h2><span>spine · after effects</span></div>
   {{MORE}}
@@ -239,7 +294,7 @@ footer small{display:block;margin:14px auto 0;max-width:640px;font:12px/1.5 Nuni
   <div class="about">
     <div class="panel">
       <p>Senior Technical Animator. I animate characters, UI, effects and environments in Spine, Unity and After Effects, and bring them into the game engine: integration, optimization, shaders and technical solutions for gameplay features.</p>
-      <p>I also use AI in my work: agents, MCP workflows and AI video.</p>
+      <p>I also build AI tools for animation and integration: see <a href="#ai">AI</a>.</p>
       <p>I like finding practical solutions and I believe work can be fun.</p>
       <div class="chips"><span>Spine 2D</span><span>Unity</span><span>Engine integration</span><span>UI animation</span><span>VFX</span><span>Character animation</span><span>After Effects</span><span>Photoshop</span><span>Asset optimization</span><span>Shaders</span><span>Git</span><span>AI workflows</span><span>AI agents</span><span>AI video stories</span></div>
       <div class="contacts">
