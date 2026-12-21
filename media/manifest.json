@@ -49,16 +49,6 @@
   "dur": 4.5,
   "mb": 0.33
  },
- "jl_race_progress": {
-  "group": "jl",
-  "src": "media/jl/jl_race_progress.mp4",
-  "src_m": "media/jl/jl_race_progress_m.mp4",
-  "poster": "media/jl/jl_race_progress.jpg",
-  "w": 590,
-  "h": 1280,
-  "dur": 6.8,
-  "mb": 2.37
- },
  "jl_race_finish": {
   "group": "jl",
   "src": "media/jl/jl_race_finish.mp4",
@@ -306,7 +296,7 @@
   "poster": "media/cwb/cwb_stones.jpg",
   "w": 590,
   "h": 1280,
-  "dur": 32.9,
+  "dur": 27.5,
   "mb": 1.8
  },
  "cwb_flowers": {
