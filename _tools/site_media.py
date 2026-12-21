@@ -24,7 +24,7 @@ ITEMS = [
     ("jl", "jl_level_complete", G + "/JL/Win/JL_level_complete.mp4", 8),
     ("jl", "jl_chapter_complete", G + "/JL/Chapter/JL_chapter_complete.mp4", 4.5),
     ("jl", "jl_race_start", G + "/JL/Race/JL_race_start.mp4", 0.5),
-    ("jl", "jl_race_progress", G + "/JL/Race/JL_race_progress.mp4", 5),
+    # off (owner removed it 2026-12-21): ("jl", "jl_race_progress", G + "/JL/Race/JL_race_progress.mp4", 5),
     ("jl", "jl_race_finish", G + "/JL/Race/JL_race_finish.mp4", 7),
     ("jl", "jl_star_trail_start", G + "/JL/StarTrail/JL_star_trail_start.mp4", 1),
     ("jl", "jl_star_trail_stage", G + "/JL/StarTrail/JL_star_trail_stage.mp4", 4),

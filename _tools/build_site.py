@@ -12,7 +12,7 @@ GAMES = [
     ("jl", "JigLive", "img/cover_jl.jpg", [
         ("Core loop", [("jl_gameplay", "Level gameplay"), ("jl_big_match", "Big Match combo"),
                        ("jl_level_complete", "Win popup → lobby"), ("jl_chapter_complete", "Chapter complete")]),
-        ("Events", [("jl_race_start", "Puzzle Rush · start"), ("jl_race_progress", "Puzzle Rush · progress"),
+        ("Events", [("jl_race_start", "Puzzle Rush · start"),
                     ("jl_race_finish", "Puzzle Rush · 1st place"), ("jl_star_trail_start", "Star Trail · start"),
                     ("jl_star_trail_stage", "Star Trail · reward"), ("jl_tournament", "Tournament · leagues")]),
         ("Modes", [("jl_story", "Story episodes"), ("jl_daily", "Daily Challenge"),
