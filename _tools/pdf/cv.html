@@ -70,8 +70,8 @@ h3{font:8pt Silkscreen;letter-spacing:1.5px;color:var(--org);margin:0 0 2.5mm;te
 .go{margin-left:auto;font:800 8pt Nunito;color:#fff;background:linear-gradient(90deg,#c13cff,var(--mag));padding:1.3mm 3mm;border-radius:99px;white-space:nowrap}
 .card p{margin:0 0 2.5mm;font-size:8.8pt;color:#e6dbff}
 .th{display:flex;gap:2mm}
-.th img{flex:1;min-width:0;width:0;height:38mm;object-fit:cover;border-radius:2.5mm;box-shadow:0 0 0 1px #ffffff1c}
-.th.sq img{height:38mm}
+.th img{flex:1;min-width:0;width:0;height:33mm;object-fit:cover;border-radius:2.5mm;box-shadow:0 0 0 1px #ffffff1c}
+.th.sq img{height:33mm}
 .th.ch img{background:#2a2a2a;object-fit:cover}
 .more{display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;
   background:linear-gradient(160deg,rgba(255,79,224,.18),rgba(168,85,255,.12));border:1px solid var(--mag)}
@@ -85,6 +85,15 @@ h3{font:8pt Silkscreen;letter-spacing:1.5px;color:var(--org);margin:0 0 2.5mm;te
 .aic li::before{content:"";position:absolute;left:0;top:1.6mm;width:1.6mm;height:1.6mm;border-radius:.5mm;background:var(--mag)}
 .aic li b{color:#fff}
 .aic .big{display:inline-block;font:700 9pt Fredoka;color:#fff;background:#ffffff12;box-shadow:inset 0 0 0 1px var(--mag);border-radius:99px;padding:.3mm 2.2mm;margin-left:1mm}
+.aic .lead{flex:1;font-size:8.8pt;color:var(--mut);margin:0 3mm}
+.aic .tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:3mm;margin-top:3mm}
+.aic .tiles>div{background:#ffffff0a;box-shadow:inset 0 0 0 1px #ffffff1c;border-radius:3mm;padding:3mm}
+.aic .tiles small{font:7pt Silkscreen;color:var(--org);letter-spacing:1px;display:block}
+.aic .tiles b{display:block;font:700 11pt/1.15 Fredoka;color:#fff;margin:1mm 0 1.5mm}
+.aic .tiles p{font-size:8.2pt;line-height:1.35;margin:0 0 2mm;color:#e6dbff}
+.aic .tiles .big{margin:0;font-size:8pt;white-space:nowrap}
+.aic .tiles .tags{display:block;font-size:7pt;line-height:1.35;color:var(--mut)}
+.aic .also{font-size:8pt;color:var(--mut);margin:2.5mm 0 0}
 .aic.wide{grid-column:1/-1}
 .aic.wide ul{column-count:2;column-gap:7mm}
 .aic.wide li{break-inside:avoid}
@@ -179,15 +188,14 @@ h3{font:8pt Silkscreen;letter-spacing:1.5px;color:var(--org);margin:0 0 2.5mm;te
   </div>
   <div class="works">
     <div class="card aic wide">
-      <div class="h"><h2>AI in my pipeline</h2><a class="go" href="https://loksyel.github.io/#ai">Cases ›</a></div>
-      <span class="tag">agents · MCP · video</span>
-      <ul>
-        <li><b>Popup from Figma to Unity:</b> AI agents build and animate it through MCP, following 60+ rules I distilled from production builds. <span class="big">build: 2 days → &lt;1 hour</span> <span class="big">animation: 1 day → 20 min</span></li>
-        <li><b>Whole features from a GDD:</b> code, UI and animation through MCP, from zero to done, by me alone.</li>
-        <li><b>My techart plugin:</b> AI skills the studio uses to bring a screen from Figma into Unity, animate it and check the layout. <span class="big">used on 2–3 projects</span></li>
-        <li><b>AI video and sound:</b> a flow from script to release with Seedance and Kling on fal.ai; sound and voice with ElevenLabs, MMAudio, Stable Audio and MiniMax Speech.</li>
-        <li><b>Automation:</b> gameplay capture from the Unity editor with auto-cut; this portfolio built with an AI agent.</li>
-      </ul>
+      <div class="h"><h2>AI in my pipeline</h2><span class="lead">I build AI tools that take over routine Unity work, so my time goes into animation.</span><a class="go" href="https://loksyel.github.io/#ai">Cases ›</a></div>
+      <div class="tiles">
+        <div><small>01</small><b>Popups in 30 min instead of 2 days</b><p>An AI agent takes the Figma design, builds the popup in Unity and animates it.</p><span class="big">anim: 1 day → 20 min</span></div>
+        <div><small>02</small><b>A whole feature, on my own</b><p>From a game design document to a working feature: code, UI and animation.</p></div>
+        <div><small>03</small><b>A plugin the studio uses</b><p>My workflow as a team plugin: Figma → Unity, animation, layout check.</p><span class="big">used on 2–3 projects</span></div>
+        <div><small>04</small><b>AI video and sound</b><p>Story videos from script to release: shots, generation, edit, sound, voice.</p><span class="tags">Seedance · Kling · ElevenLabs · MMAudio · Stable Audio · MiniMax</span></div>
+      </div>
+      <p class="also">Also: a bot that records gameplay in Unity and cuts the idle parts. This portfolio was built with an AI agent too.</p>
     </div>
     <div class="card">
       <div class="h"><h2>Video stories</h2><a class="go" href="https://loksyel.github.io/#animation">Watch ›</a></div>

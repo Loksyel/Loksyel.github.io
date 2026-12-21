@@ -157,6 +157,9 @@ section{max-width:1280px;margin:0 auto;padding:56px clamp(16px,4vw,48px) 20px}
 .ai ul{margin:0 0 4px;padding-left:18px;color:#e6dbff}
 .ai li{margin:0 0 8px}
 .ai li b{color:#fff;font-weight:700}
+.ai .tags{font-size:13px;color:var(--mut);margin:4px 0 0}
+.ai h3{font-size:24px}
+.snote.also{margin-top:22px;color:var(--mut)}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 22px}
 .chips span{font:600 13px Nunito;padding:6px 12px;border-radius:999px;background:#ffffff0d;box-shadow:inset 0 0 0 1px #ffffff22}
 .xp{list-style:none;margin:0;padding:0}
@@ -245,45 +248,36 @@ footer small{display:block;margin:14px auto 0;max-width:640px;font:12px/1.5 Nuni
 
 <section id="ai">
   <div class="stitle"><h2>AI</h2><span>agents · mcp · video</span></div>
-  <p class="snote">I build AI tools for technical animation and integration: the routine goes to agents, my time goes into the craft.</p>
+  <p class="snote">AI is part of my everyday pipeline. I build tools that take over the routine Unity work, so my time goes into animation.</p>
   <div class="ai">
     <div class="panel">
-      <small class="n">Case 01</small>
-      <h3>A game popup from Figma to Unity in under an hour</h3>
-      <div class="stat"><b>2 days → &lt;1 hour</b><span>build, often about 30 minutes</span></div>
+      <small class="n">01</small>
+      <h3>Popups in 30 minutes instead of 2 days</h3>
+      <p>I give an AI agent the Figma design. It builds the popup in Unity and animates it.</p>
+      <div class="stat"><b>2 days → 30–60 min</b><span>build</span></div>
       <div class="stat"><b>1 day → 20 min</b><span>animation</span></div>
-      <p>AI agents read the Figma design and build the popup right in the Unity project through MCP: sprites, layout and states. The animation is made through MCP too: the Animator and Show / Idle / Close clips.</p>
-      <p>With a game design document I can build a whole feature through MCP myself, from zero to done: code, UI and animation.</p>
-      <p>They follow 60+ rules I distilled from real popup builds in JigLive: prefab variants, text, layout, multi-state elements, masking and raycasts.</p>
+      <p class="tags">Figma · Unity · MCP · 60+ rules from real production</p>
     </div>
     <div class="panel">
-      <small class="n">Case 02</small>
-      <h3>My techart plugin, used by the studio</h3>
+      <small class="n">02</small>
+      <h3>A whole feature, on my own</h3>
+      <p>With a game design document, I build a feature from start to finish: code, UI and animation.</p>
+      <p class="tags">Unity · MCP</p>
+    </div>
+    <div class="panel">
+      <small class="n">03</small>
+      <h3>A plugin the studio uses</h3>
+      <p>I turned my workflow into a plugin for the team. It brings a screen from Figma into Unity, animates it and checks the layout.</p>
       <div class="stat"><b>2–3 projects</b><span>use it today</span></div>
-      <p>A set of AI skills I wrote for Unity screens and popups:</p>
-      <ul>
-        <li><b>From Figma to Unity:</b> takes the design and builds the screen in the game.</li>
-        <li><b>Animation:</b> makes the popup appear, idle and close animations and connects them to the game.</li>
-        <li><b>Animation in code:</b> UI animations that developers start from code and can test right in the editor.</li>
-        <li><b>Whole screen:</b> all of the above step by step, then checks that the layout is right.</li>
-      </ul>
-      <p>The whole company now works with AI plugins like this.</p>
     </div>
     <div class="panel">
-      <small class="n">Case 03</small>
-      <h3>AI video stories and sound</h3>
-      <p>I set up the whole video flow from script to release: script, shots, generation with Seedance and Kling on fal.ai, edit and final cut.</p>
-      <p>Sound and voice too: an AI agent generates them for me on fal.ai with ElevenLabs, MMAudio, Stable Audio and MiniMax Speech.</p>
-    </div>
-    <div class="panel">
-      <small class="n">Case 04</small>
-      <h3>Automation around my own work</h3>
-      <ul>
-        <li><b>Gameplay capture</b> straight from the Unity editor: a bot plays the level, the recorder captures it in real time, idle stretches are cut automatically.</li>
-        <li><b>This site and the PDF</b> were built together with an AI agent.</li>
-      </ul>
+      <small class="n">04</small>
+      <h3>AI video and sound</h3>
+      <p>I make story videos with AI, from script to release: shots, generation, edit, sound and voice.</p>
+      <p class="tags">Seedance · Kling · ElevenLabs · MMAudio · Stable Audio · MiniMax Speech</p>
     </div>
   </div>
+  <p class="snote also">Also: a bot that records gameplay in Unity and cuts out the idle parts. This site was built with an AI agent too.</p>
 </section>
 
 <section id="more">
