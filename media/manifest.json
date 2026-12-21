@@ -289,6 +289,16 @@
   "dur": 16.1,
   "mb": 2.22
  },
+ "cwb_stones_yellow": {
+  "group": "cwb",
+  "src": "media/cwb/cwb_stones_yellow.mp4",
+  "src_m": "media/cwb/cwb_stones_yellow_m.mp4",
+  "poster": "media/cwb/cwb_stones_yellow.jpg",
+  "w": 590,
+  "h": 1280,
+  "dur": 32.9,
+  "mb": 1.8
+ },
  "cwb_stones": {
   "group": "cwb",
   "src": "media/cwb/cwb_stones.mp4",
