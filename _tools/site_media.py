@@ -53,6 +53,12 @@ ITEMS = [
     ("ch", "ch_map", G + "/ColorwoodHexa/CH_map.mp4", None),
     ("ch", "ch_lives_popup", G + "/ColorwoodHexa/CH_lives_popup.mp4", None),
     ("ch", "ch_shop", G + "/ColorwoodHexa/CH_shop.mp4", None),
+    # Colorwood Blocks (owner's screen recordings, cut by C:/vsrec/cwb_cut.py)
+    ("cwb", "cwb_stones", G + "/ColorwoodBlocks/CWB_stones.mp4", 20),
+    ("cwb", "cwb_flowers", G + "/ColorwoodBlocks/CWB_flowers.mp4", 18),
+    ("cwb", "cwb_shape", G + "/ColorwoodBlocks/CWB_shape.mp4", 13),
+    ("cwb", "cwb_lobby", G + "/ColorwoodBlocks/CWB_lobby.mp4", 3.5),
+    ("cwb", "cwb_win", G + "/ColorwoodBlocks/CWB_win.mp4", 3.5),
     # Ring Words, Word Icons
     ("rw", "rw_gameplay", G + "/RingWords/RW_gameplay.mp4", None),
     ("rw", "rw_complete", G + "/RingWords/RW_complete.mp4", None),

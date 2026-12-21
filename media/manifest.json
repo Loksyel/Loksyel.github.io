@@ -299,6 +299,56 @@
   "dur": 16.1,
   "mb": 2.22
  },
+ "cwb_stones": {
+  "group": "cwb",
+  "src": "media/cwb/cwb_stones.mp4",
+  "src_m": "media/cwb/cwb_stones_m.mp4",
+  "poster": "media/cwb/cwb_stones.jpg",
+  "w": 590,
+  "h": 1280,
+  "dur": 32.9,
+  "mb": 1.8
+ },
+ "cwb_flowers": {
+  "group": "cwb",
+  "src": "media/cwb/cwb_flowers.mp4",
+  "src_m": "media/cwb/cwb_flowers_m.mp4",
+  "poster": "media/cwb/cwb_flowers.jpg",
+  "w": 590,
+  "h": 1280,
+  "dur": 23.4,
+  "mb": 1.74
+ },
+ "cwb_shape": {
+  "group": "cwb",
+  "src": "media/cwb/cwb_shape.mp4",
+  "src_m": "media/cwb/cwb_shape_m.mp4",
+  "poster": "media/cwb/cwb_shape.jpg",
+  "w": 590,
+  "h": 1280,
+  "dur": 14.3,
+  "mb": 0.62
+ },
+ "cwb_lobby": {
+  "group": "cwb",
+  "src": "media/cwb/cwb_lobby.mp4",
+  "src_m": "media/cwb/cwb_lobby_m.mp4",
+  "poster": "media/cwb/cwb_lobby.jpg",
+  "w": 590,
+  "h": 1280,
+  "dur": 4.8,
+  "mb": 0.19
+ },
+ "cwb_win": {
+  "group": "cwb",
+  "src": "media/cwb/cwb_win.mp4",
+  "src_m": "media/cwb/cwb_win_m.mp4",
+  "poster": "media/cwb/cwb_win.jpg",
+  "w": 590,
+  "h": 1280,
+  "dur": 7.1,
+  "mb": 0.52
+ },
  "rw_gameplay": {
   "group": "rw",
   "src": "media/rw/rw_gameplay.mp4",

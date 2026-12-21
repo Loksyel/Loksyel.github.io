@@ -29,6 +29,10 @@ GAMES = [
         ("", [("ch_gameplay", "Gameplay"), ("ch_wheel", "Bonus wheel"), ("ch_hand", "Tutorial hand"),
               ("ch_portal", "Portal"), ("ch_win", "Win popup → map"), ("ch_lives_popup", "Lives popup"), ("ch_shop", "Shop")]),
     ]),
+    ("cwb", "Colorwood Blocks", "img/cover_cwb.jpg", [
+        ("", [("cwb_stones", "Stones"), ("cwb_flowers", "Flowers"), ("cwb_shape", "Fill the shape"),
+              ("cwb_lobby", "Lobby"), ("cwb_win", "Win flow")]),
+    ]),
     ("rw", "Word Rings", "img/cover_rw.jpg", [
         ("", [("rw_gameplay", "Gameplay"), ("rw_complete", "Level complete")]),
     ]),
