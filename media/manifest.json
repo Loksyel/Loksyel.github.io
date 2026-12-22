@@ -694,20 +694,20 @@
   "src": "media/chars/grandma_smile.mp4",
   "src_m": "media/chars/grandma_smile_m.mp4",
   "poster": "media/chars/grandma_smile.jpg",
-  "w": 912,
-  "h": 1200,
-  "dur": 7.9,
-  "mb": 0.84
+  "w": 752,
+  "h": 1056,
+  "dur": 4.0,
+  "mb": 0.33
  },
  "grandma_lie": {
   "group": "chars",
   "src": "media/chars/grandma_lie.mp4",
   "src_m": "media/chars/grandma_lie_m.mp4",
   "poster": "media/chars/grandma_lie.jpg",
-  "w": 976,
-  "h": 1280,
-  "dur": 10.0,
-  "mb": 1.3
+  "w": 752,
+  "h": 1056,
+  "dur": 6.0,
+  "mb": 0.52
  },
  "bw_discontent": {
   "group": "chars",
