@@ -112,9 +112,11 @@ reel_html = ('<div class="reel" aria-label="Showreel"><div class="track">' + "".
     f'style="--r:{M[k]["w"] / M[k]["h"]:.3f}"><video src="media/reel/{k}.mp4" poster="{M[k]["poster"]}" muted loop playsinline '
     f'preload="metadata"></video></button>' for k in reel_keys if k in M) + '</div></div>')
 
+play_v = str(max(int(os.path.getmtime(f"{SITE}/play/{f}")) for f in ("index.html", "play.js", "textures.js")))
 page = open(TOOLS + "/site_template.html", encoding="utf-8").read()
 page = (page.replace("{{GAMES}}", "\n".join(games_html)).replace("{{ANIM}}", "\n".join(anim_html)).replace("{{REEL}}", reel_html).replace("{{MORE}}", "\n".join(more_html))
-        .replace("{{CV_NAV}}", cv_nav).replace("{{CV_ABOUT}}", cv_about))
+        .replace("{{CV_NAV}}", cv_nav).replace("{{CV_ABOUT}}", cv_about)
+        .replace("{{PLAY_V}}", play_v))
 # cache-busting: every local image/video URL gets ?v=<file mtime>, so browsers fetch new files after a rebuild
 def _bust(m):
     url = m.group(2)

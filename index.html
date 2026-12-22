@@ -142,6 +142,9 @@ section{max-width:1280px;margin:0 auto;padding:56px clamp(16px,4vw,48px) 20px}
 #animation .flow,#more .flow{background:rgba(34,18,69,.45);border:1px solid var(--line);border-radius:22px;padding:6px clamp(14px,2.4vw,28px) 24px}
 #animation .agroup{background:rgba(34,18,69,.45);border:1px solid var(--line);border-radius:22px;padding:6px clamp(14px,2.4vw,28px) 24px;margin-bottom:26px}
 
+/* interactive effect (play/) */
+.tryit{display:block;width:100%;height:clamp(440px,48vw,600px);border:1px solid var(--line);border-radius:22px;background:#150929;box-shadow:0 10px 40px rgba(0,0,0,.35)}
+
 /* about */
 .about{display:grid;grid-template-columns:1.1fr .9fr;gap:34px;align-items:start}
 @media (max-width:860px){.about{grid-template-columns:1fr}}
@@ -291,6 +294,11 @@ footer small{display:block;margin:14px auto 0;max-width:640px;font:12px/1.5 Nuni
     </div>
   </div>
   <p class="snote also">Also: a bot that records gameplay in Unity and cuts out the idle parts. This site was built with an AI agent too.</p>
+</section>
+
+<section id="play">
+  <div class="stitle"><h2>Try the effect</h2><span>real-time particles · pixijs</span></div>
+  <iframe class="tryit" src="play/index.html?v=1797956053" title="Interactive particle effect: click anywhere" loading="lazy"></iframe>
 </section>
 
 <section id="more">

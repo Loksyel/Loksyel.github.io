@@ -11,6 +11,7 @@ Static site, published with GitHub Pages from this repo (`main`, root). The owne
 | `img/` | Banner (`hero.jpg` desktop, `hero_s.jpg` phone), game covers, tool icons. |
 | `media/<group>/` | Web copies of clips (`.mp4`) + posters (`.jpg`), `media/manifest.json` (written by `site_media.py`). |
 | `media/reel/` | Light 360p previews for the drifting showreel + `reel.json`. |
+| `play/` | Interactive block "Try the effect" (section `#play`, an iframe loaded lazily): click -> particle with a live trail, four styles, carved stone tiles drawn in code. PixiJS 7 + `@pixi/particle-emitter` 5. Edit `play/play.js`, then run `build_site.py` (it updates the `?v=`). The full editor with settings is in `D:\My Work\_personal-knowledge\slot-games\trail-demo`. |
 | `_tools/site_template.html` | Page template: all CSS/JS, texts (hero, About), placeholders `{{REEL}} {{ANIM}} {{GAMES}} {{MORE}}`. |
 | `_tools/build_site.py` | Builds `index.html`: lists of games and animation groups with clip titles, which groups are on top, cache-busting `?v=mtime`. |
 | `_tools/site_media.py` | Encodes every source clip to `media/` (H.264 crf 24, ≤1280 px, 30 fps, no audio) + poster. List `ITEMS` = (group, name, source path, poster time). Skips clips whose mp4 exists; delete the mp4 to re-encode. |
@@ -46,6 +47,7 @@ Source videos/GIFs live outside the repo: `D:\My Work\portfolio\PortfolioArtifac
 - Related clips are grouped visibly side by side; never hide them in tabs or "show more".
 - Games section note: animation and effects were made and integrated by the owner.
 - Clip edits: cut only in calm moments (never mid-animation, never inside one open popup, let transitions finish), no speed-up, keep clips short, no idle-only popups.
+- Released Burny Games resources may be used in the portfolio (agreed with the company, owner's word 2026-12-22).
 - Banner: on hold ("don't touch the banner") unless the owner asks.
 
 - Tab icon `favicon.ico` (+ `img/icon-192.png`, `img/apple-touch-icon.png`) is her face from the banner; link preview image for messengers/LinkedIn is `img/og.jpg` (1200×630 banner crop). Both cut from `_tools/banner/out/pixel4/wide_1.png`.
