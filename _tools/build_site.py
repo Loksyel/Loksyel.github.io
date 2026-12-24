@@ -49,8 +49,7 @@ ANIM = [
     ("Businesswoman · emotions", [("bw_discontent", "Discontent"), ("bw_evil_plan", "Evil plan")]),
     ("Gnome · Mystery Box", [("gnome_1", "Mystery Box · 1"), ("gnome_3", "Mystery Box · 2")]),
     ("Dancing cats", [("cats_dance", "Dance"), ("cats_dance_slow", "Dance · slow")]),
-    ("Slot · Win symbol", [("bear_win", "Bear conductor")]),
-    ("Slot · Big Win", [("win_big_start", "Big · start"), ("win_big_idle", "Big · idle"),
+    ("Slots · Win symbol, Big Win", [("bear_win", "Bear conductor"), ("win_big_start", "Big · start"), ("win_big_idle", "Big · idle"),
                         ("win_big_to_mega", "Big → Mega"), ("win_mega_idle", "Mega · idle"),
                         ("win_mega_to_huge", "Mega → Huge"), ("win_huge_idle", "Huge · idle")]),
     ("Interiors", [("room_13", "Tea house · 1"), ("room_17", "Tea house · 2"), ("room_tea_blue", "Blue tea house"),
@@ -75,7 +74,8 @@ def card(key, label):
 
 def grid(items):
     cards = [card(k, t)[0] for k, t in items if k in M]
-    return '<div class="row">' + "".join(cards) + "</div>" if cards else ""
+    fit = " fit" if any(k == "bear_win" for k, _ in items) else ""  # slots: always one row on wide screens
+    return f'<div class="row{fit}">' + "".join(cards) + "</div>" if cards else ""
 
 
 def group(title, items):

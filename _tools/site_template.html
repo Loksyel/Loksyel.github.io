@@ -115,6 +115,7 @@ section{max-width:1280px;margin:0 auto;padding:56px clamp(16px,4vw,48px) 20px}
 .grp.chars .grp+.grp .sub{color:var(--mut)}
 .row{display:flex;flex-wrap:wrap;gap:14px}
 .row .card{width:calc(var(--h) * var(--r));max-width:100%}
+@media (min-width:861px){.row.fit{flex-wrap:nowrap}.row.fit .card{flex:0 1 auto;min-width:0}}
 .row .card[data-sq]{width:calc(var(--hs) * var(--r))}
 .row .card[data-wide]{width:calc(var(--hw) * var(--r))}
 :root{--h:300px;--hs:230px;--hw:180px}
