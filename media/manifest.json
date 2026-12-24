@@ -249,16 +249,6 @@
   "dur": 12.9,
   "mb": 1.49
  },
- "ch_map": {
-  "group": "ch",
-  "src": "media/ch/ch_map.mp4",
-  "src_m": "media/ch/ch_map_m.mp4",
-  "poster": "media/ch/ch_map.jpg",
-  "w": 760,
-  "h": 1280,
-  "dur": 5.9,
-  "mb": 0.59
- },
  "ch_lives_popup": {
   "group": "ch",
   "src": "media/ch/ch_lives_popup.mp4",
@@ -378,16 +368,6 @@
   "h": 992,
   "dur": 3.3,
   "mb": 0.39
- },
- "gnome_2": {
-  "group": "gnome",
-  "src": "media/gnome/gnome_2.mp4",
-  "src_m": "media/gnome/gnome_2_m.mp4",
-  "poster": "media/gnome/gnome_2.jpg",
-  "w": 1280,
-  "h": 992,
-  "dur": 4.7,
-  "mb": 0.52
  },
  "gnome_3": {
   "group": "gnome",
@@ -678,16 +658,6 @@
   "h": 1280,
   "dur": 18.2,
   "mb": 3.59
- },
- "grandma_idle": {
-  "group": "chars",
-  "src": "media/chars/grandma_idle.mp4",
-  "src_m": "media/chars/grandma_idle_m.mp4",
-  "poster": "media/chars/grandma_idle.jpg",
-  "w": 928,
-  "h": 1216,
-  "dur": 10.0,
-  "mb": 1.04
  },
  "grandma_smile": {
   "group": "chars",

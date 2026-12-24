@@ -50,7 +50,7 @@ ITEMS = [
     ("ch", "ch_hand", G + "/ColorwoodHexa/CH_hand.mp4", None),
     ("ch", "ch_portal", G + "/ColorwoodHexa/CH_portal.mp4", None),
     ("ch", "ch_win", G + "/ColorwoodHexa/CH_win.mp4", None),
-    ("ch", "ch_map", G + "/ColorwoodHexa/CH_map.mp4", None),
+    # off (not on the site): ("ch", "ch_map", G + "/ColorwoodHexa/CH_map.mp4", None),
     ("ch", "ch_lives_popup", G + "/ColorwoodHexa/CH_lives_popup.mp4", None),
     ("ch", "ch_shop", G + "/ColorwoodHexa/CH_shop.mp4", None),
     # Colorwood Blocks (owner's screen recordings, cut by C:/vsrec/cwb_cut.py)
@@ -66,7 +66,7 @@ ITEMS = [
     ("wi", "wi_gameplay", G + "/WordIcons/WI_gameplay.mp4", None),
     # Animation
     ("gnome", "gnome_1", V + "/Behance/Dwarf/01_351e02.mp4", None),
-    ("gnome", "gnome_2", V + "/Behance/Dwarf/02_b9fb4d.mp4", None),
+    # off (not on the site): ("gnome", "gnome_2", V + "/Behance/Dwarf/02_b9fb4d.mp4", None),
     ("gnome", "gnome_3", V + "/Behance/Dwarf/03_5b5d08.mp4", None),
     ("girl", "girl_phone", V + "/Story/Girl_Phone.avi", None),
     ("girl", "girl_book", V + "/Story/Girl_book.avi", None),
@@ -96,7 +96,7 @@ ITEMS = [
     ("chars", "irva", V + "/Other/Irva.avi", None),
     ("chars", "margot", V + "/Other/Margot.avi", None),
     ("chars", "mandrake", V + "/Other/Sleepy Mandrake.mp4", 8),
-    ("chars", "grandma_idle", TOOLS + "/upscale/grandma_idle_seedvr.mp4", None),
+    # off (not on the site): ("chars", "grandma_idle", TOOLS + "/upscale/grandma_idle_seedvr.mp4", None),
     ("chars", "grandma_smile", TOOLS + "/upscale/grandma_smile1_seedvr.mp4", 2),
     ("chars", "grandma_lie", TOOLS + "/upscale/grandma_lie1_seedvr.mp4", 2),
     ("chars", "bw_discontent", TOOLS + "/upscale/bw_discontent_seedvr.mp4", None),
