@@ -99,16 +99,6 @@
   "dur": 36.9,
   "mb": 7.39
  },
- "jl_daily": {
-  "group": "jl",
-  "src": "media/jl/jl_daily.mp4",
-  "src_m": "media/jl/jl_daily_m.mp4",
-  "poster": "media/jl/jl_daily.jpg",
-  "w": 590,
-  "h": 1280,
-  "dur": 36.9,
-  "mb": 5.64
- },
  "jl_daily_month": {
   "group": "jl",
   "src": "media/jl/jl_daily_month.mp4",
@@ -508,6 +498,16 @@
   "h": 1280,
   "dur": 4.0,
   "mb": 0.68
+ },
+ "bear_win": {
+  "group": "slot",
+  "src": "media/slot/bear_win.mp4",
+  "src_m": "media/slot/bear_win_m.mp4",
+  "poster": "media/slot/bear_win.jpg",
+  "w": 720,
+  "h": 1280,
+  "dur": 10.2,
+  "mb": 0.67
  },
  "story_boat": {
   "group": "stories",

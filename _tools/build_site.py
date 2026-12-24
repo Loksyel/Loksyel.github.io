@@ -49,6 +49,7 @@ ANIM = [
     ("Businesswoman · emotions", [("bw_discontent", "Discontent"), ("bw_evil_plan", "Evil plan")]),
     ("Gnome · Mystery Box", [("gnome_1", "Mystery Box · 1"), ("gnome_3", "Mystery Box · 2")]),
     ("Dancing cats", [("cats_dance", "Dance"), ("cats_dance_slow", "Dance · slow")]),
+    ("Slot · Win symbol", [("bear_win", "Bear conductor")]),
     ("Slot · Big Win", [("win_big_start", "Big · start"), ("win_big_idle", "Big · idle"),
                         ("win_big_to_mega", "Big → Mega"), ("win_mega_idle", "Mega · idle"),
                         ("win_mega_to_huge", "Mega → Huge"), ("win_huge_idle", "Huge · idle")]),

@@ -78,6 +78,7 @@ ITEMS = [
     ("slot", "win_mega_idle", V + "/Other/big_win-mega_idle.gif", None),
     ("slot", "win_mega_to_huge", V + "/Other/big_win-mega_to_huge.gif", 1.2),
     ("slot", "win_huge_idle", V + "/Other/big_win-huge_idle (1).gif", None),
+    ("slot", "bear_win", V + "/Other/Slot_bear_win.mp4", 1.4),
     ("stories", "story_boat", V + "/Story/IntroBoat_1080х1920_full.mp4", None),
     ("stories", "story_magic", V + "/Story/Magic_1080_1920_with_intro.mp4", None),
     ("stories", "story_football", V + "/Story/footballgirl_1080_1920.mp4", None),
