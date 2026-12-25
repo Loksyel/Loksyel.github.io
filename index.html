@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Anastasiia Gromova · Senior Technical Animator</title>
-<meta name="description" content="Portfolio of Anastasiia Gromova, Senior Technical Animator: Spine, UI and VFX animation for games, integrated into any engine.">
+<meta name="description" content="Portfolio of Anastasiia Gromova, Senior Technical Animator: 2D and 3D animation, UI and VFX for games, integrated into any engine.">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="192x192" href="img/icon-192.png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://loksyel.github.io/">
 <meta property="og:title" content="Anastasiia Gromova · Senior Technical Animator">
-<meta property="og:description" content="Spine animation, UI and VFX for games, integrated into any engine.">
+<meta property="og:description" content="2D and 3D animation, UI and VFX for games, integrated into any engine.">
 <meta property="og:image" content="https://loksyel.github.io/img/og.jpg?v=3">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -118,6 +118,7 @@ section{max-width:1280px;margin:0 auto;padding:56px clamp(16px,4vw,48px) 20px}
 @media (min-width:861px){.row.fit{flex-wrap:nowrap}.row.fit .card{flex:0 1 auto;min-width:0}}
 .row .card[data-sq]{width:calc(var(--hs) * var(--r))}
 .row .card[data-wide]{width:calc(var(--hw) * var(--r))}
+#anim3d .grp{flex:1 1 100%}#anim3d .row{justify-content:center;padding-top:18px}#anim3d .row .card{width:100%;max-width:960px}
 :root{--h:300px;--hs:230px;--hw:180px}
 #games{--h:236px}
 @media (max-width:1100px){:root{--h:250px;--hs:200px;--hw:160px}#games{--h:210px}}
@@ -142,7 +143,7 @@ section{max-width:1280px;margin:0 auto;padding:56px clamp(16px,4vw,48px) 20px}
 .card figcaption{font:600 13.5px Nunito;color:var(--mut);margin:8px 2px 0;line-height:1.3}
 .card:hover figcaption{color:#fff}
 .agroup{margin:0 0 18px}
-#animation .flow,#more .flow{background:rgba(34,18,69,.45);border:1px solid var(--line);border-radius:22px;padding:6px clamp(14px,2.4vw,28px) 24px}
+#animation .flow,#anim3d .flow,#more .flow{background:rgba(34,18,69,.45);border:1px solid var(--line);border-radius:22px;padding:6px clamp(14px,2.4vw,28px) 24px}
 #animation .agroup{background:rgba(34,18,69,.45);border:1px solid var(--line);border-radius:22px;padding:6px clamp(14px,2.4vw,28px) 24px;margin-bottom:26px}
 
 /* interactive effect (play/) */
@@ -212,7 +213,7 @@ footer small{display:block;margin:14px auto 0;max-width:640px;font:12px/1.5 Nuni
 .viewer .prev{left:18px;top:50%;margin-top:-24px}
 .viewer .next{right:18px;top:50%;margin-top:-24px}
 @media (max-width:600px){.flow{display:block}.row{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.row .card,.row .card[data-sq],.row .card[data-wide]{width:auto}.row .card[data-wide]{grid-column:span 2}.grid{gap:10px}.grid.tall{grid-template-columns:repeat(2,1fr)}.grid.sq{grid-template-columns:repeat(2,1fr)}.grid.wide{grid-template-columns:1fr}
-  .stitle span{display:none}.tools{gap:14px}.tools img{height:32px}.tools img.spine{height:24px}
+  .stitle span{display:none}.tools{gap:10px}.tools img{height:28px}.tools img.spine{height:21px}
   .game-head .cover{width:72px;height:56px}.card figcaption{font-size:12.5px}section{padding-top:40px}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.frame{transition:none}}
 </style>
@@ -220,7 +221,7 @@ footer small{display:block;margin:14px auto 0;max-width:640px;font:12px/1.5 Nuni
 <body>
 <nav class="top">
   <a class="logo" href="#top">A<b>G</b></a>
-  <div class="links"><a href="#animation">Animation</a><a href="#games">Games</a><a href="#ai">AI</a><a href="#more">More</a><a href="#about">About</a></div>
+  <div class="links"><a href="#animation">Animation</a><a href="#anim3d">3D</a><a href="#games">Games</a><a href="#ai">AI</a><a href="#more">More</a><a href="#about">About</a></div>
 </nav>
 
 <header class="hero" id="top">
@@ -228,9 +229,10 @@ footer small{display:block;margin:14px auto 0;max-width:640px;font:12px/1.5 Nuni
   <div class="intro">
     <h1>Anastasiia Gromova</h1>
     <p class="role">Senior Technical Animator</p>
-    <p class="lead"><span>Spine animation, UI and VFX for games, integrated into any engine.</span></p>
+    <p class="lead"><span>2D and 3D animation, UI and VFX for games, integrated into any engine.</span></p>
     <div class="tools">
       <img class="spine" src="img/t_spine.png?v=1797719988" alt="Spine">
+      <img src="img/t_blender.png?v=1798219126" alt="Blender">
       <img src="img/t_unity.png?v=1797719988" alt="Unity">
       <img src="img/t_claude.svg?v=1797728411" alt="Claude">
       <img src="img/t_ae.png?v=1797719986" alt="After Effects">
@@ -251,6 +253,11 @@ footer small{display:block;margin:14px auto 0;max-width:640px;font:12px/1.5 Nuni
 <section id="animation">
   <div class="stitle"><h2>Animation</h2><span>spine · after effects</span></div>
   <div class="flow"><div class="grp"><h4 class="sub">Video stories</h4><div class="row"><figure class="card" tabindex="0" data-src="media/stories/story_boat.mp4?v=1797720107" data-src-m="media/stories/story_boat_m.mp4?v=1797790162" data-title="Boat" style="--ar:720/1280;--r:0.562"><div class="frame"><img src="media/stories/story_boat.jpg?v=1797856999" alt="Boat" loading="lazy" width="720" height="1280"><span class="play" aria-hidden="true"></span></div><figcaption>Boat</figcaption></figure><figure class="card" tabindex="0" data-src="media/stories/story_magic.mp4?v=1797720106" data-src-m="media/stories/story_magic_m.mp4?v=1797790162" data-title="Magic" style="--ar:720/1280;--r:0.562"><div class="frame"><img src="media/stories/story_magic.jpg?v=1797856999" alt="Magic" loading="lazy" width="720" height="1280"><span class="play" aria-hidden="true"></span></div><figcaption>Magic</figcaption></figure><figure class="card" tabindex="0" data-src="media/stories/story_football.mp4?v=1797720108" data-src-m="media/stories/story_football_m.mp4?v=1797790165" data-title="Football" style="--ar:720/1280;--r:0.562"><div class="frame"><img src="media/stories/story_football.jpg?v=1797856999" alt="Football" loading="lazy" width="720" height="1280"><span class="play" aria-hidden="true"></span></div><figcaption>Football</figcaption></figure><figure class="card" tabindex="0" data-src="media/stories/story_gate.mp4?v=1797720115" data-src-m="media/stories/story_gate_m.mp4?v=1797790165" data-title="Greenhouse gate" style="--ar:1280/1280;--r:1.000" data-sq><div class="frame"><img src="media/stories/story_gate.jpg?v=1797856999" alt="Greenhouse gate" loading="lazy" width="1280" height="1280"><span class="play" aria-hidden="true"></span></div><figcaption>Greenhouse gate</figcaption></figure></div></div><div class="grp"><h4 class="sub">Plot twist</h4><div class="row"><figure class="card" tabindex="0" data-src="media/girl/girl_book.mp4?v=1797720085" data-src-m="media/girl/girl_book_m.mp4?v=1797790148" data-title="Book" style="--ar:1280/1280;--r:1.000" data-sq><div class="frame"><img src="media/girl/girl_book.jpg?v=1797856997" alt="Book" loading="lazy" width="1280" height="1280"><span class="play" aria-hidden="true"></span></div><figcaption>Book</figcaption></figure><figure class="card" tabindex="0" data-src="media/girl/girl_phone.mp4?v=1797720083" data-src-m="media/girl/girl_phone_m.mp4?v=1797790148" data-title="Phone" style="--ar:1280/1280;--r:1.000" data-sq><div class="frame"><img src="media/girl/girl_phone.jpg?v=1797856996" alt="Phone" loading="lazy" width="1280" height="1280"><span class="play" aria-hidden="true"></span></div><figcaption>Phone</figcaption></figure></div></div><div class="grp chars"><div class="flow"><div class="grp"><h4 class="sub">Characters</h4><div class="row"><figure class="card" tabindex="0" data-src="media/chars/witch.mp4?v=1797720119" data-src-m="media/chars/witch_m.mp4?v=1797790173" data-title="PenPen" style="--ar:1010/1280;--r:0.789" data-sq><div class="frame"><img src="media/chars/witch.jpg?v=1797857001" alt="PenPen" loading="lazy" width="1010" height="1280"><span class="play" aria-hidden="true"></span></div><figcaption>PenPen</figcaption></figure><figure class="card" tabindex="0" data-src="media/chars/irva.mp4?v=1797780390" data-src-m="media/chars/irva_m.mp4?v=1797790174" data-title="Irva" style="--ar:966/1280;--r:0.755" data-sq><div class="frame"><img src="media/chars/irva.jpg?v=1797857001" alt="Irva" loading="lazy" width="966" height="1280"><span class="play" aria-hidden="true"></span></div><figcaption>Irva</figcaption></figure><figure class="card" tabindex="0" data-src="media/chars/margot.mp4?v=1797805900" data-src-m="media/chars/margot_m.mp4?v=1797805900" data-title="Margot" style="--ar:990/1280;--r:0.773" data-sq><div class="frame"><img src="media/chars/margot.jpg?v=1797857001" alt="Margot" loading="lazy" width="990" height="1280"><span class="play" aria-hidden="true"></span></div><figcaption>Margot</figcaption></figure><figure class="card" tabindex="0" data-src="media/chars/mandrake.mp4?v=1797801304" data-src-m="media/chars/mandrake_m.mp4?v=1797801306" data-title="Sleepy Mandrake" style="--ar:980/1280;--r:0.766" data-sq><div class="frame"><img src="media/chars/mandrake.jpg?v=1797857001" alt="Sleepy Mandrake" loading="lazy" width="980" height="1280"><span class="play" aria-hidden="true"></span></div><figcaption>Sleepy Mandrake</figcaption></figure></div></div><div class="grp"><h4 class="sub">Grandma · emotions</h4><div class="row"><figure class="card" tabindex="0" data-src="media/chars/grandma_smile.mp4?v=1797950550" data-src-m="media/chars/grandma_smile_m.mp4?v=1797950552" data-title="Smile" style="--ar:752/1056;--r:0.712"><div class="frame"><img src="media/chars/grandma_smile.jpg?v=1797952073" alt="Smile" loading="lazy" width="752" height="1056"><span class="play" aria-hidden="true"></span></div><figcaption>Smile</figcaption></figure><figure class="card" tabindex="0" data-src="media/chars/grandma_lie.mp4?v=1797952074" data-src-m="media/chars/grandma_lie_m.mp4?v=1797952075" data-title="Lie" style="--ar:752/1056;--r:0.712"><div class="frame"><img src="media/chars/grandma_lie.jpg?v=1797952075" alt="Lie" loading="lazy" width="752" height="1056"><span class="play" aria-hidden="true"></span></div><figcaption>Lie</figcaption></figure></div></div><div class="grp"><h4 class="sub">Businesswoman · emotions</h4><div class="row"><figure class="card" tabindex="0" data-src="media/chars/bw_discontent.mp4?v=1797782634" data-src-m="media/chars/bw_discontent_m.mp4?v=1797790179" data-title="Discontent" style="--ar:992/1152;--r:0.861" data-sq><div class="frame"><img src="media/chars/bw_discontent.jpg?v=1797857002" alt="Discontent" loading="lazy" width="992" height="1152"><span class="play" aria-hidden="true"></span></div><figcaption>Discontent</figcaption></figure><figure class="card" tabindex="0" data-src="media/chars/bw_evil_plan.mp4?v=1797782635" data-src-m="media/chars/bw_evil_plan_m.mp4?v=1797790181" data-title="Evil plan" style="--ar:960/1136;--r:0.845" data-sq><div class="frame"><img src="media/chars/bw_evil_plan.jpg?v=1797857002" alt="Evil plan" loading="lazy" width="960" height="1136"><span class="play" aria-hidden="true"></span></div><figcaption>Evil plan</figcaption></figure></div></div><div class="grp"><h4 class="sub">Gnome · Mystery Box</h4><div class="row"><figure class="card" tabindex="0" data-src="media/gnome/gnome_1.mp4?v=1797720080" data-src-m="media/gnome/gnome_1_m.mp4?v=1797790145" data-title="Mystery Box · 1" style="--ar:1280/992;--r:1.290" data-sq><div class="frame"><img src="media/gnome/gnome_1.jpg?v=1797856996" alt="Mystery Box · 1" loading="lazy" width="1280" height="992"><span class="play" aria-hidden="true"></span></div><figcaption>Mystery Box · 1</figcaption></figure><figure class="card" tabindex="0" data-src="media/gnome/gnome_3.mp4?v=1797720082" data-src-m="media/gnome/gnome_3_m.mp4?v=1797790147" data-title="Mystery Box · 2" style="--ar:1280/992;--r:1.290" data-sq><div class="frame"><img src="media/gnome/gnome_3.jpg?v=1797856996" alt="Mystery Box · 2" loading="lazy" width="1280" height="992"><span class="play" aria-hidden="true"></span></div><figcaption>Mystery Box · 2</figcaption></figure></div></div></div></div></div>
+</section>
+
+<section id="anim3d">
+  <div class="stitle"><h2>3D animation</h2><span>blender</span></div>
+  <div class="flow"><div class="grp"><div class="row"><figure class="card" tabindex="0" data-src="media/3d/robot_jump.mp4?v=1798219130" data-src-m="media/3d/robot_jump_m.mp4?v=1798219131" data-title="Robot · idle and jump" style="--ar:1280/720;--r:1.778" data-wide><div class="frame"><img src="media/3d/robot_jump.jpg?v=1798219132" alt="Robot · idle and jump" loading="lazy" width="1280" height="720"><span class="play" aria-hidden="true"></span></div><figcaption>Robot · idle and jump</figcaption></figure></div></div></div>
 </section>
 
 <section id="games">
@@ -316,10 +323,10 @@ footer small{display:block;margin:14px auto 0;max-width:640px;font:12px/1.5 Nuni
   <div class="stitle"><h2>About</h2><span>good games, better vibes</span></div>
   <div class="about">
     <div class="panel">
-      <p>Senior Technical Animator. I animate characters, UI, effects and environments in Spine, Unity and After Effects, and bring them into the game engine: integration, optimization, shaders and technical solutions for gameplay features.</p>
+      <p>Senior Technical Animator. I animate characters, UI, effects and environments in 2D and 3D with Spine, Blender, Unity and After Effects, and bring them into the game engine: integration, optimization, shaders and technical solutions for gameplay features.</p>
       <p>I also build AI tools for animation and integration: see <a href="#ai">AI</a>.</p>
       <p>I like finding practical solutions and I believe work can be fun.</p>
-      <div class="chips"><span>Spine 2D</span><span>Unity</span><span>Engine integration</span><span>UI animation</span><span>VFX</span><span>Character animation</span><span>After Effects</span><span>Photoshop</span><span>Asset optimization</span><span>Shaders</span><span>Git</span><span>AI workflows</span><span>AI agents</span><span>AI video stories</span></div>
+      <div class="chips"><span>Spine 2D</span><span>Unity</span><span>Engine integration</span><span>UI animation</span><span>VFX</span><span>Character animation</span><span>3D animation</span><span>Blender</span><span>After Effects</span><span>Photoshop</span><span>Asset optimization</span><span>Shaders</span><span>Git</span><span>AI workflows</span><span>AI agents</span><span>AI video stories</span></div>
       <div class="contacts">
         <a class="btn big" href="cv/Anastasiia_Gromova_Portfolio.pdf" target="_blank" rel="noopener">About me · PDF</a>
         <a class="btn big ghost" href="mailto:gromova.nastya2010@gmail.com">Email me</a>
@@ -330,8 +337,8 @@ footer small{display:block;margin:14px auto 0;max-width:640px;font:12px/1.5 Nuni
       <ul class="xp">
         <li><small>2024 — 2027</small><b>2D Tech Lead, Technical Animator</b><span>Burny Games</span>
           <p>Full cycle of animation and in-engine integration, asset optimization, shaders, technical solutions for gameplay features, mentoring animators and integrators.</p></li>
-        <li><small>2024 — now</small><b>2D Animator</b><span>Freelance</span>
-          <p>Characters, environments and effects in Spine and After Effects, integrated into the game.</p>
+        <li><small>2024 — now</small><b>2D / 3D Animator</b><span>Freelance</span>
+          <p>Characters, environments and effects in Spine, Blender and After Effects, integrated into the game.</p>
           <p class="cl">Clients include Kava Games</p></li>
         <li><small>2022 — 2023</small><b>2D Animator</b><span>Enixan</span>
           <p>Spine animation, PSD preparation in Photoshop, in-engine animation, After Effects effects.</p></li>

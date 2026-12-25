@@ -40,6 +40,8 @@ GAMES = [
     ]),
 ]
 
+ANIM3D = [("robot_jump", "Robot · idle and jump")]
+
 ANIM = [
     ("Video stories", [("story_boat", "Boat"), ("story_magic", "Magic"),
                        ("story_football", "Football"), ("story_gate", "Greenhouse gate")]),
@@ -103,7 +105,7 @@ cv = next((f for f in sorted(os.listdir(f"{SITE}/cv")) if f.lower().endswith(".p
 cv_nav = ""  # PDF is offered only in About
 cv_about = f'<a class="btn big" href="cv/{cv}" target="_blank" rel="noopener">About me · PDF</a>' if cv else ""
 
-TITLES = {k: t for _, items in ANIM for k, t in items}
+TITLES = {k: t for _, items in ANIM for k, t in items} | dict(ANIM3D)
 for _, _, _, groups in GAMES:
     for _, items in groups:
         TITLES.update({k: t for k, t in items})
@@ -115,7 +117,7 @@ reel_html = ('<div class="reel" aria-label="Showreel"><div class="track">' + "".
 
 play_v = str(max(int(os.path.getmtime(f"{SITE}/play/{f}")) for f in ("index.html", "play.js", "textures.js")))
 page = open(TOOLS + "/site_template.html", encoding="utf-8").read()
-page = (page.replace("{{GAMES}}", "\n".join(games_html)).replace("{{ANIM}}", "\n".join(anim_html)).replace("{{REEL}}", reel_html).replace("{{MORE}}", "\n".join(more_html))
+page = (page.replace("{{GAMES}}", "\n".join(games_html)).replace("{{ANIM}}", "\n".join(anim_html)).replace("{{ANIM3D}}", f'<div class="flow">{group("", ANIM3D)}</div>').replace("{{REEL}}", reel_html).replace("{{MORE}}", "\n".join(more_html))
         .replace("{{CV_NAV}}", cv_nav).replace("{{CV_ABOUT}}", cv_about)
         .replace("{{PLAY_V}}", play_v))
 # cache-busting: every local image/video URL gets ?v=<file mtime>, so browsers fetch new files after a rebuild

@@ -15,7 +15,7 @@ a{color:inherit;text-decoration:none}
 .page:last-child{page-break-after:auto}
 
 /* header */
-.hero{height:58mm;background:url(thumbs/hero.jpg) 50% 45%/cover;position:relative}
+.hero{height:53mm;background:url(thumbs/hero.jpg) 50% 45%/cover;position:relative}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,var(--bg) 100%)}
 .top{display:flex;justify-content:space-between;align-items:flex-end;padding:0 12mm;margin-top:-10mm;position:relative;z-index:1}
 .who{display:flex;align-items:flex-end;gap:5mm}
@@ -43,12 +43,12 @@ h3{font:8pt Silkscreen;letter-spacing:1.5px;color:var(--org);margin:0 0 2.5mm;te
 .mini img{width:12mm;height:9.5mm;object-fit:cover;border-radius:2mm}
 .mini a span{margin-left:auto;font:6.5pt Silkscreen;color:var(--mag)}
 
-.main h3{margin-top:5.5mm}.main h3:first-child{margin-top:0}
+.main h3{margin-top:4.5mm}.main h3:first-child{margin-top:0}
 .main p{margin:0 0 2mm}
 .chips{display:flex;flex-wrap:wrap;gap:1.8mm}
 .chips span{font:700 8.5pt Nunito;padding:1.2mm 3mm;border-radius:99px;background:#ffffff0d;box-shadow:inset 0 0 0 1px #ffffff26}
 .chips span.ai{box-shadow:inset 0 0 0 1px var(--mag);color:#ffd6f8}
-.job{background:rgba(34,18,69,.55);border:1px solid var(--line);border-radius:4mm;padding:3.5mm 4.5mm;margin-bottom:3mm}
+.job{background:rgba(34,18,69,.55);border:1px solid var(--line);border-radius:4mm;padding:3mm 4.5mm;margin-bottom:2.5mm}
 .job .h{display:flex;justify-content:space-between;align-items:baseline}
 .job b{font:700 12pt Fredoka}
 .job .co{color:var(--mag);font-weight:800}
@@ -58,11 +58,11 @@ h3{font:8pt Silkscreen;letter-spacing:1.5px;color:var(--org);margin:0 0 2.5mm;te
 .job .cl{color:var(--mut);font-size:8pt;margin-top:1mm}
 
 /* page 2 */
-.bar{display:flex;justify-content:space-between;align-items:center;padding:9mm 12mm 0}
+.bar{display:flex;justify-content:space-between;align-items:center;padding:7mm 12mm 0}
 .bar .n{font:700 15pt Fredoka}
 .bar .n span{display:inline-block;margin-left:3mm;font:7pt Silkscreen;letter-spacing:1px;color:#1a0c34;background:linear-gradient(90deg,var(--org),#ff6a3d);padding:1.2mm 2.8mm;border-radius:99px;vertical-align:middle;text-transform:uppercase}
 .bar .c{font-weight:700;font-size:9pt;color:var(--mut)}
-.works{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:4mm;padding:6mm 12mm 0}
+.works{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:3.5mm;padding:4.5mm 12mm 0}
 .card{min-width:0;background:rgba(34,18,69,.6);border:1px solid var(--line);border-radius:5mm;padding:4mm}
 .card .h{display:flex;align-items:center;gap:2.5mm;margin-bottom:1mm}
 .card .h img.ic{width:9mm;height:7mm;object-fit:cover;border-radius:1.6mm}
@@ -70,9 +70,12 @@ h3{font:8pt Silkscreen;letter-spacing:1.5px;color:var(--org);margin:0 0 2.5mm;te
 .go{margin-left:auto;font:800 8pt Nunito;color:#fff;background:linear-gradient(90deg,#c13cff,var(--mag));padding:1.3mm 3mm;border-radius:99px;white-space:nowrap}
 .card p{margin:0 0 2.5mm;font-size:8.8pt;color:#e6dbff}
 .th{display:flex;gap:2mm}
-.th img{flex:1;min-width:0;width:0;height:47mm;object-fit:cover;border-radius:2.5mm;box-shadow:0 0 0 1px #ffffff1c}
-.th.sq img{height:47mm}
+.th img{flex:1;min-width:0;width:0;height:36.5mm;object-fit:cover;border-radius:2.5mm;box-shadow:0 0 0 1px #ffffff1c}
+.th.sq img{height:36.5mm}
 .th.ch img{background:#2a2a2a;object-fit:cover}
+.d3{grid-column:1/-1;display:grid;grid-template-columns:44mm 1fr;gap:5mm;align-items:center}
+.d3 .go{display:inline-block;margin:0}
+.d3 .th img{height:26mm}
 .more{display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;
   background:linear-gradient(160deg,rgba(255,79,224,.18),rgba(168,85,255,.12));border:1px solid var(--mag)}
 .more b{font:700 16pt Fredoka;display:block;margin-bottom:2mm}
@@ -95,7 +98,7 @@ h3{font:8pt Silkscreen;letter-spacing:1.5px;color:var(--org);margin:0 0 2.5mm;te
 .aic .tiles .tags{display:block;font-size:7pt;line-height:1.35;color:var(--mut)}
 .aic .also{font-size:8pt;color:var(--mut);margin:2.5mm 0 0}
 .aic.wide{grid-column:1/-1}
-.more.wide{grid-column:1/-1;flex-direction:row;justify-content:space-between;text-align:left;padding:5mm 7mm}
+.more.wide{grid-column:1/-1;flex-direction:row;justify-content:space-between;text-align:left;padding:3.2mm 7mm}
 .more.wide b{margin:0;white-space:nowrap}
 .more.wide p{margin:0 auto 0 6mm}
 .aic.wide ul{column-count:2;column-gap:7mm}
@@ -132,7 +135,7 @@ h3{font:8pt Silkscreen;letter-spacing:1.5px;color:var(--org);margin:0 0 2.5mm;te
       </div>
       <h3>Tools</h3>
       <div class="tools">
-        <img class="spine" src="../../img/t_spine.png"><img src="../../img/t_unity.png"><img src="../../img/t_claude.svg">
+        <img class="spine" src="../../img/t_spine.png"><img src="../../img/t_blender.png"><img src="../../img/t_unity.png"><img src="../../img/t_claude.svg">
         <img src="../../img/t_ae.png"><img src="../../img/t_ps.png"><img src="../../img/t_figma.png">
       </div>
       <h3>Games</h3>
@@ -148,12 +151,12 @@ h3{font:8pt Silkscreen;letter-spacing:1.5px;color:var(--org);margin:0 0 2.5mm;te
 
     <div class="main">
       <h3>About</h3>
-      <p>Senior Technical Animator. I animate characters, UI, effects and environments in Spine, Unity and After Effects, and bring them into the game engine: integration, optimization, shaders and technical solutions for gameplay features.</p>
+      <p>Senior Technical Animator. I animate characters, UI, effects and environments in 2D and 3D with Spine, Blender, Unity and After Effects, and bring them into the game engine: integration, optimization, shaders and technical solutions for gameplay features.</p>
       <p>I also build AI tools for animation and integration (AI cases on page 2). I like finding practical solutions and I believe work can be fun.</p>
 
       <h3>Core skills</h3>
       <div class="chips">
-        <span>Spine 2D</span><span>Unity</span><span>Engine integration</span><span>UI animation</span><span>VFX</span><span>Character animation</span>
+        <span>Spine 2D</span><span>Unity</span><span>Engine integration</span><span>UI animation</span><span>VFX</span><span>Character animation</span><span>3D animation</span><span>Blender</span>
         <span>After Effects</span><span>Photoshop</span><span>Asset optimization</span><span>Shaders</span><span>Git</span>
         <span class="ai">AI workflows</span><span class="ai">AI agents</span><span class="ai">AI video stories</span>
       </div>
@@ -169,9 +172,9 @@ h3{font:8pt Silkscreen;letter-spacing:1.5px;color:var(--org);margin:0 0 2.5mm;te
         </ul>
       </div>
       <div class="job">
-        <div class="h"><b>2D Animator</b><small>2024 — now</small></div>
+        <div class="h"><b>2D / 3D Animator</b><small>2024 — now</small></div>
         <div class="co">Freelance</div>
-        <ul><li>Characters, environments and effects in Spine and After Effects, integrated into the game</li></ul>
+        <ul><li>Characters, environments and effects in Spine, Blender and After Effects, integrated into the game</li></ul>
         <div class="cl">Clients include Kava Games</div>
       </div>
       <div class="job">
@@ -219,6 +222,10 @@ h3{font:8pt Silkscreen;letter-spacing:1.5px;color:var(--org);margin:0 0 2.5mm;te
       <div class="h"><img class="ic" src="thumbs/cover_jl.jpg"><h2>JigLive</h2><a class="go" href="https://loksyel.github.io/#games">Gameplay ›</a></div>
       <p>UI animation and VFX, integrated into the game by me.</p>
       <div class="th"><img src="thumbs/jl_big_match.jpg"><img src="thumbs/jl_race_finish.jpg"><img src="thumbs/jl_star_trail_stage.jpg"></div>
+    </div>
+    <div class="card d3">
+      <div><h2>3D animation</h2><p style="margin-top:1mm">Robot idle and jump, animated in Blender.</p><a class="go" href="https://loksyel.github.io/#anim3d">Watch ›</a></div>
+      <div class="th"><img src="thumbs/robot_1.jpg"><img src="thumbs/robot_2.jpg"><img src="thumbs/robot_3.jpg"></div>
     </div>
     <div class="card more wide">
       <b>Good Games Better Vibes</b>

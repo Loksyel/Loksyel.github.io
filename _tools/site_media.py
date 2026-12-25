@@ -101,6 +101,8 @@ ITEMS = [
     ("chars", "grandma_lie", TOOLS + "/upscale/grandma_lie1_seedvr.mp4", 2),
     ("chars", "bw_discontent", TOOLS + "/upscale/bw_discontent_seedvr.mp4", None),
     ("chars", "bw_evil_plan", TOOLS + "/upscale/bw_evil_plan_seedvr.mp4", None),
+    # 3D (rendered in Blender, scene next to the source)
+    ("3d", "robot_jump", "D:/My Work/portfolio/3D/Robot_idle_move_idle_v2.mp4", 1),
     ("fx", "fx_ball", TOOLS + "/upscale/ball_seedvr.mp4", None),
     ("fx", "fx_bomb", TOOLS + "/upscale/bomb_seedvr.mp4", None),
 ]
@@ -113,7 +115,7 @@ def probe(src):
     return int(h) * 3600 + int(m) * 60 + float(s), int(w), int(hh)
 
 
-FPS60 = set()  # VS is recorded at 30 fps in real time now (60 fps made the editor slow the game down)  # re-recorded at 60 fps: keep it (smooth particles)
+FPS60 = {"robot_jump"}  # VS is recorded at 30 fps in real time now (60 fps made the editor slow the game down)  # re-recorded at 60 fps: keep it (smooth particles)
 
 
 def encode(item):

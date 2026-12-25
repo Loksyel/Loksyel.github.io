@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Anastasiia Gromova · Senior Technical Animator</title>
-<meta name="description" content="Portfolio of Anastasiia Gromova, Senior Technical Animator: Spine, UI and VFX animation for games, integrated into any engine.">
+<meta name="description" content="Portfolio of Anastasiia Gromova, Senior Technical Animator: 2D and 3D animation, UI and VFX for games, integrated into any engine.">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="192x192" href="img/icon-192.png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://loksyel.github.io/">
 <meta property="og:title" content="Anastasiia Gromova · Senior Technical Animator">
-<meta property="og:description" content="Spine animation, UI and VFX for games, integrated into any engine.">
+<meta property="og:description" content="2D and 3D animation, UI and VFX for games, integrated into any engine.">
 <meta property="og:image" content="https://loksyel.github.io/img/og.jpg?v=3">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -118,6 +118,7 @@ section{max-width:1280px;margin:0 auto;padding:56px clamp(16px,4vw,48px) 20px}
 @media (min-width:861px){.row.fit{flex-wrap:nowrap}.row.fit .card{flex:0 1 auto;min-width:0}}
 .row .card[data-sq]{width:calc(var(--hs) * var(--r))}
 .row .card[data-wide]{width:calc(var(--hw) * var(--r))}
+#anim3d .grp{flex:1 1 100%}#anim3d .row{justify-content:center;padding-top:18px}#anim3d .row .card{width:100%;max-width:960px}
 :root{--h:300px;--hs:230px;--hw:180px}
 #games{--h:236px}
 @media (max-width:1100px){:root{--h:250px;--hs:200px;--hw:160px}#games{--h:210px}}
@@ -142,7 +143,7 @@ section{max-width:1280px;margin:0 auto;padding:56px clamp(16px,4vw,48px) 20px}
 .card figcaption{font:600 13.5px Nunito;color:var(--mut);margin:8px 2px 0;line-height:1.3}
 .card:hover figcaption{color:#fff}
 .agroup{margin:0 0 18px}
-#animation .flow,#more .flow{background:rgba(34,18,69,.45);border:1px solid var(--line);border-radius:22px;padding:6px clamp(14px,2.4vw,28px) 24px}
+#animation .flow,#anim3d .flow,#more .flow{background:rgba(34,18,69,.45);border:1px solid var(--line);border-radius:22px;padding:6px clamp(14px,2.4vw,28px) 24px}
 #animation .agroup{background:rgba(34,18,69,.45);border:1px solid var(--line);border-radius:22px;padding:6px clamp(14px,2.4vw,28px) 24px;margin-bottom:26px}
 
 /* interactive effect (play/) */
@@ -212,7 +213,7 @@ footer small{display:block;margin:14px auto 0;max-width:640px;font:12px/1.5 Nuni
 .viewer .prev{left:18px;top:50%;margin-top:-24px}
 .viewer .next{right:18px;top:50%;margin-top:-24px}
 @media (max-width:600px){.flow{display:block}.row{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.row .card,.row .card[data-sq],.row .card[data-wide]{width:auto}.row .card[data-wide]{grid-column:span 2}.grid{gap:10px}.grid.tall{grid-template-columns:repeat(2,1fr)}.grid.sq{grid-template-columns:repeat(2,1fr)}.grid.wide{grid-template-columns:1fr}
-  .stitle span{display:none}.tools{gap:14px}.tools img{height:32px}.tools img.spine{height:24px}
+  .stitle span{display:none}.tools{gap:10px}.tools img{height:28px}.tools img.spine{height:21px}
   .game-head .cover{width:72px;height:56px}.card figcaption{font-size:12.5px}section{padding-top:40px}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.frame{transition:none}}
 </style>
@@ -220,7 +221,7 @@ footer small{display:block;margin:14px auto 0;max-width:640px;font:12px/1.5 Nuni
 <body>
 <nav class="top">
   <a class="logo" href="#top">A<b>G</b></a>
-  <div class="links"><a href="#animation">Animation</a><a href="#games">Games</a><a href="#ai">AI</a><a href="#more">More</a><a href="#about">About</a>{{CV_NAV}}</div>
+  <div class="links"><a href="#animation">Animation</a><a href="#anim3d">3D</a><a href="#games">Games</a><a href="#ai">AI</a><a href="#more">More</a><a href="#about">About</a>{{CV_NAV}}</div>
 </nav>
 
 <header class="hero" id="top">
@@ -228,9 +229,10 @@ footer small{display:block;margin:14px auto 0;max-width:640px;font:12px/1.5 Nuni
   <div class="intro">
     <h1>Anastasiia Gromova</h1>
     <p class="role">Senior Technical Animator</p>
-    <p class="lead"><span>Spine animation, UI and VFX for games, integrated into any engine.</span></p>
+    <p class="lead"><span>2D and 3D animation, UI and VFX for games, integrated into any engine.</span></p>
     <div class="tools">
       <img class="spine" src="img/t_spine.png" alt="Spine">
+      <img src="img/t_blender.png" alt="Blender">
       <img src="img/t_unity.png" alt="Unity">
       <img src="img/t_claude.svg" alt="Claude">
       <img src="img/t_ae.png" alt="After Effects">
@@ -251,6 +253,11 @@ footer small{display:block;margin:14px auto 0;max-width:640px;font:12px/1.5 Nuni
 <section id="animation">
   <div class="stitle"><h2>Animation</h2><span>spine · after effects</span></div>
   {{ANIM}}
+</section>
+
+<section id="anim3d">
+  <div class="stitle"><h2>3D animation</h2><span>blender</span></div>
+  {{ANIM3D}}
 </section>
 
 <section id="games">
@@ -309,10 +316,10 @@ footer small{display:block;margin:14px auto 0;max-width:640px;font:12px/1.5 Nuni
   <div class="stitle"><h2>About</h2><span>good games, better vibes</span></div>
   <div class="about">
     <div class="panel">
-      <p>Senior Technical Animator. I animate characters, UI, effects and environments in Spine, Unity and After Effects, and bring them into the game engine: integration, optimization, shaders and technical solutions for gameplay features.</p>
+      <p>Senior Technical Animator. I animate characters, UI, effects and environments in 2D and 3D with Spine, Blender, Unity and After Effects, and bring them into the game engine: integration, optimization, shaders and technical solutions for gameplay features.</p>
       <p>I also build AI tools for animation and integration: see <a href="#ai">AI</a>.</p>
       <p>I like finding practical solutions and I believe work can be fun.</p>
-      <div class="chips"><span>Spine 2D</span><span>Unity</span><span>Engine integration</span><span>UI animation</span><span>VFX</span><span>Character animation</span><span>After Effects</span><span>Photoshop</span><span>Asset optimization</span><span>Shaders</span><span>Git</span><span>AI workflows</span><span>AI agents</span><span>AI video stories</span></div>
+      <div class="chips"><span>Spine 2D</span><span>Unity</span><span>Engine integration</span><span>UI animation</span><span>VFX</span><span>Character animation</span><span>3D animation</span><span>Blender</span><span>After Effects</span><span>Photoshop</span><span>Asset optimization</span><span>Shaders</span><span>Git</span><span>AI workflows</span><span>AI agents</span><span>AI video stories</span></div>
       <div class="contacts">
         {{CV_ABOUT}}
         <a class="btn big ghost" href="mailto:gromova.nastya2010@gmail.com">Email me</a>
@@ -323,8 +330,8 @@ footer small{display:block;margin:14px auto 0;max-width:640px;font:12px/1.5 Nuni
       <ul class="xp">
         <li><small>2024 — 2027</small><b>2D Tech Lead, Technical Animator</b><span>Burny Games</span>
           <p>Full cycle of animation and in-engine integration, asset optimization, shaders, technical solutions for gameplay features, mentoring animators and integrators.</p></li>
-        <li><small>2024 — now</small><b>2D Animator</b><span>Freelance</span>
-          <p>Characters, environments and effects in Spine and After Effects, integrated into the game.</p>
+        <li><small>2024 — now</small><b>2D / 3D Animator</b><span>Freelance</span>
+          <p>Characters, environments and effects in Spine, Blender and After Effects, integrated into the game.</p>
           <p class="cl">Clients include Kava Games</p></li>
         <li><small>2022 — 2023</small><b>2D Animator</b><span>Enixan</span>
           <p>Spine animation, PSD preparation in Photoshop, in-engine animation, After Effects effects.</p></li>

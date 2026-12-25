@@ -699,6 +699,16 @@
   "dur": 10.0,
   "mb": 0.98
  },
+ "robot_jump": {
+  "group": "3d",
+  "src": "media/3d/robot_jump.mp4",
+  "src_m": "media/3d/robot_jump_m.mp4",
+  "poster": "media/3d/robot_jump.jpg",
+  "w": 1280,
+  "h": 720,
+  "dur": 11.1,
+  "mb": 0.48
+ },
  "fx_ball": {
   "group": "fx",
   "src": "media/fx/fx_ball.mp4",
