@@ -118,7 +118,7 @@ section{max-width:1280px;margin:0 auto;padding:56px clamp(16px,4vw,48px) 20px}
 @media (min-width:861px){.row.fit{flex-wrap:nowrap}.row.fit .card{flex:0 1 auto;min-width:0}}
 .row .card[data-sq]{width:calc(var(--hs) * var(--r))}
 .row .card[data-wide]{width:calc(var(--hw) * var(--r))}
-#anim3d .grp{flex:1 1 100%}#anim3d .row{justify-content:center;padding-top:18px}#anim3d .row .card{width:100%;max-width:640px;grid-column:1/-1}
+#anim3d .grp{flex:1 1 100%}#anim3d .row{justify-content:center;padding-top:18px}#anim3d .row .card{width:100%;max-width:400px;grid-column:1/-1}
 :root{--h:300px;--hs:230px;--hw:180px}
 #games{--h:236px}
 @media (max-width:1100px){:root{--h:250px;--hs:200px;--hw:160px}#games{--h:210px}}
@@ -221,7 +221,7 @@ footer small{display:block;margin:14px auto 0;max-width:640px;font:12px/1.5 Nuni
 <body>
 <nav class="top">
   <a class="logo" href="#top">A<b>G</b></a>
-  <div class="links"><a href="#animation">Animation</a><a href="#anim3d">3D</a><a href="#games">Games</a><a href="#ai">AI</a><a href="#more">More</a><a href="#about">About</a>{{CV_NAV}}</div>
+  <div class="links"><a href="#animation">Animation</a><a href="#games">Games</a><a href="#anim3d">3D</a><a href="#ai">AI</a><a href="#more">More</a><a href="#about">About</a>{{CV_NAV}}</div>
 </nav>
 
 <header class="hero" id="top">
@@ -255,15 +255,15 @@ footer small{display:block;margin:14px auto 0;max-width:640px;font:12px/1.5 Nuni
   {{ANIM}}
 </section>
 
-<section id="anim3d">
-  <div class="stitle"><h2>3D animation</h2><span>blender</span></div>
-  {{ANIM3D}}
-</section>
-
 <section id="games">
   <div class="stitle"><h2>Games</h2><span>animation · integration · ui</span></div>
   <p class="snote">Animation and effects in these games: made by me and integrated into the game by me.<small class="rights">Reproduced with permission from Burny Games. © Burny Games. Everything shown in the videos is a product of Burny Games.</small></p>
   {{GAMES}}
+</section>
+
+<section id="anim3d">
+  <div class="stitle"><h2>3D animation</h2><span>blender</span></div>
+  {{ANIM3D}}
 </section>
 
 <section id="ai">
