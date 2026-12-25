@@ -44,8 +44,8 @@ Source videos/GIFs live outside the repo: `D:\My Work\portfolio\PortfolioArtifac
 - Header: "Senior Technical Animator", one lead line. Do not stress one engine ("integrated into any engine"); no "tech lead" in the header.
 - About: one short AI line in the same voice as the bio (no deep detail, no specific AI vendor names).
 - Animation section on top: Video stories, Plot twist (girl with phone and book: she gets a message that her friends are taken hostage; not "Girl", not "Cozy"), then one full-width **Characters** block (main heroes PenPen, Irva, Margot in the first row; Grandma, Businesswoman and Gnome as titled sub-groups under them). "More animation" (below Games) is only non-character work: cats, slot, interiors, room repair, FX. Do not move groups up or down unless asked.
-- **3D animation** is its own section (`#anim3d`, list `ANIM3D` in `build_site.py`) right after Animation: one large clip, the robot (idle, jump, idle). Source and Blender scenes: `D:\My Work\portfolio\3D\` (`RobotAnimation_video_v2.blend` holds camera, light and the blended clip order). `robot_jump` stays at 60 fps.
-- Texts say 2D and 3D (Spine, Blender); past job titles stay as they were (2D).
+- **3D animation** is its own section (`#anim3d`, list `ANIM3D` in `build_site.py`) right after Animation: one large clip, the robot (idle, jump, idle). Source and Blender scenes: `D:\My Work\portfolio\3D\` (`Robot_post_square.mp4`, 1:1; `RobotAnimation_square.blend` holds camera, light and the blended clip order). `robot_jump` stays at 60 fps and is in `HQ` (better quality, full-size poster).
+- Texts say 2D and 3D (Spine, Blender); the 3D robot is a personal project, so all jobs, freelance included, stay 2D.
 - Related clips are grouped visibly side by side; never hide them in tabs or "show more".
 - Games section note: animation and effects were made and integrated by the owner.
 - Clip edits: cut only in calm moments (never mid-animation, never inside one open popup, let transitions finish), no speed-up, keep clips short, no idle-only popups.

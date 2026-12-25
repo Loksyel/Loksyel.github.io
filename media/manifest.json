@@ -704,10 +704,10 @@
   "src": "media/3d/robot_jump.mp4",
   "src_m": "media/3d/robot_jump_m.mp4",
   "poster": "media/3d/robot_jump.jpg",
-  "w": 1280,
-  "h": 720,
+  "w": 1080,
+  "h": 1080,
   "dur": 11.1,
-  "mb": 0.48
+  "mb": 1.44
  },
  "fx_ball": {
   "group": "fx",

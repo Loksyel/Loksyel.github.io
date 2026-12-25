@@ -102,7 +102,7 @@ ITEMS = [
     ("chars", "bw_discontent", TOOLS + "/upscale/bw_discontent_seedvr.mp4", None),
     ("chars", "bw_evil_plan", TOOLS + "/upscale/bw_evil_plan_seedvr.mp4", None),
     # 3D (rendered in Blender, scene next to the source)
-    ("3d", "robot_jump", "D:/My Work/portfolio/3D/Robot_idle_move_idle_v2.mp4", 1),
+    ("3d", "robot_jump", "D:/My Work/portfolio/3D/Robot_post_square.mp4", 1),
     ("fx", "fx_ball", TOOLS + "/upscale/ball_seedvr.mp4", None),
     ("fx", "fx_bomb", TOOLS + "/upscale/bomb_seedvr.mp4", None),
 ]
@@ -115,6 +115,7 @@ def probe(src):
     return int(h) * 3600 + int(m) * 60 + float(s), int(w), int(hh)
 
 
+HQ = {"robot_jump"}  # shown large: lighter compression, full-size poster
 FPS60 = {"robot_jump"}  # VS is recorded at 30 fps in real time now (60 fps made the editor slow the game down)  # re-recorded at 60 fps: keep it (smooth particles)
 
 
@@ -129,7 +130,7 @@ def encode(item):
     if not os.path.exists(mp4) or os.path.getsize(mp4) < 10000 or "--force" in sys.argv:  # <10 KB = stub from a failed run
         r = subprocess.run([FF, "-hide_banner", "-loglevel", "error", "-y", "-i", src, "-an",
                             "-vf", f"{scale}:flags=lanczos,fps={fps},format=yuv420p",
-                            "-c:v", "libx264", "-preset", "slow", "-crf", "24", "-profile:v", "high", "-level", "4.1",
+                            "-c:v", "libx264", "-preset", "slow", "-crf", "18" if name in HQ else "24", "-profile:v", "high", "-level", "4.1",
                             "-x264-params", "ref=3", "-movflags", "+faststart", mp4], capture_output=True, text=True)
         if r.returncode:
             return name, "FAILED " + r.stderr[-400:]
@@ -143,8 +144,8 @@ def encode(item):
         if r.returncode:
             return name, "FAILED small " + r.stderr[-400:]
     t = poster_t if poster_t is not None else round(dur * 0.4, 2)
-    subprocess.run([FF, "-hide_banner", "-loglevel", "error", "-y", "-ss", str(min(t, max(0, dur - 0.1))), "-i", mp4,
-                    "-frames:v", "1", "-vf", "scale='min(720,iw)':-2", "-q:v", "4", jpg])
+    subprocess.run([FF, "-hide_banner", "-loglevel", "error", "-y", "-ss", str(min(t, max(0, dur - 0.1))), "-i", src if name in HQ else mp4,
+                    "-frames:v", "1", "-vf", f"scale='min({1080 if name in HQ else 720},iw)':-2", "-q:v", "2" if name in HQ else "4", jpg])
     _, ow, oh = probe(mp4)
     return name, {"group": group, "src": f"media/{group}/{name}.mp4", "src_m": f"media/{group}/{name}_m.mp4", "poster": f"media/{group}/{name}.jpg",
                   "w": ow, "h": oh, "dur": round(dur, 1), "mb": round(os.path.getsize(mp4) / 1e6, 2)}
